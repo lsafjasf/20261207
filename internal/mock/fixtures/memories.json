@@ -1,0 +1,44 @@
+[
+  {
+    "id": "MEM-REFUND-7",
+    "source_id": "SRC-HANDBOOK",
+    "topic": "refund-window",
+    "content": "退款申请须在购买后 7 天内提交。",
+    "keywords": ["退款", "退货", "期限", "几天", "refund"],
+    "conflict_group": "refund-window",
+    "adopted_reason": "内部退款手册为当前生效政策",
+    "status": "active",
+    "version": 3
+  },
+  {
+    "id": "MEM-REFUND-14",
+    "source_id": "SRC-PORTAL",
+    "topic": "refund-window",
+    "content": "退款申请须在购买后 14 天内提交。",
+    "keywords": ["退款", "退货", "期限", "几天", "refund"],
+    "conflict_group": "refund-window",
+    "adopted_reason": "商家门户公告与手册存在冲突，必须由人工选择",
+    "status": "active",
+    "version": 1
+  },
+  {
+    "id": "MEM-SHIP-48",
+    "source_id": "SRC-HANDBOOK",
+    "topic": "shipping-time",
+    "content": "订单付款后 48 小时内发货。",
+    "keywords": ["发货", "配送", "时效", "多久", "shipping"],
+    "adopted_reason": "订单履约章节明确承诺",
+    "status": "active",
+    "version": 2
+  },
+  {
+    "id": "MEM-SUPPORT-9",
+    "source_id": "SRC-SUPPORT",
+    "topic": "support-hours",
+    "content": "人工客服服务时间为每天 9:00 至 18:00。",
+    "keywords": ["客服", "服务时间", "几点", "support"],
+    "adopted_reason": "当班客服记录已确认",
+    "status": "active",
+    "version": 1
+  }
+]

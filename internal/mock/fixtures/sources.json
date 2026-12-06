@@ -1,0 +1,20 @@
+[
+  {
+    "id": "SRC-HANDBOOK",
+    "name": "内部退款手册 v3",
+    "uri": "kb://handbook/refund-v3",
+    "status": "active"
+  },
+  {
+    "id": "SRC-PORTAL",
+    "name": "商家门户公告",
+    "uri": "kb://portal/refund-2026",
+    "status": "active"
+  },
+  {
+    "id": "SRC-SUPPORT",
+    "name": "客服值班记录",
+    "uri": "kb://support/shift-1207",
+    "status": "active"
+  }
+]
