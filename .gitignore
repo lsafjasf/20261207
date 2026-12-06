@@ -1,0 +1,8 @@
+# 运行时数据与 JSON 投递产物
+/data/
+*.tmp
+
+# 编译产物
+/deckflow
+*.test
+*.out
