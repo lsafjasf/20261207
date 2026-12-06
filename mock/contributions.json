@@ -1,0 +1,14 @@
+[
+  {"path": "internal/auth", "user": "alice", "commits": 42, "lastCommitAt": "2026-11-20T09:00:00Z"},
+  {"path": "internal/auth", "user": "bob", "commits": 18, "lastCommitAt": "2026-08-15T09:00:00Z"},
+  {"path": "internal/auth", "user": "carol", "commits": 7, "lastCommitAt": "2026-03-01T09:00:00Z"},
+  {"path": "internal/auth/login", "user": "bob", "commits": 12, "lastCommitAt": "2026-09-10T09:00:00Z"},
+  {"path": "internal/auth/login", "user": "alice", "commits": 5, "lastCommitAt": "2026-05-01T09:00:00Z"},
+  {"path": "internal/billing", "user": "carol", "commits": 30, "lastCommitAt": "2026-10-25T09:00:00Z"},
+  {"path": "internal/billing", "user": "dave", "commits": 26, "lastCommitAt": "2026-11-30T09:00:00Z"},
+  {"path": "internal/billing", "user": "alice", "commits": 4, "lastCommitAt": "2026-02-01T09:00:00Z"},
+  {"path": "internal/billing/invoice", "user": "dave", "commits": 20, "lastCommitAt": "2026-11-28T09:00:00Z"},
+  {"path": "internal/billing/invoice", "user": "carol", "commits": 9, "lastCommitAt": "2026-07-01T09:00:00Z"},
+  {"path": "docs", "user": "erin", "commits": 15, "lastCommitAt": "2026-12-01T09:00:00Z"},
+  {"path": "docs", "user": "alice", "commits": 2, "lastCommitAt": "2026-01-10T09:00:00Z"}
+]

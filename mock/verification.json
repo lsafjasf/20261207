@@ -1,0 +1,6 @@
+[
+  {"user": "alice", "verifiedAt": "2026-11-25T10:00:00Z", "snapshots": 6},
+  {"user": "carol", "verifiedAt": "2026-10-30T10:00:00Z", "snapshots": 4},
+  {"user": "dave", "verifiedAt": "2025-12-01T10:00:00Z", "snapshots": 2},
+  {"user": "erin", "verifiedAt": "2026-11-15T10:00:00Z", "snapshots": 3}
+]

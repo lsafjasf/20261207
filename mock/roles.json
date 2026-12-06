@@ -1,0 +1,9 @@
+[
+  {"user": "alice", "role": "tech_lead", "effectiveFrom": "2026-01-01T00:00:00Z", "version": 1},
+  {"user": "bob", "role": "maintainer", "effectiveFrom": "2026-01-01T00:00:00Z", "version": 1},
+  {"user": "carol", "role": "tech_lead", "effectiveFrom": "2026-06-01T00:00:00Z", "version": 2},
+  {"user": "dave", "role": "maintainer", "effectiveFrom": "2026-01-01T00:00:00Z", "version": 1},
+  {"user": "erin", "role": "contributor", "effectiveFrom": "2026-01-01T00:00:00Z", "version": 1},
+  {"user": "bob", "role": "contributor", "effectiveFrom": "2026-10-01T00:00:00Z", "version": 3},
+  {"user": "dave", "role": "former_owner", "effectiveFrom": "2026-11-01T00:00:00Z", "version": 3}
+]
