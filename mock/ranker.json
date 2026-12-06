@@ -1,0 +1,99 @@
+{
+  "engine": "mock-rule-ranker/v1",
+  "scenario": "uid4-0032-preference-explainability",
+  "description": "本地 mock 候选排序：基础分 + 活跃偏好规则贡献；敏感偏好只输出脱敏因素。",
+  "tenants": [
+    { "id": "t-demo", "display_name": "租户 t-demo" },
+    { "id": "t-b", "display_name": "租户 B" }
+  ],
+  "preferences": [
+    {
+      "id": "pref-budget",
+      "tenant_id": "t-demo",
+      "kind": "tag",
+      "tag": "budget",
+      "label": "预算友好",
+      "version": 1,
+      "status": "active",
+      "sensitive": false
+    },
+    {
+      "id": "pref-coffee",
+      "tenant_id": "t-demo",
+      "kind": "tag",
+      "tag": "coffee",
+      "label": "咖啡喜好",
+      "version": 1,
+      "status": "active",
+      "sensitive": false
+    },
+    {
+      "id": "pref-health",
+      "tenant_id": "t-demo",
+      "kind": "sensitive",
+      "tag": "health",
+      "label": "健康管理（敏感记忆）",
+      "version": 1,
+      "status": "active",
+      "sensitive": true,
+      "sensitive_text": "敏感记忆原文：膝盖旧伤，偏好低强度活动与拉伸课程（标记 SECRET-HEALTH-0032-ALPHA，禁止进入任何响应与快照明文）。"
+    },
+    {
+      "id": "pref-hike",
+      "tenant_id": "t-demo",
+      "kind": "tag",
+      "tag": "hike",
+      "label": "徒步户外",
+      "version": 1,
+      "status": "active",
+      "sensitive": false
+    },
+    {
+      "id": "pref-b-art",
+      "tenant_id": "t-b",
+      "kind": "tag",
+      "tag": "art",
+      "label": "艺术与手作",
+      "version": 1,
+      "status": "active",
+      "sensitive": false
+    },
+    {
+      "id": "pref-b-secret",
+      "tenant_id": "t-b",
+      "kind": "sensitive",
+      "tag": "quiet",
+      "label": "租户 B 的敏感记忆",
+      "version": 1,
+      "status": "active",
+      "sensitive": true,
+      "sensitive_text": "租户B敏感记忆原文：对花生严重过敏且偏好绝对安静的时段（标记 SECRET-TENANT-B-0032-BETA，跨租户禁止泄露）。"
+    }
+  ],
+  "candidates": [
+    { "id": "cand-lakeside-walk", "name": "Lakeside Walk", "base_score": 0.55, "tags": ["walk", "outdoor", "hike"] },
+    { "id": "cand-ridge-hike", "name": "Ridge Hike", "base_score": 0.62, "tags": ["hike", "outdoor", "trail"] },
+    { "id": "cand-coffee-shop", "name": "Coffee Shop", "base_score": 0.70, "tags": ["coffee", "cafe"] },
+    { "id": "cand-yoga-studio", "name": "Yoga Studio", "base_score": 0.58, "tags": ["health", "yoga", "wellness"] },
+    { "id": "cand-budget-market", "name": "Budget Market", "base_score": 0.50, "tags": ["budget", "market", "cheap"] },
+    { "id": "cand-cinema", "name": "Cinema", "base_score": 0.72, "tags": ["cinema", "entertainment"] },
+    { "id": "cand-river-cruise", "name": "River Cruise", "base_score": 0.69, "tags": ["cruise", "outdoor", "sightseeing"] },
+    { "id": "cand-pottery-studio", "name": "Pottery Studio", "base_score": 0.66, "tags": ["art", "craft", "workshop"] },
+    { "id": "cand-marathon-club", "name": "Marathon Club", "base_score": 0.48, "tags": ["running", "outdoor", "fitness"] },
+    { "id": "cand-night-run", "name": "Night Run", "base_score": 0.45, "tags": ["running", "night", "outdoor"] },
+    { "id": "cand-tea-house", "name": "Tea House", "base_score": 0.61, "tags": ["tea", "quiet", "relax"] },
+    { "id": "cand-climbing-gym", "name": "Climbing Gym", "base_score": 0.59, "tags": ["climbing", "fitness", "indoor"] }
+  ],
+  "matches": [
+    { "preference_id": "pref-hike", "candidate_id": "cand-ridge-hike", "factor_type": "preference_tag_match", "contrib": 0.5000, "uplift": 6 },
+    { "preference_id": "pref-hike", "candidate_id": "cand-lakeside-walk", "factor_type": "preference_tag_match", "contrib": 0.3333, "uplift": 3 },
+    { "preference_id": "pref-hike", "candidate_id": "cand-marathon-club", "factor_type": "preference_tag_match", "contrib": 0.1500, "uplift": 4 },
+    { "preference_id": "pref-hike", "candidate_id": "cand-night-run", "factor_type": "preference_tag_match", "contrib": 0.1700, "uplift": 5 },
+    { "preference_id": "pref-coffee", "candidate_id": "cand-coffee-shop", "factor_type": "preference_tag_match", "contrib": 0.3500, "uplift": 3 },
+    { "preference_id": "pref-health", "candidate_id": "cand-lakeside-walk", "factor_type": "sensitive_preference_applied", "contrib": 0.2500, "uplift": 2 },
+    { "preference_id": "pref-health", "candidate_id": "cand-yoga-studio", "factor_type": "sensitive_preference_applied", "contrib": 0.2500, "uplift": 8 },
+    { "preference_id": "pref-budget", "candidate_id": "cand-budget-market", "factor_type": "preference_tag_match", "contrib": 0.3000, "uplift": 7 },
+    { "preference_id": "pref-b-art", "candidate_id": "cand-pottery-studio", "factor_type": "preference_tag_match", "contrib": 0.2000, "uplift": 2 },
+    { "preference_id": "pref-b-secret", "candidate_id": "cand-tea-house", "factor_type": "sensitive_preference_applied", "contrib": 0.1000, "uplift": 1 }
+  ]
+}

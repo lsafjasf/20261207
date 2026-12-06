@@ -1,0 +1,417 @@
+{
+  "snapshot_schema": "pref-explain-snapshot/v1",
+  "snapshot_id": "snap-20261206t173218z-b3ad73",
+  "tenant_id": "t-demo",
+  "created_at": "2026-12-06T17:32:18.280046749Z",
+  "scenario_run_id": "run-20261206T173218.280046749-6375fb",
+  "event": "preference_deleted",
+  "action": "delete",
+  "preference_id": "pref-health",
+  "preference_version": 2,
+  "memory_revision": 3,
+  "memory_versions": {
+    "pref-budget": 1,
+    "pref-coffee": 1,
+    "pref-health": 2,
+    "pref-hike": 2
+  },
+  "result": {
+    "run_id": "run-20261206T173218.280046749-6375fb",
+    "engine": "mock-rule-ranker/v1",
+    "tenant_id": "t-demo",
+    "memory_revision": 3,
+    "memory_versions": {
+      "pref-budget": 1,
+      "pref-coffee": 1,
+      "pref-health": 2,
+      "pref-hike": 2
+    },
+    "generated_at": "2026-12-06T17:32:18.280046749Z",
+    "items": [
+      {
+        "rank": 1,
+        "candidate": {
+          "id": "cand-coffee-shop",
+          "name": "Coffee Shop",
+          "base_score": 0.7,
+          "tags": [
+            "coffee",
+            "cafe"
+          ]
+        },
+        "score": 1.05,
+        "base_score": 0.7,
+        "baseline_rank": 2,
+        "delta": 1,
+        "anomaly_tags": [],
+        "anomaly": false,
+        "explanations": [
+          {
+            "preference_id": "pref-coffee",
+            "preference_version": 1,
+            "factor_type": "preference_tag_match",
+            "contrib": 0.35,
+            "uplift": 3,
+            "redacted": false
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "candidate": {
+          "id": "cand-budget-market",
+          "name": "Budget Market",
+          "base_score": 0.5,
+          "tags": [
+            "budget",
+            "market",
+            "cheap"
+          ]
+        },
+        "score": 0.8,
+        "base_score": 0.5,
+        "baseline_rank": 10,
+        "delta": 8,
+        "anomaly_tags": [
+          "rank_jump"
+        ],
+        "anomaly": true,
+        "explanations": [
+          {
+            "preference_id": "pref-budget",
+            "preference_version": 1,
+            "factor_type": "preference_tag_match",
+            "contrib": 0.3,
+            "uplift": 7,
+            "redacted": false
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "candidate": {
+          "id": "cand-cinema",
+          "name": "Cinema",
+          "base_score": 0.72,
+          "tags": [
+            "cinema",
+            "entertainment"
+          ]
+        },
+        "score": 0.72,
+        "base_score": 0.72,
+        "baseline_rank": 1,
+        "delta": -2,
+        "anomaly_tags": [],
+        "anomaly": false,
+        "explanations": []
+      },
+      {
+        "rank": 4,
+        "candidate": {
+          "id": "cand-river-cruise",
+          "name": "River Cruise",
+          "base_score": 0.69,
+          "tags": [
+            "cruise",
+            "outdoor",
+            "sightseeing"
+          ]
+        },
+        "score": 0.69,
+        "base_score": 0.69,
+        "baseline_rank": 3,
+        "delta": -1,
+        "anomaly_tags": [],
+        "anomaly": false,
+        "explanations": []
+      },
+      {
+        "rank": 5,
+        "candidate": {
+          "id": "cand-pottery-studio",
+          "name": "Pottery Studio",
+          "base_score": 0.66,
+          "tags": [
+            "art",
+            "craft",
+            "workshop"
+          ]
+        },
+        "score": 0.66,
+        "base_score": 0.66,
+        "baseline_rank": 4,
+        "delta": -1,
+        "anomaly_tags": [],
+        "anomaly": false,
+        "explanations": []
+      },
+      {
+        "rank": 6,
+        "candidate": {
+          "id": "cand-ridge-hike",
+          "name": "Ridge Hike",
+          "base_score": 0.62,
+          "tags": [
+            "hike",
+            "outdoor",
+            "trail"
+          ]
+        },
+        "score": 0.62,
+        "base_score": 0.62,
+        "baseline_rank": 5,
+        "delta": -1,
+        "anomaly_tags": [],
+        "anomaly": false,
+        "explanations": []
+      },
+      {
+        "rank": 7,
+        "candidate": {
+          "id": "cand-tea-house",
+          "name": "Tea House",
+          "base_score": 0.61,
+          "tags": [
+            "tea",
+            "quiet",
+            "relax"
+          ]
+        },
+        "score": 0.61,
+        "base_score": 0.61,
+        "baseline_rank": 6,
+        "delta": -1,
+        "anomaly_tags": [],
+        "anomaly": false,
+        "explanations": []
+      },
+      {
+        "rank": 8,
+        "candidate": {
+          "id": "cand-climbing-gym",
+          "name": "Climbing Gym",
+          "base_score": 0.59,
+          "tags": [
+            "climbing",
+            "fitness",
+            "indoor"
+          ]
+        },
+        "score": 0.59,
+        "base_score": 0.59,
+        "baseline_rank": 7,
+        "delta": -1,
+        "anomaly_tags": [],
+        "anomaly": false,
+        "explanations": []
+      },
+      {
+        "rank": 9,
+        "candidate": {
+          "id": "cand-yoga-studio",
+          "name": "Yoga Studio",
+          "base_score": 0.58,
+          "tags": [
+            "health",
+            "yoga",
+            "wellness"
+          ]
+        },
+        "score": 0.58,
+        "base_score": 0.58,
+        "baseline_rank": 8,
+        "delta": -1,
+        "anomaly_tags": [],
+        "anomaly": false,
+        "explanations": []
+      },
+      {
+        "rank": 10,
+        "candidate": {
+          "id": "cand-lakeside-walk",
+          "name": "Lakeside Walk",
+          "base_score": 0.55,
+          "tags": [
+            "walk",
+            "outdoor",
+            "hike"
+          ]
+        },
+        "score": 0.55,
+        "base_score": 0.55,
+        "baseline_rank": 9,
+        "delta": -1,
+        "anomaly_tags": [],
+        "anomaly": false,
+        "explanations": []
+      },
+      {
+        "rank": 11,
+        "candidate": {
+          "id": "cand-marathon-club",
+          "name": "Marathon Club",
+          "base_score": 0.48,
+          "tags": [
+            "running",
+            "outdoor",
+            "fitness"
+          ]
+        },
+        "score": 0.48,
+        "base_score": 0.48,
+        "baseline_rank": 11,
+        "delta": 0,
+        "anomaly_tags": [],
+        "anomaly": false,
+        "explanations": []
+      },
+      {
+        "rank": 12,
+        "candidate": {
+          "id": "cand-night-run",
+          "name": "Night Run",
+          "base_score": 0.45,
+          "tags": [
+            "running",
+            "night",
+            "outdoor"
+          ]
+        },
+        "score": 0.45,
+        "base_score": 0.45,
+        "baseline_rank": 12,
+        "delta": 0,
+        "anomaly_tags": [],
+        "anomaly": false,
+        "explanations": []
+      }
+    ],
+    "anomalies": {
+      "count": 1,
+      "items": [
+        {
+          "rank": 2,
+          "candidate_id": "cand-budget-market",
+          "tags": [
+            "rank_jump"
+          ]
+        }
+      ]
+    }
+  },
+  "diff": [
+    {
+      "candidate_id": "cand-coffee-shop",
+      "before_rank": 1,
+      "after_rank": 1,
+      "delta": 0,
+      "attribution": []
+    },
+    {
+      "candidate_id": "cand-budget-market",
+      "before_rank": 3,
+      "after_rank": 2,
+      "delta": 1,
+      "attribution": []
+    },
+    {
+      "candidate_id": "cand-cinema",
+      "before_rank": 5,
+      "after_rank": 3,
+      "delta": 2,
+      "attribution": []
+    },
+    {
+      "candidate_id": "cand-river-cruise",
+      "before_rank": 6,
+      "after_rank": 4,
+      "delta": 2,
+      "attribution": []
+    },
+    {
+      "candidate_id": "cand-pottery-studio",
+      "before_rank": 7,
+      "after_rank": 5,
+      "delta": 2,
+      "attribution": []
+    },
+    {
+      "candidate_id": "cand-ridge-hike",
+      "before_rank": 8,
+      "after_rank": 6,
+      "delta": 2,
+      "attribution": []
+    },
+    {
+      "candidate_id": "cand-tea-house",
+      "before_rank": 9,
+      "after_rank": 7,
+      "delta": 2,
+      "attribution": []
+    },
+    {
+      "candidate_id": "cand-climbing-gym",
+      "before_rank": 10,
+      "after_rank": 8,
+      "delta": 2,
+      "attribution": []
+    },
+    {
+      "candidate_id": "cand-yoga-studio",
+      "before_rank": 2,
+      "after_rank": 9,
+      "delta": -7,
+      "attribution": [
+        "pref-health"
+      ]
+    },
+    {
+      "candidate_id": "cand-lakeside-walk",
+      "before_rank": 4,
+      "after_rank": 10,
+      "delta": -6,
+      "attribution": [
+        "pref-health"
+      ]
+    },
+    {
+      "candidate_id": "cand-marathon-club",
+      "before_rank": 11,
+      "after_rank": 11,
+      "delta": 0,
+      "attribution": []
+    },
+    {
+      "candidate_id": "cand-night-run",
+      "before_rank": 12,
+      "after_rank": 12,
+      "delta": 0,
+      "attribution": []
+    }
+  ],
+  "invalidated_reasons": [
+    {
+      "id": "reason:t-demo:pref-health:cand-lakeside-walk",
+      "tenant_id": "t-demo",
+      "preference_id": "pref-health",
+      "candidate_id": "cand-lakeside-walk",
+      "factor_type": "sensitive_preference_applied",
+      "status": "invalidated",
+      "created_at": "2026-12-06T17:32:18.280046749Z",
+      "invalidated_at": "2026-12-06T17:32:18.280046749Z",
+      "invalidate_reason": "preference_deleted"
+    },
+    {
+      "id": "reason:t-demo:pref-health:cand-yoga-studio",
+      "tenant_id": "t-demo",
+      "preference_id": "pref-health",
+      "candidate_id": "cand-yoga-studio",
+      "factor_type": "sensitive_preference_applied",
+      "status": "invalidated",
+      "created_at": "2026-12-06T17:32:18.280046749Z",
+      "invalidated_at": "2026-12-06T17:32:18.280046749Z",
+      "invalidate_reason": "preference_deleted"
+    }
+  ]
+}

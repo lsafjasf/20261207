@@ -1,0 +1,6 @@
+/prefexplain
+/demo
+/server
+*.tmp
+*.test
+/artifacts/trace.jsonl
