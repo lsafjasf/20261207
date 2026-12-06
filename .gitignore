@@ -1,0 +1,7 @@
+# Local runtime state produced by the service.
+/data/
+*.tmp
+
+# Build artifacts.
+/commitd
+/commitd-bin
