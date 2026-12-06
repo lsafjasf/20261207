@@ -1,0 +1,6 @@
+# Generated runtime data (checkpoint + delivered JSON files)
+artifacts/runtime/
+
+# Local binaries
+*.test
+tm-bin
