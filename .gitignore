@@ -1,0 +1,7 @@
+# Runtime JSON archive created by reviewd (-data flag)
+/data/
+
+# Local binaries
+/reviewd
+*.test
+*.out
