@@ -1,0 +1,16 @@
+{
+  "source": "manual-review-2026-12-07.json",
+  "items": [
+    {
+      "decisionId": "adr-0001",
+      "action": "conclude",
+      "status": "accepted",
+      "conclusion": "评审组确认采用该方案"
+    },
+    {
+      "decisionId": "adr-0002",
+      "action": "deprecate",
+      "reason": "已被新平台取代，保留历史用于追溯差异"
+    }
+  ]
+}
