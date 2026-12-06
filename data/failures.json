@@ -1,0 +1,43 @@
+[
+  {
+    "id": "fail-0001",
+    "seq": 1,
+    "at": "2026-12-01T09:01:00+08:00",
+    "code": "invalid_input",
+    "message": "摘要条目文本为空",
+    "session_id": "sess-bad-00",
+    "source": "import-script",
+    "item_id": "bad-empty",
+    "kind": "fact",
+    "detail": {
+      "reason": "empty_text"
+    }
+  },
+  {
+    "id": "fail-0002",
+    "seq": 2,
+    "at": "2026-12-01T09:01:00+08:00",
+    "code": "invalid_input",
+    "message": "未知记忆类型: rumor",
+    "session_id": "sess-bad-00",
+    "source": "import-script",
+    "item_id": "bad-kind",
+    "kind": "rumor",
+    "detail": {
+      "reason": "unknown_kind"
+    }
+  },
+  {
+    "id": "fail-0003",
+    "seq": 3,
+    "at": "2026-12-01T09:18:00+08:00",
+    "code": "session_deleted",
+    "message": "会话已删除，拒绝重新贡献记忆: sess-mobile-04",
+    "session_id": "sess-mobile-04",
+    "source": "mobile",
+    "detail": {
+      "item_count": "4",
+      "source": "mobile"
+    }
+  }
+]

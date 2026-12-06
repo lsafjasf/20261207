@@ -1,0 +1,904 @@
+{
+  "scenario": "memory-merge-narrative-v1",
+  "ok": true,
+  "started_at": "2026-12-07T05:03:15.088367133+08:00",
+  "finished_at": "2026-12-07T05:03:15.196933129+08:00",
+  "data_dir": "data",
+  "checks": [
+    {
+      "id": "ingest-bad-session",
+      "name": "异常条目产生 2 条 invalid_item 失败记录",
+      "ok": true,
+      "detail": "rejected=2 codes=map[invalid_input:2]"
+    },
+    {
+      "id": "ingest-sess-alice-01",
+      "name": "导入会话 sess-alice-01（新建 5，去重 0，冲突 0）",
+      "ok": true,
+      "detail": "accepted=5 created=5 deduped=0 conflicts=0"
+    },
+    {
+      "id": "ingest-sess-alice-02",
+      "name": "导入会话 sess-alice-02（新建 0，去重 3，冲突 0）",
+      "ok": true,
+      "detail": "accepted=3 created=0 deduped=3 conflicts=0"
+    },
+    {
+      "id": "ingest-sess-work-03",
+      "name": "导入会话 sess-work-03（新建 3，去重 0，冲突 0）",
+      "ok": true,
+      "detail": "accepted=3 created=3 deduped=0 conflicts=0"
+    },
+    {
+      "id": "ingest-sess-mobile-04",
+      "name": "导入会话 sess-mobile-04（新建 2，去重 2，冲突 2）",
+      "ok": true,
+      "detail": "accepted=4 created=2 deduped=2 conflicts=2"
+    },
+    {
+      "id": "ingest-sess-notes-05",
+      "name": "导入会话 sess-notes-05（新建 3，去重 0，冲突 0）",
+      "ok": true,
+      "detail": "accepted=3 created=3 deduped=0 conflicts=0"
+    },
+    {
+      "id": "ingest-sess-slack-06",
+      "name": "导入会话 sess-slack-06（新建 2，去重 0，冲突 0）",
+      "ok": true,
+      "detail": "accepted=2 created=2 deduped=0 conflicts=0"
+    },
+    {
+      "id": "snapshot-after-ingest",
+      "name": "导入后历史快照已写入",
+      "ok": true,
+      "detail": "refs=15 err=\u003cnil\u003e"
+    },
+    {
+      "id": "op-cancel-stray",
+      "name": "合并提案进入 pending 并携带令牌",
+      "ok": true,
+      "detail": "op=op-0001 token=c0fe0f1f5f6a"
+    },
+    {
+      "id": "op-cancel-stray",
+      "name": "提案可取消且不产生改动",
+      "ok": true,
+      "detail": "status=canceled err=\u003cnil\u003e"
+    },
+    {
+      "id": "op-merge",
+      "name": "合并预览列出两条同类型记忆",
+      "ok": true,
+      "detail": "合并 2 条 fact 记忆"
+    },
+    {
+      "id": "op-merge-bad-token",
+      "name": "错误确认令牌被拒绝",
+      "ok": true,
+      "detail": "bad_confirmation_token: 确认令牌不匹配"
+    },
+    {
+      "id": "op-merge-still-pending",
+      "name": "令牌错误后计划仍为 pending",
+      "ok": true,
+      "detail": "status=pending"
+    },
+    {
+      "id": "op-merge-confirm",
+      "name": "合并已应用且规范记忆为 e1",
+      "ok": true,
+      "detail": "2 条同类型记忆合并为 mem-0011"
+    },
+    {
+      "id": "op-merge-idempotent",
+      "name": "重复确认幂等返回同一结果",
+      "ok": true,
+      "detail": "err=\u003cnil\u003e"
+    },
+    {
+      "id": "op-merge-effects",
+      "name": "规范文本/指纹更新，e2 标记 merged",
+      "ok": true,
+      "detail": "canonical occ=2 sources=2; e2 status=merged"
+    },
+    {
+      "id": "op-split-confirm",
+      "name": "拆分产出两条新记忆",
+      "ok": true,
+      "detail": "记忆 mem-0008 拆分为 2 条：[mem-0016 mem-0017]"
+    },
+    {
+      "id": "op-split-effects",
+      "name": "原记忆标记 split，两个片段均为 active fact",
+      "ok": true,
+      "detail": "source status=split splitInto=[mem-0016 mem-0017]"
+    },
+    {
+      "id": "op-promote-not-automatic",
+      "name": "确认前任务仍是 temporary task",
+      "ok": true,
+      "detail": "kind=task temporary=true"
+    },
+    {
+      "id": "op-promote-effects",
+      "name": "确认后变为长期 preference 并记录操作来源",
+      "ok": true,
+      "detail": "kind=preference temporary=false promotedBy=op-0004"
+    },
+    {
+      "id": "conflict-editor-accept",
+      "name": "编辑器冲突接受 VS Code 候选，Neovim 现行被取代",
+      "ok": true,
+      "detail": "resolution=accept_candidate canonical=mem-0009 d1=active c1=superseded-\u003emem-0009"
+    },
+    {
+      "id": "conflict-test-keep",
+      "name": "测试命令冲突保留 make verify 现行，go test 候选作废",
+      "ok": true,
+      "detail": "resolution=keep_current canonical=mem-0005 a5=active d4=superseded"
+    },
+    {
+      "id": "guard-cross-kind-merge",
+      "name": "跨类型合并被拒绝",
+      "ok": true,
+      "detail": "kind_mismatch: 合并不允许跨类型：mem-0001 是 fact，而 mem-0002 是 preference"
+    },
+    {
+      "id": "guard-split-parts",
+      "name": "拆分片段不足被拒绝",
+      "ok": true,
+      "detail": "invalid_input: 拆分至少需要两个片段"
+    },
+    {
+      "id": "snapshot-after-ops",
+      "name": "操作后历史快照已写入（17 条记忆投影）",
+      "ok": true,
+      "detail": "refs=17 err=\u003cnil\u003e"
+    },
+    {
+      "id": "delete-session",
+      "name": "删除移动端会话并写入墓碑与历史",
+      "ok": true,
+      "detail": "err=\u003cnil\u003e"
+    },
+    {
+      "id": "snapshot-after-delete",
+      "name": "删除会话后快照仍为 17 条记忆投影",
+      "ok": true,
+      "detail": "refs=17 err=\u003cnil\u003e"
+    },
+    {
+      "id": "replay-sess-alice-01",
+      "name": "重复回放 sess-alice-01：事件全部幂等、无新建、无条目失败",
+      "ok": true,
+      "detail": "items=5 idempotent=5 created=0 rejected=0"
+    },
+    {
+      "id": "replay-sess-alice-02",
+      "name": "重复回放 sess-alice-02：事件全部幂等、无新建、无条目失败",
+      "ok": true,
+      "detail": "items=3 idempotent=3 created=0 rejected=0"
+    },
+    {
+      "id": "replay-sess-work-03",
+      "name": "重复回放 sess-work-03：事件全部幂等、无新建、无条目失败",
+      "ok": true,
+      "detail": "items=3 idempotent=3 created=0 rejected=0"
+    },
+    {
+      "id": "replay-deleted-session",
+      "name": "已删除会话的重复回放被拒绝并记录失败",
+      "ok": true,
+      "detail": "session_deleted: 会话 sess-mobile-04 已删除，不能重新贡献记忆"
+    },
+    {
+      "id": "replay-sess-notes-05",
+      "name": "重复回放 sess-notes-05：事件全部幂等、无新建、无条目失败",
+      "ok": true,
+      "detail": "items=3 idempotent=3 created=0 rejected=0"
+    },
+    {
+      "id": "replay-sess-slack-06",
+      "name": "重复回放 sess-slack-06：事件全部幂等、无新建、无条目失败",
+      "ok": true,
+      "detail": "items=2 idempotent=2 created=0 rejected=0"
+    },
+    {
+      "id": "replay-total-idempotent",
+      "name": "活跃会话共 16 个事件全部幂等",
+      "ok": true,
+      "detail": "idempotent=16 activeItems=16"
+    },
+    {
+      "id": "snapshot-after-replay",
+      "name": "重复回放后快照仍为 17 条记忆投影",
+      "ok": true,
+      "detail": "refs=17 err=\u003cnil\u003e"
+    },
+    {
+      "id": "occ-sess-alice-01/a1",
+      "name": "重复叙述按指纹去重并累计来源 sess-alice-01/a1",
+      "ok": true,
+      "detail": "occurrences=3 sources=3 want=3"
+    },
+    {
+      "id": "occ-sess-alice-01/a2",
+      "name": "重复叙述按指纹去重并累计来源 sess-alice-01/a2",
+      "ok": true,
+      "detail": "occurrences=2 sources=2 want=2"
+    },
+    {
+      "id": "occ-sess-alice-01/a3",
+      "name": "重复叙述按指纹去重并累计来源 sess-alice-01/a3",
+      "ok": true,
+      "detail": "occurrences=2 sources=2 want=2"
+    },
+    {
+      "id": "occ-sess-work-03/c2",
+      "name": "重复叙述按指纹去重并累计来源 sess-work-03/c2",
+      "ok": true,
+      "detail": "occurrences=2 sources=2 want=2"
+    },
+    {
+      "id": "type-separation",
+      "name": "临时任务不自动升级：仅剩 a3/c2 两条 task 且都带 temporary 标记",
+      "ok": true,
+      "detail": "taskCount=2 promotedKind=preference"
+    },
+    {
+      "id": "failures-ledger",
+      "name": "失败记录共 3 条：2 条 invalid_item + 1 条 session_deleted",
+      "ok": true,
+      "detail": "total=3 codes=map[invalid_input:2 session_deleted:1]"
+    },
+    {
+      "id": "failures-detail",
+      "name": "失败记录可定位到具体条目与会话",
+      "ok": true,
+      "detail": "empty=true kind=true deleted=true"
+    },
+    {
+      "id": "operations-ledger",
+      "name": "操作台账：6 个计划，5 个已应用，1 个已取消",
+      "ok": true,
+      "detail": "total=6 status=map[applied:5 canceled:1]"
+    },
+    {
+      "id": "history-ledger",
+      "name": "历史版本/快照条目齐全（4 快照、17 新建、5 操作应用、1 取消、2 冲突开启、1 会话删除）",
+      "ok": true,
+      "detail": "types=map[conflict_opened:2 conflict_resolved:6 ingest_rejected:1 memory_created:17 memory_merged:2 memory_promoted:1 memory_split:1 operation_applied:5 operation_canceled:1 operation_prepared:6 session_deleted:1 snapshot:4] total=47"
+    },
+    {
+      "id": "sessions-ledger",
+      "name": "会话台账共 7 个，其中 1 个已删除墓碑",
+      "ok": true,
+      "detail": "sessions=7 deleted=1"
+    },
+    {
+      "id": "final-stats",
+      "name": "最终计数符合剧情预期（17 记忆 / 13 active / 0 开放冲突 / 2 临时）",
+      "ok": true,
+      "detail": "stats={Sessions:7 DeletedSessions:1 Memories:17 LongTerm:15 Temporary:2 Active:13 Conflicted:0 ConflictsOpen:0 Operations:6 OperationsApplied:5 HistoryEntries:47 Failures:3 Snapshots:4}"
+    },
+    {
+      "id": "disk-snapshot-digest-01-after-ingest",
+      "name": "历史快照摘要自洽: 01-after-ingest",
+      "ok": true,
+      "detail": "stored=67f7b73ef1f34721 recomputed=67f7b73ef1f34721 refs=15"
+    },
+    {
+      "id": "disk-snapshot-digest-02-after-operations",
+      "name": "历史快照摘要自洽: 02-after-operations",
+      "ok": true,
+      "detail": "stored=c15a1b1059d75bb2 recomputed=c15a1b1059d75bb2 refs=17"
+    },
+    {
+      "id": "disk-snapshot-digest-03-after-session-delete",
+      "name": "历史快照摘要自洽: 03-after-session-delete",
+      "ok": true,
+      "detail": "stored=c15a1b1059d75bb2 recomputed=c15a1b1059d75bb2 refs=17"
+    },
+    {
+      "id": "disk-snapshot-digest-04-after-replay",
+      "name": "历史快照摘要自洽: 04-after-replay",
+      "ok": true,
+      "detail": "stored=c15a1b1059d75bb2 recomputed=c15a1b1059d75bb2 refs=17"
+    },
+    {
+      "id": "disk-snapshot-present",
+      "name": "历史快照数量",
+      "ok": true,
+      "detail": "found 4 snapshots"
+    },
+    {
+      "id": "disk-snapshot-final-matches-memories",
+      "name": "最终历史快照与 memories.json 一致",
+      "ok": true,
+      "detail": "snapshot=c15a1b1059d75bb2(17 refs) memories=c15a1b1059d75bb2(17 records)"
+    },
+    {
+      "id": "disk-snapshots-all",
+      "name": "磁盘上的历史快照摘要与最终状态全部核对通过",
+      "ok": true,
+      "detail": "checks=6"
+    },
+    {
+      "id": "disk-failure-count-invalid_input",
+      "name": "失败记录数量: invalid_input",
+      "ok": true,
+      "detail": "expected=2 actual=2"
+    },
+    {
+      "id": "disk-failure-count-session_deleted",
+      "name": "失败记录数量: session_deleted",
+      "ok": true,
+      "detail": "expected=1 actual=1"
+    },
+    {
+      "id": "disk-failures-all",
+      "name": "磁盘上的失败记录数量与预期一致",
+      "ok": true,
+      "detail": "checks=2"
+    },
+    {
+      "id": "disk-reload",
+      "name": "重启式重载后记忆/失败/快照计数一致",
+      "ok": true,
+      "detail": "memories=17 failures=3 snapshots=4 opsApplied=5"
+    }
+  ],
+  "counts": {
+    "active": 13,
+    "checks_failed": 0,
+    "checks_passed": 57,
+    "checks_total": 57,
+    "conflicted": 0,
+    "conflicts_open": 0,
+    "deleted_sessions": 1,
+    "failures": 3,
+    "history_entries": 47,
+    "long_term": 15,
+    "memories": 17,
+    "operations": 6,
+    "operations_applied": 5,
+    "sessions": 7,
+    "snapshots": 4,
+    "temporary": 2
+  },
+  "failure_records": [
+    {
+      "id": "fail-0001",
+      "seq": 1,
+      "at": "2026-12-01T09:01:00+08:00",
+      "code": "invalid_input",
+      "message": "摘要条目文本为空",
+      "session_id": "sess-bad-00",
+      "source": "import-script",
+      "item_id": "bad-empty",
+      "kind": "fact",
+      "detail": {
+        "reason": "empty_text"
+      }
+    },
+    {
+      "id": "fail-0002",
+      "seq": 2,
+      "at": "2026-12-01T09:01:00+08:00",
+      "code": "invalid_input",
+      "message": "未知记忆类型: rumor",
+      "session_id": "sess-bad-00",
+      "source": "import-script",
+      "item_id": "bad-kind",
+      "kind": "rumor",
+      "detail": {
+        "reason": "unknown_kind"
+      }
+    },
+    {
+      "id": "fail-0003",
+      "seq": 3,
+      "at": "2026-12-01T09:18:00+08:00",
+      "code": "session_deleted",
+      "message": "会话已删除，拒绝重新贡献记忆: sess-mobile-04",
+      "session_id": "sess-mobile-04",
+      "source": "mobile",
+      "detail": {
+        "item_count": "4",
+        "source": "mobile"
+      }
+    }
+  ],
+  "snapshots": [
+    {
+      "label": "01-after-ingest",
+      "at": "2026-12-01T09:13:00+08:00",
+      "digest": "67f7b73ef1f34721",
+      "refs": [
+        {
+          "id": "mem-0001",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "39df11680ec99b31"
+        },
+        {
+          "id": "mem-0002",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "93b5848b4874ee14"
+        },
+        {
+          "id": "mem-0003",
+          "kind": "task",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "2b3621859a7aa7bc"
+        },
+        {
+          "id": "mem-0004",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "b8a9bd8cd96dfc61"
+        },
+        {
+          "id": "mem-0005",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "cc11d506799096d1"
+        },
+        {
+          "id": "mem-0006",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "24107d3058578f1c"
+        },
+        {
+          "id": "mem-0007",
+          "kind": "task",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "60aec7597cbbdaed"
+        },
+        {
+          "id": "mem-0008",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "f92abf5db33b9c37"
+        },
+        {
+          "id": "mem-0009",
+          "kind": "preference",
+          "status": "conflicted",
+          "version": 1,
+          "fingerprint": "79f37e6dfd410dfe"
+        },
+        {
+          "id": "mem-0010",
+          "kind": "preference",
+          "status": "conflicted",
+          "version": 1,
+          "fingerprint": "4624ddb8356833d8"
+        },
+        {
+          "id": "mem-0011",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "d9d2fe826aff63cd"
+        },
+        {
+          "id": "mem-0012",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "504d6e85ec23e526"
+        },
+        {
+          "id": "mem-0013",
+          "kind": "task",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "033ac86c360a65b8"
+        },
+        {
+          "id": "mem-0014",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "801462a45e794df1"
+        },
+        {
+          "id": "mem-0015",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "e2fec5bdaad2227b"
+        }
+      ]
+    },
+    {
+      "label": "02-after-operations",
+      "at": "2026-12-01T09:15:00+08:00",
+      "digest": "c15a1b1059d75bb2",
+      "refs": [
+        {
+          "id": "mem-0001",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "39df11680ec99b31"
+        },
+        {
+          "id": "mem-0002",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "93b5848b4874ee14"
+        },
+        {
+          "id": "mem-0003",
+          "kind": "task",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "2b3621859a7aa7bc"
+        },
+        {
+          "id": "mem-0004",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "b8a9bd8cd96dfc61"
+        },
+        {
+          "id": "mem-0005",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "cc11d506799096d1"
+        },
+        {
+          "id": "mem-0006",
+          "kind": "preference",
+          "status": "superseded",
+          "version": 1,
+          "fingerprint": "24107d3058578f1c"
+        },
+        {
+          "id": "mem-0007",
+          "kind": "task",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "60aec7597cbbdaed"
+        },
+        {
+          "id": "mem-0008",
+          "kind": "fact",
+          "status": "split",
+          "version": 2,
+          "fingerprint": "f92abf5db33b9c37"
+        },
+        {
+          "id": "mem-0009",
+          "kind": "preference",
+          "status": "active",
+          "version": 2,
+          "fingerprint": "79f37e6dfd410dfe"
+        },
+        {
+          "id": "mem-0010",
+          "kind": "preference",
+          "status": "superseded",
+          "version": 1,
+          "fingerprint": "4624ddb8356833d8"
+        },
+        {
+          "id": "mem-0011",
+          "kind": "fact",
+          "status": "active",
+          "version": 2,
+          "fingerprint": "6b7aede968d148a9"
+        },
+        {
+          "id": "mem-0012",
+          "kind": "fact",
+          "status": "merged",
+          "version": 1,
+          "fingerprint": "504d6e85ec23e526"
+        },
+        {
+          "id": "mem-0013",
+          "kind": "preference",
+          "status": "active",
+          "version": 2,
+          "fingerprint": "978899b0b951cd7c"
+        },
+        {
+          "id": "mem-0014",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "801462a45e794df1"
+        },
+        {
+          "id": "mem-0015",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "e2fec5bdaad2227b"
+        },
+        {
+          "id": "mem-0016",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "f1a2ec8bd24875ae"
+        },
+        {
+          "id": "mem-0017",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "7bbde8d7e0fe1da6"
+        }
+      ]
+    },
+    {
+      "label": "03-after-session-delete",
+      "at": "2026-12-01T09:16:00+08:00",
+      "digest": "c15a1b1059d75bb2",
+      "refs": [
+        {
+          "id": "mem-0001",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "39df11680ec99b31"
+        },
+        {
+          "id": "mem-0002",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "93b5848b4874ee14"
+        },
+        {
+          "id": "mem-0003",
+          "kind": "task",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "2b3621859a7aa7bc"
+        },
+        {
+          "id": "mem-0004",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "b8a9bd8cd96dfc61"
+        },
+        {
+          "id": "mem-0005",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "cc11d506799096d1"
+        },
+        {
+          "id": "mem-0006",
+          "kind": "preference",
+          "status": "superseded",
+          "version": 1,
+          "fingerprint": "24107d3058578f1c"
+        },
+        {
+          "id": "mem-0007",
+          "kind": "task",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "60aec7597cbbdaed"
+        },
+        {
+          "id": "mem-0008",
+          "kind": "fact",
+          "status": "split",
+          "version": 2,
+          "fingerprint": "f92abf5db33b9c37"
+        },
+        {
+          "id": "mem-0009",
+          "kind": "preference",
+          "status": "active",
+          "version": 2,
+          "fingerprint": "79f37e6dfd410dfe"
+        },
+        {
+          "id": "mem-0010",
+          "kind": "preference",
+          "status": "superseded",
+          "version": 1,
+          "fingerprint": "4624ddb8356833d8"
+        },
+        {
+          "id": "mem-0011",
+          "kind": "fact",
+          "status": "active",
+          "version": 2,
+          "fingerprint": "6b7aede968d148a9"
+        },
+        {
+          "id": "mem-0012",
+          "kind": "fact",
+          "status": "merged",
+          "version": 1,
+          "fingerprint": "504d6e85ec23e526"
+        },
+        {
+          "id": "mem-0013",
+          "kind": "preference",
+          "status": "active",
+          "version": 2,
+          "fingerprint": "978899b0b951cd7c"
+        },
+        {
+          "id": "mem-0014",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "801462a45e794df1"
+        },
+        {
+          "id": "mem-0015",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "e2fec5bdaad2227b"
+        },
+        {
+          "id": "mem-0016",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "f1a2ec8bd24875ae"
+        },
+        {
+          "id": "mem-0017",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "7bbde8d7e0fe1da6"
+        }
+      ]
+    },
+    {
+      "label": "04-after-replay",
+      "at": "2026-12-01T09:19:00+08:00",
+      "digest": "c15a1b1059d75bb2",
+      "refs": [
+        {
+          "id": "mem-0001",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "39df11680ec99b31"
+        },
+        {
+          "id": "mem-0002",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "93b5848b4874ee14"
+        },
+        {
+          "id": "mem-0003",
+          "kind": "task",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "2b3621859a7aa7bc"
+        },
+        {
+          "id": "mem-0004",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "b8a9bd8cd96dfc61"
+        },
+        {
+          "id": "mem-0005",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "cc11d506799096d1"
+        },
+        {
+          "id": "mem-0006",
+          "kind": "preference",
+          "status": "superseded",
+          "version": 1,
+          "fingerprint": "24107d3058578f1c"
+        },
+        {
+          "id": "mem-0007",
+          "kind": "task",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "60aec7597cbbdaed"
+        },
+        {
+          "id": "mem-0008",
+          "kind": "fact",
+          "status": "split",
+          "version": 2,
+          "fingerprint": "f92abf5db33b9c37"
+        },
+        {
+          "id": "mem-0009",
+          "kind": "preference",
+          "status": "active",
+          "version": 2,
+          "fingerprint": "79f37e6dfd410dfe"
+        },
+        {
+          "id": "mem-0010",
+          "kind": "preference",
+          "status": "superseded",
+          "version": 1,
+          "fingerprint": "4624ddb8356833d8"
+        },
+        {
+          "id": "mem-0011",
+          "kind": "fact",
+          "status": "active",
+          "version": 2,
+          "fingerprint": "6b7aede968d148a9"
+        },
+        {
+          "id": "mem-0012",
+          "kind": "fact",
+          "status": "merged",
+          "version": 1,
+          "fingerprint": "504d6e85ec23e526"
+        },
+        {
+          "id": "mem-0013",
+          "kind": "preference",
+          "status": "active",
+          "version": 2,
+          "fingerprint": "978899b0b951cd7c"
+        },
+        {
+          "id": "mem-0014",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "801462a45e794df1"
+        },
+        {
+          "id": "mem-0015",
+          "kind": "preference",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "e2fec5bdaad2227b"
+        },
+        {
+          "id": "mem-0016",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "f1a2ec8bd24875ae"
+        },
+        {
+          "id": "mem-0017",
+          "kind": "fact",
+          "status": "active",
+          "version": 1,
+          "fingerprint": "7bbde8d7e0fe1da6"
+        }
+      ]
+    }
+  ]
+}

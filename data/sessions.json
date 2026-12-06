@@ -1,0 +1,66 @@
+[
+  {
+    "id": "sess-bad-00",
+    "source": "import-script",
+    "label": "异常导入批次",
+    "status": "active",
+    "created_at": "2026-12-01T09:01:00+08:00",
+    "ingest_count": 1,
+    "item_count": 2
+  },
+  {
+    "id": "sess-alice-01",
+    "source": "codex-cli",
+    "label": "Alice 的 Codex 会话",
+    "status": "active",
+    "created_at": "2026-12-01T09:03:00+08:00",
+    "ingest_count": 2,
+    "item_count": 10
+  },
+  {
+    "id": "sess-alice-02",
+    "source": "chat",
+    "label": "Alice 的聊天摘要",
+    "status": "active",
+    "created_at": "2026-12-01T09:05:00+08:00",
+    "ingest_count": 2,
+    "item_count": 6
+  },
+  {
+    "id": "sess-work-03",
+    "source": "vscode",
+    "label": "工作区会话",
+    "status": "active",
+    "created_at": "2026-12-01T09:07:00+08:00",
+    "ingest_count": 2,
+    "item_count": 6
+  },
+  {
+    "id": "sess-mobile-04",
+    "source": "mobile",
+    "label": "移动端会话（随后删除）",
+    "status": "deleted",
+    "created_at": "2026-12-01T09:09:00+08:00",
+    "deleted_at": "2026-12-01T09:16:00+08:00",
+    "ingest_count": 1,
+    "item_count": 4
+  },
+  {
+    "id": "sess-notes-05",
+    "source": "notes",
+    "label": "笔记摘录",
+    "status": "active",
+    "created_at": "2026-12-01T09:11:00+08:00",
+    "ingest_count": 2,
+    "item_count": 6
+  },
+  {
+    "id": "sess-slack-06",
+    "source": "slack",
+    "label": "频道讨论",
+    "status": "active",
+    "created_at": "2026-12-01T09:13:00+08:00",
+    "ingest_count": 2,
+    "item_count": 4
+  }
+]

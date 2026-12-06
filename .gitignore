@@ -1,0 +1,10 @@
+# Go build outputs
+/memoryd
+/mockreplay
+*.test
+*.out
+
+# Local editor/OS noise
+.idea/
+.vscode/
+.DS_Store

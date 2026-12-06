@@ -1,0 +1,40 @@
+[
+  {
+    "id": "conf-0001",
+    "topic": "editor",
+    "kind": "preference",
+    "status": "resolved",
+    "canonical_id": "mem-0009",
+    "candidate_id": "mem-0009",
+    "canonical_text": "用户现在首选编辑器是 VS Code，已改用远程容器开发",
+    "candidate_text": "用户现在首选编辑器是 VS Code，已改用远程容器开发",
+    "canonical_value": "vscode",
+    "candidate_value": "vscode",
+    "candidate_session": "sess-mobile-04",
+    "opened_at": "2026-12-01T09:09:00+08:00",
+    "resolved_at": "2026-12-01T09:15:00+08:00",
+    "resolution": "accept_candidate",
+    "resolved_by": "operator-alice",
+    "resolved_operation_id": "op-0005",
+    "canonical_after_text": "用户现在首选编辑器是 VS Code，已改用远程容器开发"
+  },
+  {
+    "id": "conf-0002",
+    "topic": "test-command",
+    "kind": "preference",
+    "status": "resolved",
+    "canonical_id": "mem-0005",
+    "candidate_id": "mem-0010",
+    "canonical_text": "用户习惯用 make verify 一键完成格式化、测试与回放",
+    "candidate_text": "验证应该直接运行 go test ./...，不要依赖 Makefile",
+    "canonical_value": "make-verify",
+    "candidate_value": "go-test",
+    "candidate_session": "sess-mobile-04",
+    "opened_at": "2026-12-01T09:09:00+08:00",
+    "resolved_at": "2026-12-01T09:15:00+08:00",
+    "resolution": "keep_current",
+    "resolved_by": "operator-alice",
+    "resolved_operation_id": "op-0006",
+    "canonical_after_text": "用户习惯用 make verify 一键完成格式化、测试与回放"
+  }
+]

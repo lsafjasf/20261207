@@ -1,0 +1,236 @@
+[
+  {
+    "id": "op-0001",
+    "type": "merge",
+    "status": "canceled",
+    "token": "c0fe0f1f5f6a",
+    "actor": "replay",
+    "request": {
+      "type": "merge",
+      "memory_ids": [
+        "mem-0003",
+        "mem-0007"
+      ],
+      "actor": "replay"
+    },
+    "preview": {
+      "title": "合并 2 条 task 记忆",
+      "lines": [
+        "  - [mem-0003] 完成记忆合并服务的 JSON 文件持久化与原子写",
+        "  - [mem-0007] 核对 mock 回放里的失败记录与历史快照",
+        "合并后规范文本：完成记忆合并服务的 JSON 文件持久化与原子写"
+      ],
+      "affected_ids": [
+        "mem-0003",
+        "mem-0007"
+      ]
+    },
+    "created_at": "2026-12-01T09:15:00+08:00",
+    "expires_at": "2026-12-01T09:25:00+08:00",
+    "canceled_at": "2026-12-01T09:15:00+08:00"
+  },
+  {
+    "id": "op-0002",
+    "type": "merge",
+    "status": "applied",
+    "token": "59e88697eebe",
+    "actor": "operator-alice",
+    "request": {
+      "type": "merge",
+      "memory_ids": [
+        "mem-0011",
+        "mem-0012"
+      ],
+      "canonical_text": "项目使用 Go 1.24：go.mod 声明 go 1.24，服务仅用 Go 标准库构建",
+      "actor": "operator-alice"
+    },
+    "preview": {
+      "title": "合并 2 条 fact 记忆",
+      "lines": [
+        "  - [mem-0011] go.mod 里声明的 Go 版本是 1.24",
+        "  - [mem-0012] 这套服务要求用 Go 1.24 标准库构建",
+        "合并后规范文本：项目使用 Go 1.24：go.mod 声明 go 1.24，服务仅用 Go 标准库构建"
+      ],
+      "affected_ids": [
+        "mem-0011",
+        "mem-0012"
+      ]
+    },
+    "created_at": "2026-12-01T09:15:00+08:00",
+    "expires_at": "2026-12-01T09:25:00+08:00",
+    "applied_at": "2026-12-01T09:15:00+08:00",
+    "result": {
+      "applied_at": "2026-12-01T09:15:00+08:00",
+      "canonical_id": "mem-0011",
+      "affected_ids": [
+        "mem-0011",
+        "mem-0012"
+      ],
+      "detail": "2 条同类型记忆合并为 mem-0011"
+    }
+  },
+  {
+    "id": "op-0003",
+    "type": "split",
+    "status": "applied",
+    "token": "f838af7e1fef",
+    "actor": "operator-alice",
+    "request": {
+      "type": "split",
+      "memory_id": "mem-0008",
+      "parts": [
+        {
+          "text": "记忆合并服务通过 net/http 暴露 HTTP API，覆盖导入、查询、冲突与操作接口",
+          "kind": "fact",
+          "topic": "service-surface"
+        },
+        {
+          "text": "冲突摘要与历史版本以 JSON 文件记录，重启后可重载并核对快照",
+          "kind": "fact",
+          "topic": "persistence"
+        }
+      ],
+      "actor": "operator-alice"
+    },
+    "preview": {
+      "title": "拆分记忆 mem-0008 为 2 条",
+      "lines": [
+        "原记忆 [mem-0008]（fact）：记忆合并服务同时提供 HTTP API 与命令行回放，冲突和历史版本全部写入 JSON 文件",
+        "  + 片段 1（fact）：记忆合并服务通过 net/http 暴露 HTTP API，覆盖导入、查询、冲突与操作接口",
+        "  + 片段 2（fact）：冲突摘要与历史版本以 JSON 文件记录，重启后可重载并核对快照"
+      ],
+      "affected_ids": [
+        "mem-0008"
+      ]
+    },
+    "created_at": "2026-12-01T09:15:00+08:00",
+    "expires_at": "2026-12-01T09:25:00+08:00",
+    "applied_at": "2026-12-01T09:15:00+08:00",
+    "result": {
+      "applied_at": "2026-12-01T09:15:00+08:00",
+      "canonical_id": "mem-0008",
+      "affected_ids": [
+        "mem-0008"
+      ],
+      "new_ids": [
+        "mem-0016",
+        "mem-0017"
+      ],
+      "detail": "记忆 mem-0008 拆分为 2 条：[mem-0016 mem-0017]"
+    }
+  },
+  {
+    "id": "op-0004",
+    "type": "promote",
+    "status": "applied",
+    "token": "db3aa26e0ec1",
+    "actor": "operator-alice",
+    "request": {
+      "type": "promote",
+      "canonical_text": "长期记忆必须严格区分事实、偏好与临时任务；临时上下文不得自动升级为长期事实",
+      "memory_id": "mem-0013",
+      "target_kind": "preference",
+      "actor": "operator-alice"
+    },
+    "preview": {
+      "title": "把临时任务 mem-0013 提升为 preference",
+      "lines": [
+        "临时任务 [mem-0013]：用户临时提到：长期记忆必须区分事实、偏好和临时任务，临时上下文不能自动升级为长期事实",
+        "提升为长期 preference（需显式确认，不会自动发生）",
+        "提升后规范文本：长期记忆必须严格区分事实、偏好与临时任务；临时上下文不得自动升级为长期事实"
+      ],
+      "affected_ids": [
+        "mem-0013"
+      ]
+    },
+    "created_at": "2026-12-01T09:15:00+08:00",
+    "expires_at": "2026-12-01T09:25:00+08:00",
+    "applied_at": "2026-12-01T09:15:00+08:00",
+    "result": {
+      "applied_at": "2026-12-01T09:15:00+08:00",
+      "canonical_id": "mem-0013",
+      "affected_ids": [
+        "mem-0013"
+      ],
+      "detail": "临时任务 mem-0013 已提升为 preference（操作 op-0004）"
+    }
+  },
+  {
+    "id": "op-0005",
+    "type": "resolve_conflict",
+    "status": "applied",
+    "token": "5f02e28a0283",
+    "actor": "operator-alice",
+    "request": {
+      "type": "resolve_conflict",
+      "conflict_id": "conf-0001",
+      "resolution": "accept_candidate",
+      "actor": "operator-alice"
+    },
+    "preview": {
+      "title": "裁决冲突 conf-0001",
+      "lines": [
+        "冲突 conf-0001 · 主题 editor（preference）",
+        "  现行 [mem-0006]：用户首选编辑器是 Neovim，使用 Lua 自定义配置",
+        "  候选 [mem-0009]：用户现在首选编辑器是 VS Code，已改用远程容器开发（来自 sess-mobile-04）",
+        "裁决方式：accept_candidate"
+      ],
+      "affected_ids": [
+        "mem-0006",
+        "mem-0009"
+      ]
+    },
+    "created_at": "2026-12-01T09:15:00+08:00",
+    "expires_at": "2026-12-01T09:25:00+08:00",
+    "applied_at": "2026-12-01T09:15:00+08:00",
+    "result": {
+      "applied_at": "2026-12-01T09:15:00+08:00",
+      "canonical_id": "mem-0009",
+      "conflict_id": "conf-0001",
+      "affected_ids": [
+        "mem-0006",
+        "mem-0009"
+      ],
+      "detail": "冲突 conf-0001 已按 accept_candidate 裁决"
+    }
+  },
+  {
+    "id": "op-0006",
+    "type": "resolve_conflict",
+    "status": "applied",
+    "token": "268c428a246b",
+    "actor": "operator-alice",
+    "request": {
+      "type": "resolve_conflict",
+      "conflict_id": "conf-0002",
+      "resolution": "keep_current",
+      "actor": "operator-alice"
+    },
+    "preview": {
+      "title": "裁决冲突 conf-0002",
+      "lines": [
+        "冲突 conf-0002 · 主题 test-command（preference）",
+        "  现行 [mem-0005]：用户习惯用 make verify 一键完成格式化、测试与回放",
+        "  候选 [mem-0010]：验证应该直接运行 go test ./...，不要依赖 Makefile（来自 sess-mobile-04）",
+        "裁决方式：keep_current"
+      ],
+      "affected_ids": [
+        "mem-0005",
+        "mem-0010"
+      ]
+    },
+    "created_at": "2026-12-01T09:15:00+08:00",
+    "expires_at": "2026-12-01T09:25:00+08:00",
+    "applied_at": "2026-12-01T09:15:00+08:00",
+    "result": {
+      "applied_at": "2026-12-01T09:15:00+08:00",
+      "canonical_id": "mem-0005",
+      "conflict_id": "conf-0002",
+      "affected_ids": [
+        "mem-0005",
+        "mem-0010"
+      ],
+      "detail": "冲突 conf-0002 已按 keep_current 裁决"
+    }
+  }
+]

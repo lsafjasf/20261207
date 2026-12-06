@@ -1,0 +1,434 @@
+[
+  {
+    "id": "mem-0001",
+    "kind": "fact",
+    "text": "用户的项目仓库以 Go 1.24 为目标版本",
+    "fingerprint": "39df11680ec99b31",
+    "topic": "go-toolchain",
+    "value": "go1.24",
+    "status": "active",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-alice-01",
+        "source": "codex-cli",
+        "item_id": "a1",
+        "seen_at": "2026-12-01T08:50:00+08:00"
+      },
+      {
+        "session_id": "sess-alice-02",
+        "source": "chat",
+        "item_id": "b1",
+        "seen_at": "2026-12-01T08:50:00+08:00"
+      },
+      {
+        "session_id": "sess-mobile-04",
+        "source": "mobile",
+        "item_id": "d2",
+        "seen_at": "2026-12-01T08:50:00+08:00"
+      }
+    ],
+    "occurrences": 3,
+    "version": 1,
+    "first_seen_at": "2026-12-01T08:50:00+08:00",
+    "last_seen_at": "2026-12-01T08:50:00+08:00",
+    "updated_at": "2026-12-01T09:09:00+08:00"
+  },
+  {
+    "id": "mem-0002",
+    "kind": "preference",
+    "text": "用户要求 Go 服务只使用标准库，不引入第三方依赖",
+    "fingerprint": "93b5848b4874ee14",
+    "topic": "go-deps",
+    "value": "stdlib-only",
+    "status": "active",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-alice-01",
+        "source": "codex-cli",
+        "item_id": "a2",
+        "seen_at": "2026-12-01T08:52:00+08:00"
+      },
+      {
+        "session_id": "sess-alice-02",
+        "source": "chat",
+        "item_id": "b2",
+        "seen_at": "2026-12-01T08:52:00+08:00"
+      }
+    ],
+    "occurrences": 2,
+    "version": 1,
+    "first_seen_at": "2026-12-01T08:52:00+08:00",
+    "last_seen_at": "2026-12-01T08:52:00+08:00",
+    "updated_at": "2026-12-01T09:05:00+08:00"
+  },
+  {
+    "id": "mem-0003",
+    "kind": "task",
+    "text": "完成记忆合并服务的 JSON 文件持久化与原子写",
+    "fingerprint": "2b3621859a7aa7bc",
+    "topic": "memory-service",
+    "status": "active",
+    "temporary": true,
+    "expires_at": "2026-12-08T18:00:00+08:00",
+    "sources": [
+      {
+        "session_id": "sess-alice-01",
+        "source": "codex-cli",
+        "item_id": "a3",
+        "seen_at": "2026-12-01T08:55:00+08:00"
+      },
+      {
+        "session_id": "sess-alice-02",
+        "source": "chat",
+        "item_id": "b3",
+        "seen_at": "2026-12-01T08:55:00+08:00"
+      }
+    ],
+    "occurrences": 2,
+    "version": 1,
+    "first_seen_at": "2026-12-01T08:55:00+08:00",
+    "last_seen_at": "2026-12-01T08:55:00+08:00",
+    "updated_at": "2026-12-01T09:05:00+08:00"
+  },
+  {
+    "id": "mem-0004",
+    "kind": "fact",
+    "text": "用户习惯把常驻服务命令命名为 memoryd",
+    "fingerprint": "b8a9bd8cd96dfc61",
+    "topic": "naming",
+    "value": "memoryd",
+    "status": "active",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-alice-01",
+        "source": "codex-cli",
+        "item_id": "a4",
+        "seen_at": "2026-12-01T08:56:00+08:00"
+      }
+    ],
+    "occurrences": 1,
+    "version": 1,
+    "first_seen_at": "2026-12-01T08:56:00+08:00",
+    "last_seen_at": "2026-12-01T08:56:00+08:00",
+    "updated_at": "2026-12-01T09:03:00+08:00"
+  },
+  {
+    "id": "mem-0005",
+    "kind": "preference",
+    "text": "用户习惯用 make verify 一键完成格式化、测试与回放",
+    "fingerprint": "cc11d506799096d1",
+    "topic": "test-command",
+    "value": "make-verify",
+    "status": "active",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-alice-01",
+        "source": "codex-cli",
+        "item_id": "a5",
+        "seen_at": "2026-12-01T08:58:00+08:00"
+      }
+    ],
+    "occurrences": 1,
+    "version": 1,
+    "first_seen_at": "2026-12-01T08:58:00+08:00",
+    "last_seen_at": "2026-12-01T08:58:00+08:00",
+    "updated_at": "2026-12-01T09:03:00+08:00"
+  },
+  {
+    "id": "mem-0006",
+    "kind": "preference",
+    "text": "用户首选编辑器是 Neovim，使用 Lua 自定义配置",
+    "fingerprint": "24107d3058578f1c",
+    "topic": "editor",
+    "value": "neovim",
+    "status": "superseded",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-work-03",
+        "source": "vscode",
+        "item_id": "c1",
+        "seen_at": "2026-12-03T13:50:00+08:00"
+      }
+    ],
+    "occurrences": 1,
+    "version": 1,
+    "first_seen_at": "2026-12-03T13:50:00+08:00",
+    "last_seen_at": "2026-12-03T13:50:00+08:00",
+    "updated_at": "2026-12-01T09:15:00+08:00",
+    "superseded_by": "mem-0009"
+  },
+  {
+    "id": "mem-0007",
+    "kind": "task",
+    "text": "核对 mock 回放里的失败记录与历史快照",
+    "fingerprint": "60aec7597cbbdaed",
+    "topic": "replay-check",
+    "status": "active",
+    "temporary": true,
+    "expires_at": "2026-12-04T18:00:00+08:00",
+    "sources": [
+      {
+        "session_id": "sess-work-03",
+        "source": "vscode",
+        "item_id": "c2",
+        "seen_at": "2026-12-03T13:55:00+08:00"
+      },
+      {
+        "session_id": "sess-mobile-04",
+        "source": "mobile",
+        "item_id": "d3",
+        "seen_at": "2026-12-03T13:55:00+08:00"
+      }
+    ],
+    "occurrences": 2,
+    "version": 1,
+    "first_seen_at": "2026-12-03T13:55:00+08:00",
+    "last_seen_at": "2026-12-03T13:55:00+08:00",
+    "updated_at": "2026-12-01T09:09:00+08:00"
+  },
+  {
+    "id": "mem-0008",
+    "kind": "fact",
+    "text": "记忆合并服务同时提供 HTTP API 与命令行回放，冲突和历史版本全部写入 JSON 文件",
+    "fingerprint": "f92abf5db33b9c37",
+    "topic": "service-bundle",
+    "status": "split",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-work-03",
+        "source": "vscode",
+        "item_id": "c3",
+        "seen_at": "2026-12-03T13:58:00+08:00"
+      }
+    ],
+    "occurrences": 1,
+    "version": 2,
+    "first_seen_at": "2026-12-03T13:58:00+08:00",
+    "last_seen_at": "2026-12-03T13:58:00+08:00",
+    "updated_at": "2026-12-01T09:15:00+08:00",
+    "split_into": [
+      "mem-0016",
+      "mem-0017"
+    ]
+  },
+  {
+    "id": "mem-0009",
+    "kind": "preference",
+    "text": "用户现在首选编辑器是 VS Code，已改用远程容器开发",
+    "fingerprint": "79f37e6dfd410dfe",
+    "topic": "editor",
+    "value": "vscode",
+    "status": "active",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-mobile-04",
+        "source": "mobile",
+        "item_id": "d1",
+        "seen_at": "2026-12-04T08:40:00+08:00"
+      }
+    ],
+    "occurrences": 1,
+    "version": 2,
+    "first_seen_at": "2026-12-04T08:40:00+08:00",
+    "last_seen_at": "2026-12-04T08:40:00+08:00",
+    "updated_at": "2026-12-01T09:15:00+08:00"
+  },
+  {
+    "id": "mem-0010",
+    "kind": "preference",
+    "text": "验证应该直接运行 go test ./...，不要依赖 Makefile",
+    "fingerprint": "4624ddb8356833d8",
+    "topic": "test-command",
+    "value": "go-test",
+    "status": "superseded",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-mobile-04",
+        "source": "mobile",
+        "item_id": "d4",
+        "seen_at": "2026-12-04T08:50:00+08:00"
+      }
+    ],
+    "occurrences": 1,
+    "version": 1,
+    "first_seen_at": "2026-12-04T08:50:00+08:00",
+    "last_seen_at": "2026-12-04T08:50:00+08:00",
+    "updated_at": "2026-12-01T09:15:00+08:00",
+    "superseded_by": "mem-0005"
+  },
+  {
+    "id": "mem-0011",
+    "kind": "fact",
+    "text": "项目使用 Go 1.24：go.mod 声明 go 1.24，服务仅用 Go 标准库构建",
+    "fingerprint": "6b7aede968d148a9",
+    "topic": "go-toolchain",
+    "value": "go1.24",
+    "status": "active",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-notes-05",
+        "source": "notes",
+        "item_id": "e1",
+        "seen_at": "2026-12-05T10:50:00+08:00"
+      },
+      {
+        "session_id": "sess-notes-05",
+        "source": "notes",
+        "item_id": "e2",
+        "seen_at": "2026-12-05T10:55:00+08:00"
+      }
+    ],
+    "occurrences": 2,
+    "version": 2,
+    "first_seen_at": "2026-12-05T10:50:00+08:00",
+    "last_seen_at": "2026-12-05T10:55:00+08:00",
+    "updated_at": "2026-12-01T09:15:00+08:00"
+  },
+  {
+    "id": "mem-0012",
+    "kind": "fact",
+    "text": "这套服务要求用 Go 1.24 标准库构建",
+    "fingerprint": "504d6e85ec23e526",
+    "topic": "go-toolchain",
+    "value": "go1.24",
+    "status": "merged",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-notes-05",
+        "source": "notes",
+        "item_id": "e2",
+        "seen_at": "2026-12-05T10:55:00+08:00"
+      }
+    ],
+    "occurrences": 1,
+    "version": 1,
+    "first_seen_at": "2026-12-05T10:55:00+08:00",
+    "last_seen_at": "2026-12-05T10:55:00+08:00",
+    "updated_at": "2026-12-01T09:15:00+08:00",
+    "merged_into": "mem-0011"
+  },
+  {
+    "id": "mem-0013",
+    "kind": "preference",
+    "text": "长期记忆必须严格区分事实、偏好与临时任务；临时上下文不得自动升级为长期事实",
+    "fingerprint": "978899b0b951cd7c",
+    "topic": "memory-rules",
+    "status": "active",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-notes-05",
+        "source": "notes",
+        "item_id": "f1",
+        "seen_at": "2026-12-05T10:58:00+08:00"
+      }
+    ],
+    "occurrences": 1,
+    "version": 2,
+    "first_seen_at": "2026-12-05T10:58:00+08:00",
+    "last_seen_at": "2026-12-05T10:58:00+08:00",
+    "updated_at": "2026-12-01T09:15:00+08:00",
+    "promoted_by": "op-0004",
+    "promoted_at": "2026-12-01T09:15:00+08:00"
+  },
+  {
+    "id": "mem-0014",
+    "kind": "fact",
+    "text": "历史快照按记忆集合生成摘要并写入 history.json",
+    "fingerprint": "801462a45e794df1",
+    "topic": "snapshot",
+    "value": "json-history",
+    "status": "active",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-slack-06",
+        "source": "slack",
+        "item_id": "g1",
+        "seen_at": "2026-12-06T15:40:00+08:00"
+      }
+    ],
+    "occurrences": 1,
+    "version": 1,
+    "first_seen_at": "2026-12-06T15:40:00+08:00",
+    "last_seen_at": "2026-12-06T15:40:00+08:00",
+    "updated_at": "2026-12-01T09:13:00+08:00"
+  },
+  {
+    "id": "mem-0015",
+    "kind": "preference",
+    "text": "本地 mock 回放必须使用固定时间和确定性数据，可重复执行",
+    "fingerprint": "e2fec5bdaad2227b",
+    "topic": "replay-style",
+    "value": "deterministic",
+    "status": "active",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-slack-06",
+        "source": "slack",
+        "item_id": "g2",
+        "seen_at": "2026-12-06T15:45:00+08:00"
+      }
+    ],
+    "occurrences": 1,
+    "version": 1,
+    "first_seen_at": "2026-12-06T15:45:00+08:00",
+    "last_seen_at": "2026-12-06T15:45:00+08:00",
+    "updated_at": "2026-12-01T09:13:00+08:00"
+  },
+  {
+    "id": "mem-0016",
+    "kind": "fact",
+    "text": "记忆合并服务通过 net/http 暴露 HTTP API，覆盖导入、查询、冲突与操作接口",
+    "fingerprint": "f1a2ec8bd24875ae",
+    "topic": "service-surface",
+    "status": "active",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-work-03",
+        "source": "vscode",
+        "item_id": "c3",
+        "seen_at": "2026-12-03T13:58:00+08:00"
+      }
+    ],
+    "occurrences": 1,
+    "version": 1,
+    "first_seen_at": "2026-12-03T13:58:00+08:00",
+    "last_seen_at": "2026-12-03T13:58:00+08:00",
+    "updated_at": "2026-12-01T09:15:00+08:00"
+  },
+  {
+    "id": "mem-0017",
+    "kind": "fact",
+    "text": "冲突摘要与历史版本以 JSON 文件记录，重启后可重载并核对快照",
+    "fingerprint": "7bbde8d7e0fe1da6",
+    "topic": "persistence",
+    "status": "active",
+    "temporary": false,
+    "sources": [
+      {
+        "session_id": "sess-work-03",
+        "source": "vscode",
+        "item_id": "c3",
+        "seen_at": "2026-12-03T13:58:00+08:00"
+      }
+    ],
+    "occurrences": 1,
+    "version": 1,
+    "first_seen_at": "2026-12-03T13:58:00+08:00",
+    "last_seen_at": "2026-12-03T13:58:00+08:00",
+    "updated_at": "2026-12-01T09:15:00+08:00"
+  }
+]
