@@ -1,0 +1,73 @@
+{
+  "id": "sales-dashboard",
+  "title": "区域销售看板（mock 回放）",
+  "queryId": "q-sales-dashboard",
+  "query": {
+    "title": "2026 Q3 区域销售额",
+    "unit": "万元",
+    "timeWindow": {
+      "start": "2026-07-01T00:00:00Z",
+      "end": "2026-10-01T00:00:00Z"
+    },
+    "fields": [
+      {"field": "region", "label": "区域", "unit": "", "agg": "none", "dataType": "string"},
+      {"field": "amount", "label": "销售额", "unit": "万元", "agg": "sum", "dataType": "number"}
+    ],
+    "series": [
+      {
+        "key": "east",
+        "label": "华东",
+        "unit": "万元",
+        "points": [
+          {"at": "2026-07-01T00:00:00Z", "value": 120.5},
+          {"at": "2026-08-01T00:00:00Z", "value": 132.1},
+          {"at": "2026-09-01T00:00:00Z", "value": 145.8}
+        ]
+      },
+      {
+        "key": "south",
+        "label": "华南",
+        "unit": "万元",
+        "points": [
+          {"at": "2026-07-01T00:00:00Z", "value": 98.0},
+          {"at": "2026-08-01T00:00:00Z", "value": 101.4},
+          {"at": "2026-09-01T00:00:00Z", "value": 110.2}
+        ]
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "name": "good-candidate",
+      "caller": "mock-baseline",
+      "config": {
+        "title": "2026 Q3 区域销售额",
+        "unit": "万元",
+        "legend": [
+          {"key": "east", "label": "华东"},
+          {"key": "south", "label": "华南"}
+        ],
+        "timeWindow": {
+          "start": "2026-07-01T00:00:00Z",
+          "end": "2026-10-01T00:00:00Z"
+        }
+      }
+    },
+    {
+      "name": "conflicted-candidate",
+      "caller": "mock-baseline",
+      "config": {
+        "title": "Q3 销售概览",
+        "unit": "元",
+        "legend": [
+          {"key": "east", "label": "华东大区"},
+          {"key": "mars", "label": "火星区"}
+        ],
+        "timeWindow": {
+          "start": "2026-07-01T00:00:00Z",
+          "end": "2026-09-01T00:00:00Z"
+        }
+      }
+    }
+  ]
+}

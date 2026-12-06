@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ChartGuard · 图表口径校验台</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>ChartGuard 图表口径校验台</h1>
+    <p class="sub">服务端锁定查询快照与字段口径 · 逐项标记冲突 · 人工确认与版本校验后投递 JSON</p>
+  </header>
+
+  <main>
+    <section class="card" id="mock-card">
+      <h2>1 · 本地 mock 回放</h2>
+      <div class="row">
+        <select id="mock-select"></select>
+        <button id="btn-replay">回放场景（保留历史快照与版本）</button>
+      </div>
+      <div id="replay-result" class="result"></div>
+    </section>
+
+    <section class="card" id="snapshot-card">
+      <h2>2 · 查询快照（服务端锁定）</h2>
+      <div class="row">
+        <select id="snapshot-select"></select>
+        <button id="btn-refresh">用当前编辑载荷回刷（仅失效相关标注）</button>
+      </div>
+      <div id="snapshot-view"></div>
+    </section>
+
+    <section class="card" id="candidate-card">
+      <h2>3 · AI 图表候选（标题 / 单位 / 图例 / 时间窗）</h2>
+      <form id="candidate-form">
+        <label>标题 <input name="title" required /></label>
+        <label>单位 <input name="unit" required /></label>
+        <label>时间窗起 <input name="start" type="datetime-local" step="1" required /></label>
+        <label>时间窗止 <input name="end" type="datetime-local" step="1" required /></label>
+        <label class="wide">图例 JSON（仅允许查询中存在的 series key，缺失只报错不补造）
+          <textarea name="legend" rows="4" required></textarea>
+        </label>
+        <button type="submit">提交候选并逐项比对</button>
+      </form>
+      <div id="candidate-result" class="result"></div>
+    </section>
+
+    <section class="card" id="conflict-card">
+      <h2>4 · 冲突清单与人工确认</h2>
+      <div id="conflict-list"></div>
+    </section>
+
+    <section class="card" id="candidates-card">
+      <h2>5 · 候选版本 · 校验 · 投递</h2>
+      <div id="candidate-list"></div>
+    </section>
+
+    <section class="card" id="preview-card">
+      <h2>6 · 图表预览（仅渲染锁定快照中的系列）</h2>
+      <div id="chart-preview"></div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
