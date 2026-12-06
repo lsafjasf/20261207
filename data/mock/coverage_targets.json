@@ -1,0 +1,12 @@
+{
+  "targets": [
+    {"category": "vehicle", "source": "openimages", "annotationVersion": "v3", "target": 4},
+    {"category": "vehicle", "source": "partner-feed", "annotationVersion": "v2", "target": 4},
+    {"category": "vehicle", "source": "public-domain", "annotationVersion": "v1", "target": 3},
+    {"category": "pedestrian", "source": "openimages", "annotationVersion": "v3", "target": 4},
+    {"category": "pedestrian", "source": "public-domain", "annotationVersion": "v1", "target": 2},
+    {"category": "pedestrian", "source": "partner-feed", "annotationVersion": "v2", "target": 2},
+    {"category": "signage", "source": "openimages", "annotationVersion": "v3", "target": 3},
+    {"category": "signage", "source": "partner-feed", "annotationVersion": "v2", "target": 2}
+  ]
+}

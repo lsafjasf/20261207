@@ -1,0 +1,310 @@
+{
+  "samples": [
+    {
+      "id": "img-0001",
+      "category": "vehicle",
+      "source": "openimages",
+      "annotationVersion": "v3",
+      "license": "CC-BY-4.0",
+      "contentHash": "sha256:aaa111",
+      "status": "approved",
+      "label": "car",
+      "sensitive": false,
+      "history": [
+        {
+          "kind": "ingested",
+          "detail": "initial import",
+          "at": "2026-11-02T08:00:00Z"
+        }
+      ],
+      "createdAt": "2026-11-02T08:00:00Z",
+      "updatedAt": "2026-11-02T08:00:00Z"
+    },
+    {
+      "id": "img-0002",
+      "category": "vehicle",
+      "source": "openimages",
+      "annotationVersion": "v3",
+      "license": "CC-BY-4.0",
+      "contentHash": "sha256:aaa111",
+      "status": "approved",
+      "label": "car",
+      "sensitive": false,
+      "history": [
+        {
+          "kind": "ingested",
+          "detail": "initial import",
+          "at": "2026-11-02T08:05:00Z"
+        }
+      ],
+      "createdAt": "2026-11-02T08:05:00Z",
+      "updatedAt": "2026-11-02T08:05:00Z"
+    },
+    {
+      "id": "img-0003",
+      "category": "vehicle",
+      "source": "partner-feed",
+      "annotationVersion": "v2",
+      "license": "CC-BY-SA-4.0",
+      "contentHash": "sha256:bbb222",
+      "status": "disputed",
+      "label": "truck",
+      "modelCandidate": {
+        "model": "vision-mock-1",
+        "label": "van",
+        "confidence": 0.71,
+        "generatedAt": "2026-11-10T09:30:00Z"
+      },
+      "sensitive": false,
+      "history": [
+        {
+          "kind": "ingested",
+          "detail": "partner upload",
+          "at": "2026-11-03T10:00:00Z"
+        }
+      ],
+      "createdAt": "2026-11-03T10:00:00Z",
+      "updatedAt": "2026-11-10T09:30:00Z"
+    },
+    {
+      "id": "img-0004",
+      "category": "vehicle",
+      "source": "partner-feed",
+      "annotationVersion": "v2",
+      "license": "Proprietary-A",
+      "contentHash": "sha256:bbb222",
+      "status": "disputed",
+      "label": "truck",
+      "sensitive": false,
+      "history": [
+        {
+          "kind": "ingested",
+          "detail": "partner upload",
+          "at": "2026-11-03T10:02:00Z"
+        }
+      ],
+      "createdAt": "2026-11-03T10:02:00Z",
+      "updatedAt": "2026-11-03T10:02:00Z"
+    },
+    {
+      "id": "img-0005",
+      "category": "pedestrian",
+      "source": "openimages",
+      "annotationVersion": "v3",
+      "license": "CC-BY-4.0",
+      "contentHash": "sha256:ccc333",
+      "status": "pending_review",
+      "label": "person",
+      "sensitive": true,
+      "sensitiveReasons": [
+        "contains-minor"
+      ],
+      "history": [
+        {
+          "kind": "ingested",
+          "detail": "initial import",
+          "at": "2026-11-04T11:00:00Z"
+        },
+        {
+          "kind": "sensitive_flagged",
+          "actor": "reviewer-lin",
+          "detail": "contains-minor",
+          "at": "2026-11-05T07:20:00Z"
+        }
+      ],
+      "createdAt": "2026-11-04T11:00:00Z",
+      "updatedAt": "2026-11-05T07:20:00Z"
+    },
+    {
+      "id": "img-0006",
+      "category": "pedestrian",
+      "source": "public-domain",
+      "annotationVersion": "v1",
+      "license": "CC0-1.0",
+      "contentHash": "sha256:ddd444",
+      "status": "disputed",
+      "label": "cyclist",
+      "modelCandidate": {
+        "model": "vision-mock-1",
+        "label": "person",
+        "confidence": 0.58,
+        "generatedAt": "2026-11-11T14:00:00Z"
+      },
+      "sensitive": false,
+      "history": [
+        {
+          "kind": "ingested",
+          "detail": "public domain batch",
+          "at": "2026-11-04T12:00:00Z"
+        }
+      ],
+      "createdAt": "2026-11-04T12:00:00Z",
+      "updatedAt": "2026-11-11T14:00:00Z"
+    },
+    {
+      "id": "img-0007",
+      "category": "signage",
+      "source": "openimages",
+      "annotationVersion": "v3",
+      "license": "CC-BY-4.0",
+      "contentHash": "sha256:eee555",
+      "status": "quarantined",
+      "label": "stop-sign",
+      "sensitive": false,
+      "arbitrations": [
+        {
+          "arbitrator": "reviewer-zhao",
+          "decision": "quarantine",
+          "reason": "unresolvable label conflict, image quality too low",
+          "previousLabel": "stop-sign",
+          "at": "2026-11-12T03:15:00Z"
+        }
+      ],
+      "history": [
+        {
+          "kind": "ingested",
+          "detail": "initial import",
+          "at": "2026-11-05T09:00:00Z"
+        },
+        {
+          "kind": "arbitrated",
+          "actor": "reviewer-zhao",
+          "detail": "quarantine",
+          "at": "2026-11-12T03:15:00Z"
+        }
+      ],
+      "createdAt": "2026-11-05T09:00:00Z",
+      "updatedAt": "2026-11-12T03:15:00Z"
+    },
+    {
+      "id": "img-0008",
+      "category": "signage",
+      "source": "partner-feed",
+      "annotationVersion": "v2",
+      "license": "Proprietary-A",
+      "contentHash": "sha256:fff666",
+      "status": "pending_review",
+      "label": "speed-limit",
+      "sensitive": false,
+      "history": [
+        {
+          "kind": "ingested",
+          "detail": "partner upload",
+          "at": "2026-11-06T08:30:00Z"
+        }
+      ],
+      "createdAt": "2026-11-06T08:30:00Z",
+      "updatedAt": "2026-11-06T08:30:00Z"
+    },
+    {
+      "id": "img-0009",
+      "category": "pedestrian",
+      "source": "openimages",
+      "annotationVersion": "v3",
+      "license": "CC-BY-4.0",
+      "contentHash": "sha256:ccc333",
+      "status": "approved",
+      "label": "person",
+      "sensitive": true,
+      "sensitiveReasons": [
+        "contains-minor"
+      ],
+      "history": [
+        {
+          "kind": "ingested",
+          "detail": "initial import",
+          "at": "2026-11-06T09:00:00Z"
+        },
+        {
+          "kind": "sensitive_flagged",
+          "actor": "reviewer-lin",
+          "detail": "contains-minor",
+          "at": "2026-11-06T09:40:00Z"
+        }
+      ],
+      "createdAt": "2026-11-06T09:00:00Z",
+      "updatedAt": "2026-11-06T09:40:00Z"
+    },
+    {
+      "id": "img-0010",
+      "category": "vehicle",
+      "source": "public-domain",
+      "annotationVersion": "v1",
+      "license": "CC0-1.0",
+      "contentHash": "sha256:101010",
+      "status": "pending_review",
+      "label": "bus",
+      "sensitive": false,
+      "history": [
+        {
+          "kind": "ingested",
+          "detail": "public domain batch",
+          "at": "2026-11-07T07:00:00Z"
+        }
+      ],
+      "createdAt": "2026-11-07T07:00:00Z",
+      "updatedAt": "2026-11-07T07:00:00Z"
+    },
+    {
+      "id": "img-0011",
+      "category": "signage",
+      "source": "openimages",
+      "annotationVersion": "v3",
+      "license": "CC-BY-4.0",
+      "contentHash": "sha256:202020",
+      "status": "approved",
+      "label": "traffic-light",
+      "sensitive": false,
+      "history": [
+        {
+          "kind": "ingested",
+          "detail": "initial import",
+          "at": "2026-11-07T08:00:00Z"
+        }
+      ],
+      "createdAt": "2026-11-07T08:00:00Z",
+      "updatedAt": "2026-11-07T08:00:00Z"
+    },
+    {
+      "id": "img-0012",
+      "category": "pedestrian",
+      "source": "partner-feed",
+      "annotationVersion": "v2",
+      "license": "Proprietary-A",
+      "contentHash": "sha256:303030",
+      "status": "approved",
+      "label": "person",
+      "modelCandidate": {
+        "model": "vision-mock-1",
+        "label": "person",
+        "confidence": 0.66,
+        "generatedAt": "2026-11-12T10:10:00Z"
+      },
+      "sensitive": false,
+      "arbitrations": [
+        {
+          "arbitrator": "reviewer-zhao",
+          "decision": "uphold",
+          "reason": "label correct",
+          "previousLabel": "person",
+          "at": "2026-12-06T16:48:52.079708803Z"
+        }
+      ],
+      "history": [
+        {
+          "kind": "ingested",
+          "detail": "partner upload",
+          "at": "2026-11-08T08:00:00Z"
+        },
+        {
+          "kind": "arbitrated",
+          "actor": "reviewer-zhao",
+          "detail": "uphold",
+          "at": "2026-12-06T16:48:52.079708803Z"
+        }
+      ],
+      "createdAt": "2026-11-08T08:00:00Z",
+      "updatedAt": "2026-12-06T16:48:52.079708803Z"
+    }
+  ]
+}
