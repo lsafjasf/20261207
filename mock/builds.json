@@ -1,0 +1,174 @@
+{
+  "source": "local-mock",
+  "note": "本地 mock 构建结果：编排器不执行真实构建，只读取本文件作为构建与测试证据。",
+  "builds": [
+    {
+      "repo": "notify/mailer",
+      "version": "v1.1.0",
+      "result": "success",
+      "buildId": "mock-build-mailer-110",
+      "runner": "mock-builder/go1.24",
+      "startedAt": "2026-12-07T01:00:02Z",
+      "finishedAt": "2026-12-07T01:00:09Z",
+      "durationMs": 7120,
+      "artifact": "mock://artifacts/notify-mailer-v1.1.0.tar.gz",
+      "checksum": "sha256:11aa22bb33cc44dd55ee66ff77aa889900bb11cc22dd33ee44ff55aa66bb7788",
+      "tests": { "total": 28, "passed": 28, "failed": 0, "skipped": 0, "durationMs": 4302 },
+      "evidence": [
+        "mock: go build ./... 退出码 0",
+        "mock: go vet ./... 无告警",
+        "mock: go test ./... 28/28 通过"
+      ],
+      "logTail": "ok  notify/mailer/api      1.204s\nok  notify/mailer/queue    3.098s\nPASS\n"
+    },
+    {
+      "repo": "platform/kit",
+      "version": "v1.5.0",
+      "result": "success",
+      "buildId": "mock-build-kit-150",
+      "runner": "mock-builder/go1.24",
+      "startedAt": "2026-12-07T01:01:10Z",
+      "finishedAt": "2026-12-07T01:01:18Z",
+      "durationMs": 8044,
+      "artifact": "mock://artifacts/platform-kit-v1.5.0.tar.gz",
+      "checksum": "sha256:22bb33cc44dd55ee66ff77aa889900bb11cc22dd33ee44ff55aa66bb778899cc",
+      "tests": { "total": 56, "passed": 56, "failed": 0, "skipped": 2, "durationMs": 6120 },
+      "evidence": [
+        "mock: go build ./... 退出码 0",
+        "mock: 语义化版本约束兼容性检查通过",
+        "mock: go test ./... 54 通过 / 2 跳过"
+      ],
+      "logTail": "ok  platform/kit/config     0.812s\nok  platform/kit/retry      2.103s\nok  platform/kit/httpx     3.205s\nPASS\n"
+    },
+    {
+      "repo": "auth/token",
+      "version": "v2.1.0",
+      "result": "success",
+      "buildId": "mock-build-auth-210",
+      "runner": "mock-builder/go1.24",
+      "startedAt": "2026-12-07T01:02:03Z",
+      "finishedAt": "2026-12-07T01:02:12Z",
+      "durationMs": 9310,
+      "artifact": "mock://artifacts/auth-token-v2.1.0.tar.gz",
+      "checksum": "sha256:33cc44dd55ee66ff77aa889900bb11cc22dd33ee44ff55aa66bb778899cc44dd",
+      "tests": { "total": 41, "passed": 41, "failed": 0, "skipped": 0, "durationMs": 5410 },
+      "evidence": [
+        "mock: go build ./... 退出码 0",
+        "mock: 依赖 platform/kit v1.5.0 约束 >= v1.5.0 满足",
+        "mock: go test ./... 41/41 通过"
+      ],
+      "logTail": "ok  auth/token/jwt          1.902s\nok  auth/token/session     2.884s\nPASS\n"
+    },
+    {
+      "repo": "auth/token",
+      "version": "v2.0.1",
+      "result": "success",
+      "buildId": "mock-build-auth-201-baseline",
+      "runner": "mock-builder/go1.24",
+      "startedAt": "2026-12-07T01:02:40Z",
+      "finishedAt": "2026-12-07T01:02:47Z",
+      "durationMs": 6980,
+      "artifact": "mock://artifacts/auth-token-v2.0.1.tar.gz",
+      "checksum": "sha256:44dd55ee66ff77aa889900bb11cc22dd33ee44ff55aa66bb778899cc44dd55ee",
+      "tests": { "total": 39, "passed": 39, "failed": 0, "skipped": 0, "durationMs": 4980 },
+      "evidence": [
+        "mock: 回退目标版本重新构建校验通过",
+        "mock: go test ./... 39/39 通过（旧发布基线）"
+      ],
+      "logTail": "ok  auth/token/jwt          1.771s\nok  auth/token/session     2.602s\nPASS\n"
+    },
+    {
+      "repo": "jobs/scheduler",
+      "version": "v2.4.0",
+      "result": "success",
+      "buildId": "mock-build-sched-240",
+      "runner": "mock-builder/go1.24",
+      "startedAt": "2026-12-07T01:03:05Z",
+      "finishedAt": "2026-12-07T01:03:13Z",
+      "durationMs": 8220,
+      "artifact": "mock://artifacts/jobs-scheduler-v2.4.0.tar.gz",
+      "checksum": "sha256:55ee66ff77aa889900bb11cc22dd33ee44ff55aa66bb778899cc44dd55ee66ff",
+      "tests": { "total": 33, "passed": 33, "failed": 0, "skipped": 1, "durationMs": 5020 },
+      "evidence": [
+        "mock: go build ./... 退出码 0",
+        "mock: 依赖 notify/mailer v1.1.0 约束 >= v1.1.0 满足",
+        "mock: go test ./... 32 通过 / 1 跳过"
+      ],
+      "logTail": "ok  jobs/scheduler/cron     2.210s\nok  jobs/scheduler/worker   2.780s\nPASS\n"
+    },
+    {
+      "repo": "pay/ledger",
+      "version": "v3.2.0",
+      "result": "failure",
+      "buildId": "mock-build-ledger-320-fail",
+      "runner": "mock-builder/go1.24",
+      "startedAt": "2026-12-07T01:04:00Z",
+      "finishedAt": "2026-12-07T01:04:06Z",
+      "durationMs": 5230,
+      "error": "mock 构建失败：internal/ledger/transfer.go:42:18 undefined: ledger.NewSettlementV2",
+      "artifact": "",
+      "tests": { "total": 64, "passed": 61, "failed": 3, "skipped": 0, "durationMs": 3900 },
+      "evidence": [
+        "mock: go build ./... 退出码 1",
+        "mock: 编译错误 1 处，测试失败 3 个",
+        "mock: 失败构建不产生可发布产物"
+      ],
+      "logTail": "# pay/ledger/internal/ledger\ninternal/ledger/transfer.go:42:18: undefined: ledger.NewSettlementV2\nFAIL\tpay/ledger/internal/ledger [build failed]\nFAIL\tpay/ledger/...\n"
+    },
+    {
+      "repo": "pay/ledger",
+      "version": "v3.0.0",
+      "result": "failure",
+      "buildId": "mock-build-ledger-300-fail",
+      "runner": "mock-builder/go1.24",
+      "startedAt": "2026-12-07T01:05:00Z",
+      "finishedAt": "2026-12-07T01:05:05Z",
+      "durationMs": 4810,
+      "error": "mock 回退校验失败：v3.0.0 历史基线与当前 kit 约束不兼容（缺少 Settlement 接口）",
+      "tests": { "total": 58, "passed": 55, "failed": 3, "skipped": 0, "durationMs": 3600 },
+      "evidence": [
+        "mock: 回退目标 v3.0.0 重新构建失败",
+        "mock: 3 个历史契约测试失败"
+      ],
+      "logTail": "--- FAIL: TestSettlementContract (0.01s)\n    settlement_test.go:88: 缺少 ledger.Settlement 接口\nFAIL\tpay/ledger/internal/ledger\n"
+    },
+    {
+      "repo": "edge/gateway",
+      "version": "v1.10.0",
+      "result": "success",
+      "buildId": "mock-build-gw-110",
+      "runner": "mock-builder/go1.24",
+      "startedAt": "2026-12-07T01:06:00Z",
+      "finishedAt": "2026-12-07T01:06:10Z",
+      "durationMs": 10420,
+      "artifact": "mock://artifacts/edge-gateway-v1.10.0.tar.gz",
+      "checksum": "sha256:66ff77aa889900bb11cc22dd33ee44ff55aa66bb778899cc44dd55ee66ff77aa8",
+      "tests": { "total": 47, "passed": 47, "failed": 0, "skipped": 0, "durationMs": 6800 },
+      "evidence": [
+        "mock: go build ./... 退出码 0",
+        "mock: 约束 auth/token >= v2.1.0、pay/ledger >= v3.2.0 计划满足",
+        "mock: go test ./... 47/47 通过"
+      ],
+      "logTail": "ok  edge/gateway/proxy      3.110s\nok  edge/gateway/route     3.690s\nPASS\n"
+    },
+    {
+      "repo": "ingest/worker",
+      "version": "v0.10.0",
+      "result": "success",
+      "buildId": "mock-build-worker-010",
+      "runner": "mock-builder/go1.24",
+      "startedAt": "2026-12-07T01:07:00Z",
+      "finishedAt": "2026-12-07T01:07:07Z",
+      "durationMs": 6770,
+      "artifact": "mock://artifacts/ingest-worker-v0.10.0.tar.gz",
+      "checksum": "sha256:77aa889900bb11cc22dd33ee44ff55aa66bb778899cc44dd55ee66ff77aa88990",
+      "tests": { "total": 24, "passed": 24, "failed": 0, "skipped": 0, "durationMs": 3100 },
+      "evidence": [
+        "mock: go build ./... 退出码 0",
+        "mock: 依赖 jobs/scheduler v2.4.0 约束 >= v2.4.0 计划满足",
+        "mock: go test ./... 24/24 通过"
+      ],
+      "logTail": "ok  ingest/worker/consume   1.880s\nPASS\n"
+    }
+  ]
+}

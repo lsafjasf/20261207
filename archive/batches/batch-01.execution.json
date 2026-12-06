@@ -1,0 +1,282 @@
+{
+  "runId": "mig-20261207-0041",
+  "batchIndex": 1,
+  "batchId": "batch-01",
+  "layer": 0,
+  "status": "succeeded",
+  "repoIds": [
+    "notify/mailer",
+    "platform/kit"
+  ],
+  "records": [
+    {
+      "repoId": "notify/mailer",
+      "name": "邮件通知服务",
+      "batchIndex": 1,
+      "fromVersion": "v1.0.0",
+      "targetVersion": "v1.1.0",
+      "finalVersion": "v1.1.0",
+      "status": "migrated",
+      "rollbackPointId": "rbpt-73b0ebce8cf3",
+      "build": {
+        "repo": "notify/mailer",
+        "version": "v1.1.0",
+        "result": "success",
+        "buildId": "mock-build-mailer-110",
+        "source": "local-mock",
+        "runner": "mock-builder/go1.24",
+        "startedAt": "2026-12-07T01:00:02Z",
+        "finishedAt": "2026-12-07T01:00:09Z",
+        "durationMs": 7120,
+        "artifact": "mock://artifacts/notify-mailer-v1.1.0.tar.gz",
+        "checksum": "sha256:11aa22bb33cc44dd55ee66ff77aa889900bb11cc22dd33ee44ff55aa66bb7788",
+        "tests": {
+          "total": 28,
+          "passed": 28,
+          "failed": 0,
+          "skipped": 0,
+          "durationMs": 4302
+        },
+        "evidence": [
+          "mock: go build ./... 退出码 0",
+          "mock: go vet ./... 无告警",
+          "mock: go test ./... 28/28 通过"
+        ],
+        "logTail": "ok  notify/mailer/api      1.204s\nok  notify/mailer/queue    3.098s\nPASS\n"
+      },
+      "actions": [
+        {
+          "seq": 1,
+          "kind": "snapshot",
+          "status": "ok",
+          "message": "建立回滚点 rbpt-73b0ebce8cf3：v1.0.0 -\u003e v1.1.0",
+          "at": "2026-12-06T21:18:37.123930103Z",
+          "evidence": {
+            "rollbackPointId": "rbpt-73b0ebce8cf3",
+            "snapshotSize": 7
+          }
+        },
+        {
+          "seq": 2,
+          "kind": "gate",
+          "status": "ok",
+          "message": "1 个受影响仓库全部确认",
+          "at": "2026-12-06T21:18:37.12393114Z",
+          "evidence": {
+            "confirmations": [
+              {
+                "affectedRepo": "jobs/scheduler",
+                "forUpstream": "notify/mailer",
+                "forVersion": "v1.1.0",
+                "confirmed": true,
+                "confirmedBy": "scheduler-oncall",
+                "note": "邮件队列契约兼容，回归通过"
+              }
+            ]
+          }
+        },
+        {
+          "seq": 3,
+          "kind": "constraint",
+          "status": "ok",
+          "message": "发布版本依赖约束全部满足",
+          "at": "2026-12-06T21:18:37.123931411Z",
+          "evidence": {
+            "checks": []
+          }
+        },
+        {
+          "seq": 4,
+          "kind": "apply",
+          "status": "ok",
+          "message": "切换生效版本 v1.0.0 -\u003e v1.1.0",
+          "at": "2026-12-06T21:18:37.123937825Z",
+          "evidence": {
+            "fromVersion": "v1.0.0",
+            "toVersion": "v1.1.0"
+          }
+        },
+        {
+          "seq": 5,
+          "kind": "build-evidence",
+          "status": "ok",
+          "message": "读取本地 mock 构建 mock-build-mailer-110：result=success，耗时 7120ms",
+          "at": "2026-12-06T21:18:37.124016359Z",
+          "evidence": {
+            "buildId": "mock-build-mailer-110",
+            "checksum": "sha256:11aa22bb33cc44dd55ee66ff77aa889900bb11cc22dd33ee44ff55aa66bb7788",
+            "durationMs": 7120,
+            "evidence": [
+              "mock: go build ./... 退出码 0",
+              "mock: go vet ./... 无告警",
+              "mock: go test ./... 28/28 通过"
+            ],
+            "result": "success",
+            "source": "local-mock",
+            "tests": {
+              "total": 28,
+              "passed": 28,
+              "failed": 0,
+              "skipped": 0,
+              "durationMs": 4302
+            }
+          }
+        },
+        {
+          "seq": 6,
+          "kind": "verify",
+          "status": "ok",
+          "message": "构建证据校验通过：测试 28/28 通过（跳过 0）",
+          "at": "2026-12-06T21:18:37.124018124Z",
+          "evidence": {
+            "buildId": "mock-build-mailer-110",
+            "checksum": "sha256:11aa22bb33cc44dd55ee66ff77aa889900bb11cc22dd33ee44ff55aa66bb7788"
+          }
+        }
+      ],
+      "blockers": [],
+      "startedAt": "2026-12-06T21:18:37.123928647Z",
+      "finishedAt": "2026-12-06T21:18:37.124018189Z"
+    },
+    {
+      "repoId": "platform/kit",
+      "name": "基础工具库",
+      "batchIndex": 1,
+      "fromVersion": "v1.4.2",
+      "targetVersion": "v1.5.0",
+      "finalVersion": "v1.5.0",
+      "status": "migrated",
+      "rollbackPointId": "rbpt-e7916101b0c5",
+      "build": {
+        "repo": "platform/kit",
+        "version": "v1.5.0",
+        "result": "success",
+        "buildId": "mock-build-kit-150",
+        "source": "local-mock",
+        "runner": "mock-builder/go1.24",
+        "startedAt": "2026-12-07T01:01:10Z",
+        "finishedAt": "2026-12-07T01:01:18Z",
+        "durationMs": 8044,
+        "artifact": "mock://artifacts/platform-kit-v1.5.0.tar.gz",
+        "checksum": "sha256:22bb33cc44dd55ee66ff77aa889900bb11cc22dd33ee44ff55aa66bb778899cc",
+        "tests": {
+          "total": 56,
+          "passed": 56,
+          "failed": 0,
+          "skipped": 2,
+          "durationMs": 6120
+        },
+        "evidence": [
+          "mock: go build ./... 退出码 0",
+          "mock: 语义化版本约束兼容性检查通过",
+          "mock: go test ./... 54 通过 / 2 跳过"
+        ],
+        "logTail": "ok  platform/kit/config     0.812s\nok  platform/kit/retry      2.103s\nok  platform/kit/httpx     3.205s\nPASS\n"
+      },
+      "actions": [
+        {
+          "seq": 1,
+          "kind": "snapshot",
+          "status": "ok",
+          "message": "建立回滚点 rbpt-e7916101b0c5：v1.4.2 -\u003e v1.5.0",
+          "at": "2026-12-06T21:18:37.124019763Z",
+          "evidence": {
+            "rollbackPointId": "rbpt-e7916101b0c5",
+            "snapshotSize": 7
+          }
+        },
+        {
+          "seq": 2,
+          "kind": "gate",
+          "status": "ok",
+          "message": "2 个受影响仓库全部确认",
+          "at": "2026-12-06T21:18:37.124020685Z",
+          "evidence": {
+            "confirmations": [
+              {
+                "affectedRepo": "auth/token",
+                "forUpstream": "platform/kit",
+                "forVersion": "v1.5.0",
+                "confirmed": true,
+                "confirmedBy": "auth-lead",
+                "note": "kit v1.5.0 仅新增 API，向下兼容"
+              },
+              {
+                "affectedRepo": "pay/ledger",
+                "forUpstream": "platform/kit",
+                "forVersion": "v1.5.0",
+                "confirmed": true,
+                "confirmedBy": "pay-lead",
+                "note": "kit 升级确认与 ledger v3.2.0 构建解耦"
+              }
+            ]
+          }
+        },
+        {
+          "seq": 3,
+          "kind": "constraint",
+          "status": "ok",
+          "message": "发布版本依赖约束全部满足",
+          "at": "2026-12-06T21:18:37.12402089Z",
+          "evidence": {
+            "checks": []
+          }
+        },
+        {
+          "seq": 4,
+          "kind": "apply",
+          "status": "ok",
+          "message": "切换生效版本 v1.4.2 -\u003e v1.5.0",
+          "at": "2026-12-06T21:18:37.124021223Z",
+          "evidence": {
+            "fromVersion": "v1.4.2",
+            "toVersion": "v1.5.0"
+          }
+        },
+        {
+          "seq": 5,
+          "kind": "build-evidence",
+          "status": "ok",
+          "message": "读取本地 mock 构建 mock-build-kit-150：result=success，耗时 8044ms",
+          "at": "2026-12-06T21:18:37.124232013Z",
+          "evidence": {
+            "buildId": "mock-build-kit-150",
+            "checksum": "sha256:22bb33cc44dd55ee66ff77aa889900bb11cc22dd33ee44ff55aa66bb778899cc",
+            "durationMs": 8044,
+            "evidence": [
+              "mock: go build ./... 退出码 0",
+              "mock: 语义化版本约束兼容性检查通过",
+              "mock: go test ./... 54 通过 / 2 跳过"
+            ],
+            "result": "success",
+            "source": "local-mock",
+            "tests": {
+              "total": 56,
+              "passed": 56,
+              "failed": 0,
+              "skipped": 2,
+              "durationMs": 6120
+            }
+          }
+        },
+        {
+          "seq": 6,
+          "kind": "verify",
+          "status": "ok",
+          "message": "构建证据校验通过：测试 56/56 通过（跳过 2）",
+          "at": "2026-12-06T21:18:37.124233544Z",
+          "evidence": {
+            "buildId": "mock-build-kit-150",
+            "checksum": "sha256:22bb33cc44dd55ee66ff77aa889900bb11cc22dd33ee44ff55aa66bb778899cc"
+          }
+        }
+      ],
+      "blockers": [],
+      "startedAt": "2026-12-06T21:18:37.124018494Z",
+      "finishedAt": "2026-12-06T21:18:37.124233602Z"
+    }
+  ],
+  "blockers": [],
+  "startedAt": "2026-12-06T21:18:37.12392827Z",
+  "finishedAt": "2026-12-06T21:18:37.124234027Z"
+}

@@ -1,0 +1,15 @@
+{
+  "source": "runtime-overlay",
+  "note": "",
+  "confirmations": [
+    {
+      "repo": "edge/gateway",
+      "forUpstream": "auth/token",
+      "forVersion": "v2.0.1",
+      "confirmed": true,
+      "confirmedBy": "gateway-oncall",
+      "confirmedAt": "2026-12-06T21:18:37.125918637Z",
+      "note": "演示脚本：补充 auth/token v2.0.1 回退的网关兼容确认"
+    }
+  ]
+}

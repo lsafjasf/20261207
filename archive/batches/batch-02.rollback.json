@@ -1,0 +1,71 @@
+{
+  "runId": "mig-20261207-0041",
+  "batchIndex": 2,
+  "batchId": "batch-02",
+  "archivedAt": "2026-12-06T21:18:37.124466963Z",
+  "points": [
+    {
+      "id": "rbpt-4044853be1fe",
+      "batchIndex": 2,
+      "repo": "auth/token",
+      "name": "认证令牌服务",
+      "fromVersion": "v2.0.1",
+      "toVersion": "v2.1.0",
+      "createdAt": "2026-12-06T21:18:37.124467324Z",
+      "applied": true,
+      "restored": false,
+      "stateSnapshot": {
+        "auth/token": "v2.0.1",
+        "edge/gateway": "v1.9.0",
+        "ingest/worker": "v0.9.0",
+        "jobs/scheduler": "v2.3.0",
+        "notify/mailer": "v1.1.0",
+        "pay/ledger": "v3.1.0",
+        "platform/kit": "v1.5.0"
+      }
+    },
+    {
+      "id": "rbpt-07fdc687fc7c",
+      "batchIndex": 2,
+      "repo": "jobs/scheduler",
+      "name": "任务调度服务",
+      "fromVersion": "v2.3.0",
+      "toVersion": "v2.4.0",
+      "createdAt": "2026-12-06T21:18:37.124592062Z",
+      "applied": false,
+      "restored": false,
+      "stateSnapshot": {
+        "auth/token": "v2.1.0",
+        "edge/gateway": "v1.9.0",
+        "ingest/worker": "v0.9.0",
+        "jobs/scheduler": "v2.3.0",
+        "notify/mailer": "v1.1.0",
+        "pay/ledger": "v3.1.0",
+        "platform/kit": "v1.5.0"
+      }
+    },
+    {
+      "id": "rbpt-14210200e5ce",
+      "batchIndex": 2,
+      "repo": "pay/ledger",
+      "name": "支付账本服务",
+      "fromVersion": "v3.1.0",
+      "toVersion": "v3.2.0",
+      "createdAt": "2026-12-06T21:18:37.124596946Z",
+      "applied": true,
+      "restored": true,
+      "restoredAt": "2026-12-06T21:18:37.124667661Z",
+      "restoreReason": "mock 构建失败：internal/ledger/transfer.go:42:18 undefined: ledger.NewSettlementV2",
+      "restoreEvidence": "mock-build-ledger-320-fail",
+      "stateSnapshot": {
+        "auth/token": "v2.1.0",
+        "edge/gateway": "v1.9.0",
+        "ingest/worker": "v0.9.0",
+        "jobs/scheduler": "v2.3.0",
+        "notify/mailer": "v1.1.0",
+        "pay/ledger": "v3.1.0",
+        "platform/kit": "v1.5.0"
+      }
+    }
+  ]
+}

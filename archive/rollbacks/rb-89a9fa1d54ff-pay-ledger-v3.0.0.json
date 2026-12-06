@@ -1,0 +1,85 @@
+{
+  "id": "rb-89a9fa1d54ff",
+  "runId": "mig-20261207-0041",
+  "request": {
+    "repo": "pay/ledger",
+    "toVersion": "v3.0.0",
+    "operator": "demo-bot",
+    "reason": "演示：回退目标必须重新读取本地 mock 构建结果校验"
+  },
+  "status": "rejected",
+  "fromVersion": "v3.1.0",
+  "toVersion": "v3.0.0",
+  "operator": "demo-bot",
+  "reason": "演示：回退目标必须重新读取本地 mock 构建结果校验",
+  "reverifyBuild": {
+    "repo": "pay/ledger",
+    "version": "v3.0.0",
+    "result": "failure",
+    "buildId": "mock-build-ledger-300-fail",
+    "source": "local-mock",
+    "runner": "mock-builder/go1.24",
+    "startedAt": "2026-12-07T01:05:00Z",
+    "finishedAt": "2026-12-07T01:05:05Z",
+    "durationMs": 4810,
+    "tests": {
+      "total": 58,
+      "passed": 55,
+      "failed": 3,
+      "skipped": 0,
+      "durationMs": 3600
+    },
+    "error": "mock 回退校验失败：v3.0.0 历史基线与当前 kit 约束不兼容（缺少 Settlement 接口）",
+    "evidence": [
+      "mock: 回退目标 v3.0.0 重新构建失败",
+      "mock: 3 个历史契约测试失败"
+    ],
+    "logTail": "--- FAIL: TestSettlementContract (0.01s)\n    settlement_test.go:88: 缺少 ledger.Settlement 接口\nFAIL\tpay/ledger/internal/ledger\n"
+  },
+  "constraintChecks": [],
+  "confirmationChecks": [],
+  "blockers": [
+    {
+      "code": "rollback_reverify_failed",
+      "severity": "error",
+      "repo": "pay/ledger",
+      "subject": "v3.0.0",
+      "message": "回退目标 pay/ledger@v3.0.0 重新构建校验未通过：mock 回退校验失败：v3.0.0 历史基线与当前 kit 约束不兼容（缺少 Settlement 接口）",
+      "evidence": "mock-build-ledger-300-fail"
+    }
+  ],
+  "actions": [
+    {
+      "seq": 1,
+      "kind": "reverify",
+      "status": "ok",
+      "message": "回退重新校验：读取 mock 构建 mock-build-ledger-300-fail result=failure",
+      "at": "2026-12-06T21:18:37.12560802Z",
+      "evidence": {
+        "buildId": "mock-build-ledger-300-fail",
+        "result": "failure",
+        "tests": {
+          "total": 58,
+          "passed": 55,
+          "failed": 3,
+          "skipped": 0,
+          "durationMs": 3600
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "kind": "reverify",
+      "status": "failed",
+      "message": "回退目标构建/测试失败，拒绝回退并保留 v3.1.0",
+      "at": "2026-12-06T21:18:37.125608702Z",
+      "evidence": {
+        "buildId": "mock-build-ledger-300-fail",
+        "reason": "mock 回退校验失败：v3.0.0 历史基线与当前 kit 约束不兼容（缺少 Settlement 接口）"
+      }
+    }
+  ],
+  "startedAt": "2026-12-06T21:18:37.125605787Z",
+  "finishedAt": "2026-12-06T21:18:37.125608829Z",
+  "archivePath": "archive/rollbacks/rb-89a9fa1d54ff-pay-ledger-v3.0.0.json"
+}

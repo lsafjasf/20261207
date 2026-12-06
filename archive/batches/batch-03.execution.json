@@ -1,0 +1,89 @@
+{
+  "runId": "mig-20261207-0041",
+  "batchIndex": 3,
+  "batchId": "batch-03",
+  "layer": 2,
+  "status": "paused",
+  "repoIds": [
+    "edge/gateway",
+    "ingest/worker"
+  ],
+  "records": [
+    {
+      "repoId": "edge/gateway",
+      "name": "边缘网关",
+      "batchIndex": 3,
+      "fromVersion": "v1.9.0",
+      "targetVersion": "v1.10.0",
+      "finalVersion": "v1.9.0",
+      "status": "paused",
+      "actions": [
+        {
+          "seq": 1,
+          "kind": "pause",
+          "status": "paused",
+          "message": "前驱批次存在失败/阻塞，本批次暂停执行，保留当前版本",
+          "at": "2026-12-06T21:18:37.124990525Z"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "predecessor_batch_failed",
+          "severity": "error",
+          "batchIndex": 3,
+          "repo": "edge/gateway",
+          "message": "依赖顺序要求前驱批次全部成功；前驱批次失败，后继批次暂停"
+        }
+      ],
+      "startedAt": "2026-12-06T21:18:37.124990525Z",
+      "finishedAt": "2026-12-06T21:18:37.124990525Z"
+    },
+    {
+      "repoId": "ingest/worker",
+      "name": "数据接入 Worker",
+      "batchIndex": 3,
+      "fromVersion": "v0.9.0",
+      "targetVersion": "v0.10.0",
+      "finalVersion": "v0.9.0",
+      "status": "paused",
+      "actions": [
+        {
+          "seq": 1,
+          "kind": "pause",
+          "status": "paused",
+          "message": "前驱批次存在失败/阻塞，本批次暂停执行，保留当前版本",
+          "at": "2026-12-06T21:18:37.124990883Z"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "predecessor_batch_failed",
+          "severity": "error",
+          "batchIndex": 3,
+          "repo": "ingest/worker",
+          "message": "依赖顺序要求前驱批次全部成功；前驱批次失败，后继批次暂停"
+        }
+      ],
+      "startedAt": "2026-12-06T21:18:37.124990883Z",
+      "finishedAt": "2026-12-06T21:18:37.124990883Z"
+    }
+  ],
+  "blockers": [
+    {
+      "code": "predecessor_batch_failed",
+      "severity": "error",
+      "batchIndex": 3,
+      "repo": "edge/gateway",
+      "message": "依赖顺序要求前驱批次全部成功；前驱批次失败，后继批次暂停"
+    },
+    {
+      "code": "predecessor_batch_failed",
+      "severity": "error",
+      "batchIndex": 3,
+      "repo": "ingest/worker",
+      "message": "依赖顺序要求前驱批次全部成功；前驱批次失败，后继批次暂停"
+    }
+  ],
+  "startedAt": "2026-12-06T21:18:37.12499006Z",
+  "finishedAt": "0001-01-01T00:00:00Z"
+}

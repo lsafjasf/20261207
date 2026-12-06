@@ -1,0 +1,13 @@
+{
+  "runId": "mig-20261207-0041",
+  "updatedAt": "2026-12-06T21:18:37.125936872Z",
+  "versions": {
+    "auth/token": "v2.0.1",
+    "edge/gateway": "v1.9.0",
+    "ingest/worker": "v0.9.0",
+    "jobs/scheduler": "v2.3.0",
+    "notify/mailer": "v1.1.0",
+    "pay/ledger": "v3.1.0",
+    "platform/kit": "v1.5.0"
+  }
+}

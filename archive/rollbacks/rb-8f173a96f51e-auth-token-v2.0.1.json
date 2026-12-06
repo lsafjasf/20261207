@@ -1,0 +1,163 @@
+{
+  "id": "rb-8f173a96f51e",
+  "runId": "mig-20261207-0041",
+  "request": {
+    "repo": "auth/token",
+    "toVersion": "v2.0.1",
+    "operator": "demo-bot",
+    "reason": "演示：受影响仓库未确认时保留当前版本 v2.1.0"
+  },
+  "status": "held",
+  "fromVersion": "v2.1.0",
+  "toVersion": "v2.0.1",
+  "operator": "demo-bot",
+  "reason": "演示：受影响仓库未确认时保留当前版本 v2.1.0",
+  "reverifyBuild": {
+    "repo": "auth/token",
+    "version": "v2.0.1",
+    "result": "success",
+    "buildId": "mock-build-auth-201-baseline",
+    "source": "local-mock",
+    "runner": "mock-builder/go1.24",
+    "startedAt": "2026-12-07T01:02:40Z",
+    "finishedAt": "2026-12-07T01:02:47Z",
+    "durationMs": 6980,
+    "artifact": "mock://artifacts/auth-token-v2.0.1.tar.gz",
+    "checksum": "sha256:44dd55ee66ff77aa889900bb11cc22dd33ee44ff55aa66bb778899cc44dd55ee",
+    "tests": {
+      "total": 39,
+      "passed": 39,
+      "failed": 0,
+      "skipped": 0,
+      "durationMs": 4980
+    },
+    "evidence": [
+      "mock: 回退目标版本重新构建校验通过",
+      "mock: go test ./... 39/39 通过（旧发布基线）"
+    ],
+    "logTail": "ok  auth/token/jwt          1.771s\nok  auth/token/session     2.602s\nPASS\n"
+  },
+  "constraintChecks": [
+    {
+      "owner": "auth/token",
+      "version": "v2.0.1",
+      "repo": "platform/kit",
+      "require": "\u003e= v1.3.0",
+      "actual": "v1.5.0",
+      "satisfied": true
+    },
+    {
+      "owner": "edge/gateway",
+      "version": "v1.9.0",
+      "repo": "auth/token",
+      "require": "\u003e= v2.0.0",
+      "actual": "v2.0.1",
+      "satisfied": true
+    },
+    {
+      "owner": "edge/gateway",
+      "version": "v1.9.0",
+      "repo": "pay/ledger",
+      "require": "\u003e= v3.1.0",
+      "actual": "v3.1.0",
+      "satisfied": true
+    }
+  ],
+  "confirmationChecks": [
+    {
+      "affectedRepo": "edge/gateway",
+      "forUpstream": "auth/token",
+      "forVersion": "v2.0.1",
+      "confirmed": false,
+      "confirmedBy": "gateway-oncall",
+      "note": "auth 回退到 v2.0.1 的网关兼容确认尚未完成"
+    }
+  ],
+  "blockers": [
+    {
+      "code": "rollback_confirmation_required",
+      "severity": "warning",
+      "repo": "auth/token",
+      "subject": "edge/gateway",
+      "message": "受影响仓库 edge/gateway 未确认 auth/token@v2.0.1 回退，保留当前版本 v2.1.0",
+      "evidence": "mock/confirmations.json"
+    }
+  ],
+  "actions": [
+    {
+      "seq": 1,
+      "kind": "reverify",
+      "status": "ok",
+      "message": "回退重新校验：读取 mock 构建 mock-build-auth-201-baseline result=success",
+      "at": "2026-12-06T21:18:37.125821514Z",
+      "evidence": {
+        "buildId": "mock-build-auth-201-baseline",
+        "result": "success",
+        "tests": {
+          "total": 39,
+          "passed": 39,
+          "failed": 0,
+          "skipped": 0,
+          "durationMs": 4980
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "kind": "constraint",
+      "status": "ok",
+      "message": "候选状态下发布版本约束全部满足",
+      "at": "2026-12-06T21:18:37.125824855Z",
+      "evidence": {
+        "checks": [
+          {
+            "owner": "auth/token",
+            "version": "v2.0.1",
+            "repo": "platform/kit",
+            "require": "\u003e= v1.3.0",
+            "actual": "v1.5.0",
+            "satisfied": true
+          },
+          {
+            "owner": "edge/gateway",
+            "version": "v1.9.0",
+            "repo": "auth/token",
+            "require": "\u003e= v2.0.0",
+            "actual": "v2.0.1",
+            "satisfied": true
+          },
+          {
+            "owner": "edge/gateway",
+            "version": "v1.9.0",
+            "repo": "pay/ledger",
+            "require": "\u003e= v3.1.0",
+            "actual": "v3.1.0",
+            "satisfied": true
+          }
+        ]
+      }
+    },
+    {
+      "seq": 3,
+      "kind": "gate",
+      "status": "blocked",
+      "message": "受影响仓库未全部确认，保留当前版本 v2.1.0",
+      "at": "2026-12-06T21:18:37.125826429Z",
+      "evidence": {
+        "confirmationChecks": [
+          {
+            "affectedRepo": "edge/gateway",
+            "forUpstream": "auth/token",
+            "forVersion": "v2.0.1",
+            "confirmed": false,
+            "confirmedBy": "gateway-oncall",
+            "note": "auth 回退到 v2.0.1 的网关兼容确认尚未完成"
+          }
+        ]
+      }
+    }
+  ],
+  "startedAt": "2026-12-06T21:18:37.125818977Z",
+  "finishedAt": "2026-12-06T21:18:37.125826544Z",
+  "archivePath": "archive/rollbacks/rb-8f173a96f51e-auth-token-v2.0.1.json"
+}

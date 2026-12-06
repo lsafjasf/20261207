@@ -1,0 +1,48 @@
+{
+  "runId": "mig-20261207-0041",
+  "batchIndex": 1,
+  "batchId": "batch-01",
+  "archivedAt": "2026-12-06T21:18:37.123928426Z",
+  "points": [
+    {
+      "id": "rbpt-73b0ebce8cf3",
+      "batchIndex": 1,
+      "repo": "notify/mailer",
+      "name": "邮件通知服务",
+      "fromVersion": "v1.0.0",
+      "toVersion": "v1.1.0",
+      "createdAt": "2026-12-06T21:18:37.123928647Z",
+      "applied": true,
+      "restored": false,
+      "stateSnapshot": {
+        "auth/token": "v2.0.1",
+        "edge/gateway": "v1.9.0",
+        "ingest/worker": "v0.9.0",
+        "jobs/scheduler": "v2.3.0",
+        "notify/mailer": "v1.0.0",
+        "pay/ledger": "v3.1.0",
+        "platform/kit": "v1.4.2"
+      }
+    },
+    {
+      "id": "rbpt-e7916101b0c5",
+      "batchIndex": 1,
+      "repo": "platform/kit",
+      "name": "基础工具库",
+      "fromVersion": "v1.4.2",
+      "toVersion": "v1.5.0",
+      "createdAt": "2026-12-06T21:18:37.124018494Z",
+      "applied": true,
+      "restored": false,
+      "stateSnapshot": {
+        "auth/token": "v2.0.1",
+        "edge/gateway": "v1.9.0",
+        "ingest/worker": "v0.9.0",
+        "jobs/scheduler": "v2.3.0",
+        "notify/mailer": "v1.1.0",
+        "pay/ledger": "v3.1.0",
+        "platform/kit": "v1.4.2"
+      }
+    }
+  ]
+}

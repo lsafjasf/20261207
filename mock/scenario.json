@@ -1,0 +1,137 @@
+{
+  "runId": "mig-20261207-0041",
+  "title": "多仓库发布版本迁移（依赖顺序 + 批次回滚演示）",
+  "description": "7 个 Go 服务仓库按仓库依赖与发布版本约束分 3 批迁移；构建结果与确认状态全部来自本地 mock。",
+  "mockBuilds": "builds.json",
+  "confirmations": "confirmations.json",
+  "repositories": [
+    {
+      "id": "notify/mailer",
+      "name": "邮件通知服务",
+      "currentVersion": "v1.0.0",
+      "targetVersion": "v1.1.0",
+      "dependsOn": [],
+      "releases": [
+        { "version": "v1.0.0", "published": true, "requires": [] },
+        { "version": "v1.1.0", "published": true, "requires": [] }
+      ]
+    },
+    {
+      "id": "platform/kit",
+      "name": "基础工具库",
+      "currentVersion": "v1.4.2",
+      "targetVersion": "v1.5.0",
+      "dependsOn": [],
+      "releases": [
+        { "version": "v1.4.2", "published": true, "requires": [] },
+        { "version": "v1.5.0", "published": true, "requires": [] }
+      ]
+    },
+    {
+      "id": "auth/token",
+      "name": "认证令牌服务",
+      "currentVersion": "v2.0.1",
+      "targetVersion": "v2.1.0",
+      "dependsOn": ["platform/kit"],
+      "releases": [
+        {
+          "version": "v2.0.1",
+          "published": true,
+          "requires": [ { "repo": "platform/kit", "require": ">= v1.3.0" } ]
+        },
+        {
+          "version": "v2.1.0",
+          "published": true,
+          "requires": [ { "repo": "platform/kit", "require": ">= v1.5.0" } ]
+        }
+      ]
+    },
+    {
+      "id": "jobs/scheduler",
+      "name": "任务调度服务",
+      "currentVersion": "v2.3.0",
+      "targetVersion": "v2.4.0",
+      "dependsOn": ["notify/mailer"],
+      "releases": [
+        {
+          "version": "v2.3.0",
+          "published": true,
+          "requires": [ { "repo": "notify/mailer", "require": ">= v1.0.0" } ]
+        },
+        {
+          "version": "v2.4.0",
+          "published": true,
+          "requires": [ { "repo": "notify/mailer", "require": ">= v1.1.0" } ]
+        }
+      ]
+    },
+    {
+      "id": "pay/ledger",
+      "name": "支付账本服务",
+      "currentVersion": "v3.1.0",
+      "targetVersion": "v3.2.0",
+      "dependsOn": ["platform/kit"],
+      "releases": [
+        {
+          "version": "v3.0.0",
+          "published": true,
+          "requires": [ { "repo": "platform/kit", "require": ">= v1.2.0" } ]
+        },
+        {
+          "version": "v3.1.0",
+          "published": true,
+          "requires": [ { "repo": "platform/kit", "require": ">= v1.4.0" } ]
+        },
+        {
+          "version": "v3.2.0",
+          "published": true,
+          "requires": [ { "repo": "platform/kit", "require": ">= v1.4.0" } ]
+        }
+      ]
+    },
+    {
+      "id": "edge/gateway",
+      "name": "边缘网关",
+      "currentVersion": "v1.9.0",
+      "targetVersion": "v1.10.0",
+      "dependsOn": ["auth/token", "pay/ledger"],
+      "releases": [
+        {
+          "version": "v1.9.0",
+          "published": true,
+          "requires": [
+            { "repo": "auth/token", "require": ">= v2.0.0" },
+            { "repo": "pay/ledger", "require": ">= v3.1.0" }
+          ]
+        },
+        {
+          "version": "v1.10.0",
+          "published": true,
+          "requires": [
+            { "repo": "auth/token", "require": ">= v2.1.0" },
+            { "repo": "pay/ledger", "require": ">= v3.2.0" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ingest/worker",
+      "name": "数据接入 Worker",
+      "currentVersion": "v0.9.0",
+      "targetVersion": "v0.10.0",
+      "dependsOn": ["jobs/scheduler"],
+      "releases": [
+        {
+          "version": "v0.9.0",
+          "published": true,
+          "requires": [ { "repo": "jobs/scheduler", "require": ">= v2.2.0" } ]
+        },
+        {
+          "version": "v0.10.0",
+          "published": true,
+          "requires": [ { "repo": "jobs/scheduler", "require": ">= v2.4.0" } ]
+        }
+      ]
+    }
+  ]
+}
