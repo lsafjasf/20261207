@@ -1,0 +1,6971 @@
+[
+  {
+    "id": "rpt-cv-bar-quarterly-v1",
+    "version_id": "cv-bar-quarterly-v1",
+    "chart_id": "bar-quarterly",
+    "chart_kind": "bar",
+    "title": "QUARTERLY REVENUE",
+    "image_width": 960,
+    "image_height": 600,
+    "analyzed_at": "2026-12-07T05:01:13.205446697+08:00",
+    "extract_ok": true,
+    "read_ok": true,
+    "y_axis": {
+      "axis": "y",
+      "detected": true,
+      "line_rect": {
+        "x": 66,
+        "y": 86,
+        "x2": 68,
+        "y2": 544
+      },
+      "plot_rect": {
+        "x": 66,
+        "y": 86,
+        "x2": 960,
+        "y2": 544
+      },
+      "ticks": [
+        {
+          "pixel": 86,
+          "label": "100",
+          "value": 100,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 177,
+          "label": "80",
+          "value": 80,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 268,
+          "label": "60",
+          "value": 60,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 360,
+          "label": "40",
+          "value": 40,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 451,
+          "label": "20",
+          "value": 20,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 542,
+          "label": "0",
+          "value": 0,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        }
+      ],
+      "min": 0,
+      "max": 100,
+      "tick_step": 20,
+      "px_per_tick": 91,
+      "px_per_unit": 4.55,
+      "value_per_px": -0.21929824561403508,
+      "intercept": 118.85964912280701,
+      "linear_residual": 0,
+      "low_resolution_ticks": false,
+      "mapping_source": "manual_calibration",
+      "confidence": {
+        "level": "high",
+        "score": 0.95,
+        "factors": [
+          {
+            "code": "tick_count",
+            "detail": "解码刻度 6 个（≥5）",
+            "impact": 0.15
+          },
+          {
+            "code": "tick_ocr",
+            "detail": "刻度标签平均 OCR 置信度 1.00",
+            "impact": 0.2
+          },
+          {
+            "code": "mapping_linearity",
+            "detail": "刻度拟合最大残差 0.08 单位（步长 20）",
+            "impact": -0.002034472821090283
+          },
+          {
+            "code": "pixel_density",
+            "detail": "每单位 4.55 px，像素密度充足",
+            "impact": 0.08
+          },
+          {
+            "code": "manual_calibration",
+            "detail": "使用人工校准映射（残差 0.00）",
+            "impact": 0.07
+          }
+        ]
+      }
+    },
+    "x_axis": {
+      "axis": "x",
+      "detected": true,
+      "line_rect": {
+        "x": 40,
+        "y": 543,
+        "x2": 940,
+        "y2": 545
+      },
+      "plot_rect": {
+        "x": 40,
+        "y": 0,
+        "x2": 940,
+        "y2": 544
+      },
+      "ticks": [
+        {
+          "pixel": 175,
+          "label": "Q1",
+          "value": 0,
+          "category": "Q1",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 393,
+          "label": "Q2",
+          "value": 0,
+          "category": "Q2",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 611,
+          "label": "Q3",
+          "value": 0,
+          "category": "Q3",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 829,
+          "label": "Q4",
+          "value": 0,
+          "category": "Q4",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        }
+      ],
+      "min": 0,
+      "max": 0,
+      "tick_step": 0,
+      "px_per_tick": 0,
+      "px_per_unit": 0,
+      "value_per_px": 0,
+      "intercept": 0,
+      "linear_residual": 0,
+      "low_resolution_ticks": false,
+      "mapping_source": "",
+      "confidence": {
+        "level": "high",
+        "score": 0.99,
+        "factors": [
+          {
+            "code": "x_ticks",
+            "detail": "类目刻度 4 个，解码成功 4",
+            "impact": 0.1
+          }
+        ]
+      }
+    },
+    "legend": [
+      {
+        "name": "REVENUE",
+        "color_hex": "#2563eb",
+        "swatch_rect": {
+          "x": 66,
+          "y": 41,
+          "x2": 90,
+          "y2": 57
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      },
+      {
+        "name": "COST",
+        "color_hex": "#f97316",
+        "swatch_rect": {
+          "x": 216,
+          "y": 41,
+          "x2": 240,
+          "y2": 57
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      }
+    ],
+    "readings": [
+      {
+        "id": "rd-cv-bar-quarterly-v1-revenue-q1",
+        "version_id": "cv-bar-quarterly-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q1",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 142,
+          "y": 259,
+          "x2": 209,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 62.06,
+          "value": 62,
+          "unit": "",
+          "quantum": 1,
+          "decimals": 0,
+          "interval_low": 61.7,
+          "interval_high": 62.4,
+          "quantized": false,
+          "provenance": "manual_correction"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "manual_reading_correction",
+              "detail": "人工复核修正值已随校准记录留档",
+              "impact": 0.4
+            }
+          ]
+        },
+        "status": "manual_corrected"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v1-revenue-q2",
+        "version_id": "cv-bar-quarterly-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q2",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 360,
+          "y": 186,
+          "x2": 427,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 78.07,
+          "value": 78.1,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 77.7,
+          "interval_high": 78.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.99,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 23919，几何分量稳定",
+              "impact": 0.05
+            },
+            {
+              "code": "manual_axis_calibration",
+              "detail": "轴映射经人工校准",
+              "impact": 0.07
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v1-revenue-q3",
+        "version_id": "cv-bar-quarterly-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q3",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 578,
+          "y": 227,
+          "x2": 645,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 69.08,
+          "value": 69.1,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 68.8,
+          "interval_high": 69.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.99,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 21172，几何分量稳定",
+              "impact": 0.05
+            },
+            {
+              "code": "manual_axis_calibration",
+              "detail": "轴映射经人工校准",
+              "impact": 0.07
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v1-revenue-q4",
+        "version_id": "cv-bar-quarterly-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q4",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 796,
+          "y": 109,
+          "x2": 863,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 94.96,
+          "value": 95,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 94.6,
+          "interval_high": 95.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.99,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 29078，几何分量稳定",
+              "impact": 0.05
+            },
+            {
+              "code": "manual_axis_calibration",
+              "detail": "轴映射经人工校准",
+              "impact": 0.07
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v1-cost-q1",
+        "version_id": "cv-bar-quarterly-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q1",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 217,
+          "y": 355,
+          "x2": 284,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 41.01,
+          "value": 41,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 40.7,
+          "interval_high": 41.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.99,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 12596，几何分量稳定",
+              "impact": 0.05
+            },
+            {
+              "code": "manual_axis_calibration",
+              "detail": "轴映射经人工校准",
+              "impact": 0.07
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v1-cost-q2",
+        "version_id": "cv-bar-quarterly-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q2",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 435,
+          "y": 323,
+          "x2": 502,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 48.03,
+          "value": 48,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 47.7,
+          "interval_high": 48.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.99,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 14740，几何分量稳定",
+              "impact": 0.05
+            },
+            {
+              "code": "manual_axis_calibration",
+              "detail": "轴映射经人工校准",
+              "impact": 0.07
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v1-cost-q3",
+        "version_id": "cv-bar-quarterly-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q3",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 653,
+          "y": 305,
+          "x2": 720,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 51.97,
+          "value": 52,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 51.6,
+          "interval_high": 52.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.99,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 15946，几何分量稳定",
+              "impact": 0.05
+            },
+            {
+              "code": "manual_axis_calibration",
+              "detail": "轴映射经人工校准",
+              "impact": 0.07
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v1-cost-q4",
+        "version_id": "cv-bar-quarterly-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q4",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 871,
+          "y": 264,
+          "x2": 938,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 60.96,
+          "value": 61,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 60.6,
+          "interval_high": 61.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.99,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 18693，几何分量稳定",
+              "impact": 0.05
+            },
+            {
+              "code": "manual_axis_calibration",
+              "detail": "轴映射经人工校准",
+              "impact": 0.07
+            }
+          ]
+        },
+        "status": "ok"
+      }
+    ],
+    "regions": [
+      {
+        "id": "region-plot-area",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "plot_area",
+        "rect": {
+          "x": 66,
+          "y": 86,
+          "x2": 960,
+          "y2": 544
+        },
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-axis-y",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "axis",
+        "rect": {
+          "x": 66,
+          "y": 86,
+          "x2": 68,
+          "y2": 544
+        },
+        "label": "y-axis",
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-tick-y-0",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 84,
+          "x2": 68,
+          "y2": 88
+        },
+        "label": "100",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-1",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 175,
+          "x2": 68,
+          "y2": 179
+        },
+        "label": "80",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-2",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 266,
+          "x2": 68,
+          "y2": 270
+        },
+        "label": "60",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-3",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 358,
+          "x2": 68,
+          "y2": 362
+        },
+        "label": "40",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-4",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 449,
+          "x2": 68,
+          "y2": 453
+        },
+        "label": "20",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-5",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 540,
+          "x2": 68,
+          "y2": 544
+        },
+        "label": "0",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-axis-x",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "axis",
+        "rect": {
+          "x": 40,
+          "y": 543,
+          "x2": 940,
+          "y2": 545
+        },
+        "label": "x-axis",
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-tick-x-0",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 174,
+          "y": 543,
+          "x2": 178,
+          "y2": 559
+        },
+        "label": "Q1",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-1",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 392,
+          "y": 543,
+          "x2": 396,
+          "y2": 559
+        },
+        "label": "Q2",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-2",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 610,
+          "y": 543,
+          "x2": 614,
+          "y2": 559
+        },
+        "label": "Q3",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-3",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 828,
+          "y": 543,
+          "x2": 832,
+          "y2": 559
+        },
+        "label": "Q4",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-0",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 66,
+          "y": 41,
+          "x2": 90,
+          "y2": 57
+        },
+        "label": "REVENUE",
+        "series": "REVENUE",
+        "color": "#2563eb",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-1",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 216,
+          "y": 41,
+          "x2": 240,
+          "y2": 57
+        },
+        "label": "COST",
+        "series": "COST",
+        "color": "#f97316",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-bar-0",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 142,
+          "y": 259,
+          "x2": 209,
+          "y2": 543
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-1",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 360,
+          "y": 186,
+          "x2": 427,
+          "y2": 543
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-2",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 578,
+          "y": 227,
+          "x2": 645,
+          "y2": 543
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-3",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 796,
+          "y": 109,
+          "x2": 863,
+          "y2": 543
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-4",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 217,
+          "y": 355,
+          "x2": 284,
+          "y2": 543
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-5",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 435,
+          "y": 323,
+          "x2": 502,
+          "y2": 543
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-6",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 653,
+          "y": 305,
+          "x2": 720,
+          "y2": 543
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-7",
+        "version_id": "cv-bar-quarterly-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 871,
+          "y": 264,
+          "x2": 938,
+          "y2": 543
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      }
+    ],
+    "failures": [],
+    "calibration_id": "cal-cv-bar-quarterly-v1-axis-1",
+    "summary": {
+      "readings_total": 8,
+      "readings_ok": 8,
+      "readings_quantized_low_res": 0,
+      "readings_blocked": 0,
+      "confidence_high": 8,
+      "confidence_medium": 0,
+      "confidence_low": 0,
+      "failure_count": 0
+    }
+  },
+  {
+    "id": "rpt-cv-monthly-trend-v1",
+    "version_id": "cv-monthly-trend-v1",
+    "chart_id": "monthly-trend",
+    "chart_kind": "line",
+    "title": "MONTHLY TREND",
+    "image_width": 960,
+    "image_height": 600,
+    "analyzed_at": "2026-12-07T05:01:13.279662801+08:00",
+    "extract_ok": true,
+    "read_ok": true,
+    "y_axis": {
+      "axis": "y",
+      "detected": true,
+      "line_rect": {
+        "x": 66,
+        "y": 86,
+        "x2": 68,
+        "y2": 544
+      },
+      "plot_rect": {
+        "x": 66,
+        "y": 86,
+        "x2": 960,
+        "y2": 544
+      },
+      "ticks": [
+        {
+          "pixel": 86,
+          "label": "100",
+          "value": 100,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 177,
+          "label": "80",
+          "value": 80,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 268,
+          "label": "60",
+          "value": 60,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 360,
+          "label": "40",
+          "value": 40,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 451,
+          "label": "20",
+          "value": 20,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 542,
+          "label": "0",
+          "value": 0,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        }
+      ],
+      "min": 0,
+      "max": 100,
+      "tick_step": 20,
+      "px_per_tick": 91,
+      "px_per_unit": 4.55,
+      "value_per_px": -0.21916041114877383,
+      "intercept": 118.816369100715,
+      "linear_residual": 0.08137891284361132,
+      "low_resolution_ticks": false,
+      "mapping_source": "ocr_ticks",
+      "confidence": {
+        "level": "high",
+        "score": 0.88,
+        "factors": [
+          {
+            "code": "tick_count",
+            "detail": "解码刻度 6 个（≥5）",
+            "impact": 0.15
+          },
+          {
+            "code": "tick_ocr",
+            "detail": "刻度标签平均 OCR 置信度 1.00",
+            "impact": 0.2
+          },
+          {
+            "code": "mapping_linearity",
+            "detail": "刻度拟合最大残差 0.08 单位（步长 20）",
+            "impact": -0.002034472821090283
+          },
+          {
+            "code": "pixel_density",
+            "detail": "每单位 4.55 px，像素密度充足",
+            "impact": 0.08
+          }
+        ]
+      }
+    },
+    "x_axis": {
+      "axis": "x",
+      "detected": true,
+      "line_rect": {
+        "x": 56,
+        "y": 542,
+        "x2": 940,
+        "y2": 544
+      },
+      "plot_rect": {
+        "x": 56,
+        "y": 0,
+        "x2": 940,
+        "y2": 543
+      },
+      "ticks": [
+        {
+          "pixel": 138,
+          "label": "M1",
+          "value": 0,
+          "category": "M1",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 283,
+          "label": "M2",
+          "value": 0,
+          "category": "M2",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 428,
+          "label": "M3",
+          "value": 0,
+          "category": "M3",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 573,
+          "label": "M4",
+          "value": 0,
+          "category": "M4",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 718,
+          "label": "M5",
+          "value": 0,
+          "category": "M5",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 863,
+          "label": "M6",
+          "value": 0,
+          "category": "M6",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        }
+      ],
+      "min": 0,
+      "max": 0,
+      "tick_step": 0,
+      "px_per_tick": 0,
+      "px_per_unit": 0,
+      "value_per_px": 0,
+      "intercept": 0,
+      "linear_residual": 0,
+      "low_resolution_ticks": false,
+      "mapping_source": "",
+      "confidence": {
+        "level": "high",
+        "score": 0.99,
+        "factors": [
+          {
+            "code": "x_ticks",
+            "detail": "类目刻度 6 个，解码成功 6",
+            "impact": 0.1
+          }
+        ]
+      }
+    },
+    "legend": [
+      {
+        "name": "ALPHA",
+        "color_hex": "#2563eb",
+        "swatch_rect": {
+          "x": 66,
+          "y": 41,
+          "x2": 90,
+          "y2": 57
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      },
+      {
+        "name": "BETA",
+        "color_hex": "#16a34a",
+        "swatch_rect": {
+          "x": 192,
+          "y": 41,
+          "x2": 216,
+          "y2": 57
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      }
+    ],
+    "readings": [
+      {
+        "id": "rd-cv-monthly-trend-v1-alpha-m1",
+        "version_id": "cv-monthly-trend-v1",
+        "chart_kind": "line",
+        "series": "ALPHA",
+        "category": "M1",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 131,
+          "y": 284,
+          "x2": 149,
+          "y2": 299
+        },
+        "point": {
+          "x": 138,
+          "y": 291
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 55.04,
+          "value": 55,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 54.7,
+          "interval_high": 55.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 155，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-monthly-trend-v1-alpha-m2",
+        "version_id": "cv-monthly-trend-v1",
+        "chart_kind": "line",
+        "series": "ALPHA",
+        "category": "M2",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 273,
+          "y": 252,
+          "x2": 294,
+          "y2": 267
+        },
+        "point": {
+          "x": 283,
+          "y": 259
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 62.05,
+          "value": 62.1,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 61.7,
+          "interval_high": 62.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 160，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-monthly-trend-v1-alpha-m3",
+        "version_id": "cv-monthly-trend-v1",
+        "chart_kind": "line",
+        "series": "ALPHA",
+        "category": "M3",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 418,
+          "y": 271,
+          "x2": 439,
+          "y2": 286
+        },
+        "point": {
+          "x": 428,
+          "y": 278
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 57.89,
+          "value": 57.9,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 57.6,
+          "interval_high": 58.2,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 163，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-monthly-trend-v1-alpha-m4",
+        "version_id": "cv-monthly-trend-v1",
+        "chart_kind": "line",
+        "series": "ALPHA",
+        "category": "M4",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 563,
+          "y": 211,
+          "x2": 584,
+          "y2": 226
+        },
+        "point": {
+          "x": 573,
+          "y": 218
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 71.04,
+          "value": 71,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 70.7,
+          "interval_high": 71.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 163，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-monthly-trend-v1-alpha-m5",
+        "version_id": "cv-monthly-trend-v1",
+        "chart_kind": "line",
+        "series": "ALPHA",
+        "category": "M5",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 708,
+          "y": 225,
+          "x2": 729,
+          "y2": 240
+        },
+        "point": {
+          "x": 718,
+          "y": 232
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 67.97,
+          "value": 68,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 67.6,
+          "interval_high": 68.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 162，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-monthly-trend-v1-alpha-m6",
+        "version_id": "cv-monthly-trend-v1",
+        "chart_kind": "line",
+        "series": "ALPHA",
+        "category": "M6",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 853,
+          "y": 170,
+          "x2": 871,
+          "y2": 185
+        },
+        "point": {
+          "x": 863,
+          "y": 177
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 80.02,
+          "value": 80,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 79.7,
+          "interval_high": 80.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 157，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-monthly-trend-v1-beta-m1",
+        "version_id": "cv-monthly-trend-v1",
+        "chart_kind": "line",
+        "series": "BETA",
+        "category": "M1",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 131,
+          "y": 353,
+          "x2": 149,
+          "y2": 368
+        },
+        "point": {
+          "x": 138,
+          "y": 360
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 39.92,
+          "value": 39.9,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 39.6,
+          "interval_high": 40.2,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 155，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-monthly-trend-v1-beta-m2",
+        "version_id": "cv-monthly-trend-v1",
+        "chart_kind": "line",
+        "series": "BETA",
+        "category": "M2",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 273,
+          "y": 325,
+          "x2": 294,
+          "y2": 340
+        },
+        "point": {
+          "x": 283,
+          "y": 332
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 46.06,
+          "value": 46.1,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 45.7,
+          "interval_high": 46.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 161，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-monthly-trend-v1-beta-m3",
+        "version_id": "cv-monthly-trend-v1",
+        "chart_kind": "line",
+        "series": "BETA",
+        "category": "M3",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 418,
+          "y": 298,
+          "x2": 439,
+          "y2": 313
+        },
+        "point": {
+          "x": 428,
+          "y": 305
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 51.97,
+          "value": 52,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 51.6,
+          "interval_high": 52.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 160，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-monthly-trend-v1-beta-m4",
+        "version_id": "cv-monthly-trend-v1",
+        "chart_kind": "line",
+        "series": "BETA",
+        "category": "M4",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 563,
+          "y": 312,
+          "x2": 584,
+          "y2": 327
+        },
+        "point": {
+          "x": 573,
+          "y": 319
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 48.9,
+          "value": 48.9,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 48.6,
+          "interval_high": 49.2,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 161，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-monthly-trend-v1-beta-m5",
+        "version_id": "cv-monthly-trend-v1",
+        "chart_kind": "line",
+        "series": "BETA",
+        "category": "M5",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 708,
+          "y": 261,
+          "x2": 729,
+          "y2": 276
+        },
+        "point": {
+          "x": 718,
+          "y": 268
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 60.08,
+          "value": 60.1,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 59.8,
+          "interval_high": 60.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 162，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-monthly-trend-v1-beta-m6",
+        "version_id": "cv-monthly-trend-v1",
+        "chart_kind": "line",
+        "series": "BETA",
+        "category": "M6",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 853,
+          "y": 234,
+          "x2": 871,
+          "y2": 249
+        },
+        "point": {
+          "x": 863,
+          "y": 241
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 66,
+          "value": 66,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 65.7,
+          "interval_high": 66.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 155，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      }
+    ],
+    "regions": [
+      {
+        "id": "region-plot-area",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "plot_area",
+        "rect": {
+          "x": 66,
+          "y": 86,
+          "x2": 960,
+          "y2": 544
+        },
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-axis-y",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "axis",
+        "rect": {
+          "x": 66,
+          "y": 86,
+          "x2": 68,
+          "y2": 544
+        },
+        "label": "y-axis",
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-tick-y-0",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 84,
+          "x2": 68,
+          "y2": 88
+        },
+        "label": "100",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-1",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 175,
+          "x2": 68,
+          "y2": 179
+        },
+        "label": "80",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-2",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 266,
+          "x2": 68,
+          "y2": 270
+        },
+        "label": "60",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-3",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 358,
+          "x2": 68,
+          "y2": 362
+        },
+        "label": "40",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-4",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 449,
+          "x2": 68,
+          "y2": 453
+        },
+        "label": "20",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-5",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 540,
+          "x2": 68,
+          "y2": 544
+        },
+        "label": "0",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-axis-x",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "axis",
+        "rect": {
+          "x": 56,
+          "y": 542,
+          "x2": 940,
+          "y2": 544
+        },
+        "label": "x-axis",
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-tick-x-0",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 137,
+          "y": 542,
+          "x2": 141,
+          "y2": 558
+        },
+        "label": "M1",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-1",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 282,
+          "y": 542,
+          "x2": 286,
+          "y2": 558
+        },
+        "label": "M2",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-2",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 427,
+          "y": 542,
+          "x2": 431,
+          "y2": 558
+        },
+        "label": "M3",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-3",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 572,
+          "y": 542,
+          "x2": 576,
+          "y2": 558
+        },
+        "label": "M4",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-4",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 717,
+          "y": 542,
+          "x2": 721,
+          "y2": 558
+        },
+        "label": "M5",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-5",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 862,
+          "y": 542,
+          "x2": 866,
+          "y2": 558
+        },
+        "label": "M6",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-0",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 66,
+          "y": 41,
+          "x2": 90,
+          "y2": 57
+        },
+        "label": "ALPHA",
+        "series": "ALPHA",
+        "color": "#2563eb",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-1",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 192,
+          "y": 41,
+          "x2": 216,
+          "y2": 57
+        },
+        "label": "BETA",
+        "series": "BETA",
+        "color": "#16a34a",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-point-0",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 132,
+          "y": 354,
+          "x2": 145,
+          "y2": 367
+        },
+        "color": "#16a34a",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-1",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 277,
+          "y": 326,
+          "x2": 290,
+          "y2": 339
+        },
+        "color": "#16a34a",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-2",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 422,
+          "y": 299,
+          "x2": 435,
+          "y2": 312
+        },
+        "color": "#16a34a",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-3",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 567,
+          "y": 313,
+          "x2": 580,
+          "y2": 326
+        },
+        "color": "#16a34a",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-4",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 712,
+          "y": 262,
+          "x2": 725,
+          "y2": 275
+        },
+        "color": "#16a34a",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-5",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 857,
+          "y": 235,
+          "x2": 870,
+          "y2": 248
+        },
+        "color": "#16a34a",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-6",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 132,
+          "y": 285,
+          "x2": 145,
+          "y2": 298
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-7",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 277,
+          "y": 253,
+          "x2": 290,
+          "y2": 266
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-8",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 422,
+          "y": 272,
+          "x2": 435,
+          "y2": 285
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-9",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 567,
+          "y": 212,
+          "x2": 580,
+          "y2": 225
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-10",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 712,
+          "y": 226,
+          "x2": 725,
+          "y2": 239
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-11",
+        "version_id": "cv-monthly-trend-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 857,
+          "y": 171,
+          "x2": 870,
+          "y2": 184
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      }
+    ],
+    "failures": [],
+    "summary": {
+      "readings_total": 12,
+      "readings_ok": 12,
+      "readings_quantized_low_res": 0,
+      "readings_blocked": 0,
+      "confidence_high": 12,
+      "confidence_medium": 0,
+      "confidence_low": 0,
+      "failure_count": 0
+    }
+  },
+  {
+    "id": "rpt-cv-bar-low-res-v1",
+    "version_id": "cv-bar-low-res-v1",
+    "chart_id": "bar-low-res",
+    "chart_kind": "bar",
+    "title": "QTR SALES",
+    "image_width": 300,
+    "image_height": 190,
+    "analyzed_at": "2026-12-07T05:01:13.288554509+08:00",
+    "extract_ok": true,
+    "read_ok": true,
+    "y_axis": {
+      "axis": "y",
+      "detected": true,
+      "line_rect": {
+        "x": 48,
+        "y": 60,
+        "x2": 50,
+        "y2": 150
+      },
+      "plot_rect": {
+        "x": 48,
+        "y": 60,
+        "x2": 300,
+        "y2": 150
+      },
+      "ticks": [
+        {
+          "pixel": 60,
+          "label": "100",
+          "value": 100,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 78,
+          "label": "80",
+          "value": 80,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 95,
+          "label": "60",
+          "value": 60,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 113,
+          "label": "40",
+          "value": 40,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 130,
+          "label": "20",
+          "value": 20,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 148,
+          "label": "0",
+          "value": 0,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        }
+      ],
+      "min": 0,
+      "max": 100,
+      "tick_step": 20,
+      "px_per_tick": 18,
+      "px_per_unit": 0.9,
+      "value_per_px": -1.1399925733382845,
+      "intercept": 168.5592276271816,
+      "linear_residual": 0.36019309320460025,
+      "low_resolution_ticks": true,
+      "mapping_source": "ocr_ticks",
+      "confidence": {
+        "level": "low",
+        "score": 0.45,
+        "factors": [
+          {
+            "code": "tick_count",
+            "detail": "解码刻度 6 个（≥5）",
+            "impact": 0.15
+          },
+          {
+            "code": "tick_ocr",
+            "detail": "刻度标签平均 OCR 置信度 1.00",
+            "impact": 0.2
+          },
+          {
+            "code": "mapping_linearity",
+            "detail": "刻度拟合最大残差 0.36 单位（步长 20）",
+            "impact": -0.009004827330115006
+          },
+          {
+            "code": "low_resolution_ticks",
+            "detail": "每单位 0.90 px、刻度间距 18 px，触发低分辨率量化",
+            "impact": -0.25
+          }
+        ]
+      }
+    },
+    "x_axis": {
+      "axis": "x",
+      "detected": true,
+      "line_rect": {
+        "x": 29,
+        "y": 149,
+        "x2": 286,
+        "y2": 151
+      },
+      "plot_rect": {
+        "x": 29,
+        "y": 0,
+        "x2": 286,
+        "y2": 150
+      },
+      "ticks": [
+        {
+          "pixel": 77,
+          "label": "Q1",
+          "value": 0,
+          "category": "Q1",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 136,
+          "label": "Q2",
+          "value": 0,
+          "category": "Q2",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 195,
+          "label": "Q3",
+          "value": 0,
+          "category": "Q3",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 254,
+          "label": "Q4",
+          "value": 0,
+          "category": "Q4",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        }
+      ],
+      "min": 0,
+      "max": 0,
+      "tick_step": 0,
+      "px_per_tick": 0,
+      "px_per_unit": 0,
+      "value_per_px": 0,
+      "intercept": 0,
+      "linear_residual": 0,
+      "low_resolution_ticks": false,
+      "mapping_source": "",
+      "confidence": {
+        "level": "high",
+        "score": 0.99,
+        "factors": [
+          {
+            "code": "x_ticks",
+            "detail": "类目刻度 4 个，解码成功 4",
+            "impact": 0.1
+          }
+        ]
+      }
+    },
+    "legend": [
+      {
+        "name": "REVENUE",
+        "color_hex": "#2563eb",
+        "swatch_rect": {
+          "x": 48,
+          "y": 25,
+          "x2": 66,
+          "y2": 37
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      },
+      {
+        "name": "COST",
+        "color_hex": "#f97316",
+        "swatch_rect": {
+          "x": 137,
+          "y": 25,
+          "x2": 155,
+          "y2": 37
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      }
+    ],
+    "readings": [
+      {
+        "id": "rd-cv-bar-low-res-v1-revenue-q1",
+        "version_id": "cv-bar-low-res-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q1",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 68,
+          "y": 93,
+          "x2": 86,
+          "y2": 149
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 62.54,
+          "value": 60,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 50,
+          "interval_high": 70,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 1008，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-bar-low-res-v1-revenue-q2",
+        "version_id": "cv-bar-low-res-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q2",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 127,
+          "y": 80,
+          "x2": 145,
+          "y2": 149
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 77.36,
+          "value": 80,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 70,
+          "interval_high": 90,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 1242，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-bar-low-res-v1-revenue-q3",
+        "version_id": "cv-bar-low-res-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q3",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 186,
+          "y": 88,
+          "x2": 204,
+          "y2": 149
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 68.24,
+          "value": 60,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 50,
+          "interval_high": 70,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 1098，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-bar-low-res-v1-revenue-q4",
+        "version_id": "cv-bar-low-res-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q4",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 245,
+          "y": 67,
+          "x2": 263,
+          "y2": 149
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 92.18,
+          "value": 100,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 90,
+          "interval_high": 100,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 1476，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-bar-low-res-v1-cost-q1",
+        "version_id": "cv-bar-low-res-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q1",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 92,
+          "y": 115,
+          "x2": 110,
+          "y2": 149
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 37.46,
+          "value": 40,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 30,
+          "interval_high": 50,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 612，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-bar-low-res-v1-cost-q2",
+        "version_id": "cv-bar-low-res-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q2",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 151,
+          "y": 108,
+          "x2": 169,
+          "y2": 149
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 45.44,
+          "value": 40,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 30,
+          "interval_high": 50,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 738，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-bar-low-res-v1-cost-q3",
+        "version_id": "cv-bar-low-res-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q3",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 210,
+          "y": 104,
+          "x2": 228,
+          "y2": 149
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 50,
+          "value": 60,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 50,
+          "interval_high": 70,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 810，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-bar-low-res-v1-cost-q4",
+        "version_id": "cv-bar-low-res-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q4",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 269,
+          "y": 97,
+          "x2": 287,
+          "y2": 149
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 57.98,
+          "value": 60,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 50,
+          "interval_high": 70,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 936，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      }
+    ],
+    "regions": [
+      {
+        "id": "region-plot-area",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "plot_area",
+        "rect": {
+          "x": 48,
+          "y": 60,
+          "x2": 300,
+          "y2": 150
+        },
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-axis-y",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "axis",
+        "rect": {
+          "x": 48,
+          "y": 60,
+          "x2": 50,
+          "y2": 150
+        },
+        "label": "y-axis",
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-tick-y-0",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 34,
+          "y": 58,
+          "x2": 50,
+          "y2": 62
+        },
+        "label": "100",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-1",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 34,
+          "y": 76,
+          "x2": 50,
+          "y2": 80
+        },
+        "label": "80",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-2",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 34,
+          "y": 93,
+          "x2": 50,
+          "y2": 97
+        },
+        "label": "60",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-3",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 34,
+          "y": 111,
+          "x2": 50,
+          "y2": 115
+        },
+        "label": "40",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-4",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 34,
+          "y": 128,
+          "x2": 50,
+          "y2": 132
+        },
+        "label": "20",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-5",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 34,
+          "y": 146,
+          "x2": 50,
+          "y2": 150
+        },
+        "label": "0",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-axis-x",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "axis",
+        "rect": {
+          "x": 29,
+          "y": 149,
+          "x2": 286,
+          "y2": 151
+        },
+        "label": "x-axis",
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-tick-x-0",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 76,
+          "y": 149,
+          "x2": 80,
+          "y2": 165
+        },
+        "label": "Q1",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-1",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 135,
+          "y": 149,
+          "x2": 139,
+          "y2": 165
+        },
+        "label": "Q2",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-2",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 194,
+          "y": 149,
+          "x2": 198,
+          "y2": 165
+        },
+        "label": "Q3",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-3",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 253,
+          "y": 149,
+          "x2": 257,
+          "y2": 165
+        },
+        "label": "Q4",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-0",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 48,
+          "y": 25,
+          "x2": 66,
+          "y2": 37
+        },
+        "label": "REVENUE",
+        "series": "REVENUE",
+        "color": "#2563eb",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-1",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 137,
+          "y": 25,
+          "x2": 155,
+          "y2": 37
+        },
+        "label": "COST",
+        "series": "COST",
+        "color": "#f97316",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-bar-0",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 68,
+          "y": 93,
+          "x2": 86,
+          "y2": 149
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-1",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 127,
+          "y": 80,
+          "x2": 145,
+          "y2": 149
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-2",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 186,
+          "y": 88,
+          "x2": 204,
+          "y2": 149
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-3",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 245,
+          "y": 67,
+          "x2": 263,
+          "y2": 149
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-4",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 92,
+          "y": 115,
+          "x2": 110,
+          "y2": 149
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-5",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 151,
+          "y": 108,
+          "x2": 169,
+          "y2": 149
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-6",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 210,
+          "y": 104,
+          "x2": 228,
+          "y2": 149
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-7",
+        "version_id": "cv-bar-low-res-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 269,
+          "y": 97,
+          "x2": 287,
+          "y2": 149
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      }
+    ],
+    "failures": [],
+    "summary": {
+      "readings_total": 8,
+      "readings_ok": 8,
+      "readings_quantized_low_res": 8,
+      "readings_blocked": 0,
+      "confidence_high": 0,
+      "confidence_medium": 0,
+      "confidence_low": 8,
+      "failure_count": 0
+    }
+  },
+  {
+    "id": "rpt-cv-monthly-trend-low-v1",
+    "version_id": "cv-monthly-trend-low-v1",
+    "chart_id": "monthly-trend-low",
+    "chart_kind": "line",
+    "title": "MONTHLY",
+    "image_width": 320,
+    "image_height": 200,
+    "analyzed_at": "2026-12-07T05:01:13.299633657+08:00",
+    "extract_ok": true,
+    "read_ok": true,
+    "y_axis": {
+      "axis": "y",
+      "detected": true,
+      "line_rect": {
+        "x": 48,
+        "y": 60,
+        "x2": 50,
+        "y2": 160
+      },
+      "plot_rect": {
+        "x": 48,
+        "y": 60,
+        "x2": 320,
+        "y2": 160
+      },
+      "ticks": [
+        {
+          "pixel": 60,
+          "label": "100",
+          "value": 100,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 80,
+          "label": "80",
+          "value": 80,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 99,
+          "label": "60",
+          "value": 60,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 119,
+          "label": "40",
+          "value": 40,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 138,
+          "label": "20",
+          "value": 20,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 158,
+          "label": "0",
+          "value": 0,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        }
+      ],
+      "min": 0,
+      "max": 100,
+      "tick_step": 20,
+      "px_per_tick": 20,
+      "px_per_unit": 1,
+      "value_per_px": -1.0233393177737882,
+      "intercept": 161.5439856373429,
+      "linear_residual": 0.32315978456014705,
+      "low_resolution_ticks": true,
+      "mapping_source": "ocr_ticks",
+      "confidence": {
+        "level": "low",
+        "score": 0.45,
+        "factors": [
+          {
+            "code": "tick_count",
+            "detail": "解码刻度 6 个（≥5）",
+            "impact": 0.15
+          },
+          {
+            "code": "tick_ocr",
+            "detail": "刻度标签平均 OCR 置信度 1.00",
+            "impact": 0.2
+          },
+          {
+            "code": "mapping_linearity",
+            "detail": "刻度拟合最大残差 0.32 单位（步长 20）",
+            "impact": -0.008078994614003677
+          },
+          {
+            "code": "low_resolution_ticks",
+            "detail": "每单位 1.00 px、刻度间距 20 px，触发低分辨率量化",
+            "impact": -0.25
+          }
+        ]
+      }
+    },
+    "x_axis": {
+      "axis": "x",
+      "detected": true,
+      "line_rect": {
+        "x": 40,
+        "y": 158,
+        "x2": 306,
+        "y2": 160
+      },
+      "plot_rect": {
+        "x": 40,
+        "y": 0,
+        "x2": 306,
+        "y2": 159
+      },
+      "ticks": [
+        {
+          "pixel": 69,
+          "label": "M1",
+          "value": 0,
+          "category": "M1",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 111,
+          "label": "M2",
+          "value": 0,
+          "category": "M2",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 153,
+          "label": "M3",
+          "value": 0,
+          "category": "M3",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 195,
+          "label": "M4",
+          "value": 0,
+          "category": "M4",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 237,
+          "label": "M5",
+          "value": 0,
+          "category": "M5",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 279,
+          "label": "M6",
+          "value": 0,
+          "category": "M6",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        }
+      ],
+      "min": 0,
+      "max": 0,
+      "tick_step": 0,
+      "px_per_tick": 0,
+      "px_per_unit": 0,
+      "value_per_px": 0,
+      "intercept": 0,
+      "linear_residual": 0,
+      "low_resolution_ticks": false,
+      "mapping_source": "",
+      "confidence": {
+        "level": "high",
+        "score": 0.99,
+        "factors": [
+          {
+            "code": "x_ticks",
+            "detail": "类目刻度 6 个，解码成功 6",
+            "impact": 0.1
+          }
+        ]
+      }
+    },
+    "legend": [
+      {
+        "name": "ALPHA",
+        "color_hex": "#2563eb",
+        "swatch_rect": {
+          "x": 48,
+          "y": 25,
+          "x2": 66,
+          "y2": 37
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      },
+      {
+        "name": "BETA",
+        "color_hex": "#16a34a",
+        "swatch_rect": {
+          "x": 125,
+          "y": 25,
+          "x2": 143,
+          "y2": 37
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      }
+    ],
+    "readings": [
+      {
+        "id": "rd-cv-monthly-trend-low-v1-alpha-m1",
+        "version_id": "cv-monthly-trend-low-v1",
+        "chart_kind": "line",
+        "series": "ALPHA",
+        "category": "M1",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 64,
+          "y": 102,
+          "x2": 80,
+          "y2": 113
+        },
+        "point": {
+          "x": 69,
+          "y": 107
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 52.05,
+          "value": 60,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 50,
+          "interval_high": 70,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 90，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-monthly-trend-low-v1-alpha-m2",
+        "version_id": "cv-monthly-trend-low-v1",
+        "chart_kind": "line",
+        "series": "ALPHA",
+        "category": "M2",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 101,
+          "y": 94,
+          "x2": 122,
+          "y2": 105
+        },
+        "point": {
+          "x": 111,
+          "y": 99
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 60.23,
+          "value": 60,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 50,
+          "interval_high": 70,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 97，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-monthly-trend-low-v1-alpha-m3",
+        "version_id": "cv-monthly-trend-low-v1",
+        "chart_kind": "line",
+        "series": "ALPHA",
+        "category": "M3",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 143,
+          "y": 97,
+          "x2": 164,
+          "y2": 108
+        },
+        "point": {
+          "x": 153,
+          "y": 102
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 57.16,
+          "value": 60,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 50,
+          "interval_high": 70,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 98，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-monthly-trend-low-v1-alpha-m4",
+        "version_id": "cv-monthly-trend-low-v1",
+        "chart_kind": "line",
+        "series": "ALPHA",
+        "category": "M4",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 185,
+          "y": 86,
+          "x2": 206,
+          "y2": 97
+        },
+        "point": {
+          "x": 195,
+          "y": 91
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 68.42,
+          "value": 60,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 50,
+          "interval_high": 70,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 97，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-monthly-trend-low-v1-alpha-m5",
+        "version_id": "cv-monthly-trend-low-v1",
+        "chart_kind": "line",
+        "series": "ALPHA",
+        "category": "M5",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 227,
+          "y": 90,
+          "x2": 248,
+          "y2": 101
+        },
+        "point": {
+          "x": 237,
+          "y": 95
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 64.33,
+          "value": 60,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 50,
+          "interval_high": 70,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 98，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-monthly-trend-low-v1-alpha-m6",
+        "version_id": "cv-monthly-trend-low-v1",
+        "chart_kind": "line",
+        "series": "ALPHA",
+        "category": "M6",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 269,
+          "y": 77,
+          "x2": 285,
+          "y2": 88
+        },
+        "point": {
+          "x": 279,
+          "y": 82
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 77.63,
+          "value": 80,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 70,
+          "interval_high": 90,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 90，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-monthly-trend-low-v1-beta-m1",
+        "version_id": "cv-monthly-trend-low-v1",
+        "chart_kind": "line",
+        "series": "BETA",
+        "category": "M1",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 64,
+          "y": 124,
+          "x2": 80,
+          "y2": 135
+        },
+        "point": {
+          "x": 69,
+          "y": 129
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 29.53,
+          "value": 20,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 10,
+          "interval_high": 30,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 90，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-monthly-trend-low-v1-beta-m2",
+        "version_id": "cv-monthly-trend-low-v1",
+        "chart_kind": "line",
+        "series": "BETA",
+        "category": "M2",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 101,
+          "y": 118,
+          "x2": 122,
+          "y2": 129
+        },
+        "point": {
+          "x": 111,
+          "y": 123
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 35.67,
+          "value": 40,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 30,
+          "interval_high": 50,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 97，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-monthly-trend-low-v1-beta-m3",
+        "version_id": "cv-monthly-trend-low-v1",
+        "chart_kind": "line",
+        "series": "BETA",
+        "category": "M3",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 143,
+          "y": 112,
+          "x2": 164,
+          "y2": 123
+        },
+        "point": {
+          "x": 153,
+          "y": 117
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 41.81,
+          "value": 40,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 30,
+          "interval_high": 50,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 96，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-monthly-trend-low-v1-beta-m4",
+        "version_id": "cv-monthly-trend-low-v1",
+        "chart_kind": "line",
+        "series": "BETA",
+        "category": "M4",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 185,
+          "y": 115,
+          "x2": 206,
+          "y2": 126
+        },
+        "point": {
+          "x": 195,
+          "y": 120
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 38.74,
+          "value": 40,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 30,
+          "interval_high": 50,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 98，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-monthly-trend-low-v1-beta-m5",
+        "version_id": "cv-monthly-trend-low-v1",
+        "chart_kind": "line",
+        "series": "BETA",
+        "category": "M5",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 227,
+          "y": 106,
+          "x2": 248,
+          "y2": 117
+        },
+        "point": {
+          "x": 237,
+          "y": 111
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 47.95,
+          "value": 40,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 30,
+          "interval_high": 50,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 97，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      },
+      {
+        "id": "rd-cv-monthly-trend-low-v1-beta-m6",
+        "version_id": "cv-monthly-trend-low-v1",
+        "chart_kind": "line",
+        "series": "BETA",
+        "category": "M6",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 269,
+          "y": 101,
+          "x2": 285,
+          "y2": 112
+        },
+        "point": {
+          "x": 279,
+          "y": 106
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 53.07,
+          "value": 60,
+          "unit": "",
+          "quantum": 20,
+          "decimals": 0,
+          "interval_low": 50,
+          "interval_high": 70,
+          "quantized": true,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "low",
+          "score": 0.42,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "low_resolution_ticks",
+              "detail": "低分辨率刻度：按 20 单位粒度量化，不输出小数精确值",
+              "impact": -0.3
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 88，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "quantized_low_res"
+      }
+    ],
+    "regions": [
+      {
+        "id": "region-plot-area",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "plot_area",
+        "rect": {
+          "x": 48,
+          "y": 60,
+          "x2": 320,
+          "y2": 160
+        },
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-axis-y",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "axis",
+        "rect": {
+          "x": 48,
+          "y": 60,
+          "x2": 50,
+          "y2": 160
+        },
+        "label": "y-axis",
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-tick-y-0",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 34,
+          "y": 58,
+          "x2": 50,
+          "y2": 62
+        },
+        "label": "100",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-1",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 34,
+          "y": 78,
+          "x2": 50,
+          "y2": 82
+        },
+        "label": "80",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-2",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 34,
+          "y": 97,
+          "x2": 50,
+          "y2": 101
+        },
+        "label": "60",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-3",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 34,
+          "y": 117,
+          "x2": 50,
+          "y2": 121
+        },
+        "label": "40",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-4",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 34,
+          "y": 136,
+          "x2": 50,
+          "y2": 140
+        },
+        "label": "20",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-5",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 34,
+          "y": 156,
+          "x2": 50,
+          "y2": 160
+        },
+        "label": "0",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-axis-x",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "axis",
+        "rect": {
+          "x": 40,
+          "y": 158,
+          "x2": 306,
+          "y2": 160
+        },
+        "label": "x-axis",
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-tick-x-0",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 68,
+          "y": 158,
+          "x2": 72,
+          "y2": 174
+        },
+        "label": "M1",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-1",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 110,
+          "y": 158,
+          "x2": 114,
+          "y2": 174
+        },
+        "label": "M2",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-2",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 152,
+          "y": 158,
+          "x2": 156,
+          "y2": 174
+        },
+        "label": "M3",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-3",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 194,
+          "y": 158,
+          "x2": 198,
+          "y2": 174
+        },
+        "label": "M4",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-4",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 236,
+          "y": 158,
+          "x2": 240,
+          "y2": 174
+        },
+        "label": "M5",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-5",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 278,
+          "y": 158,
+          "x2": 282,
+          "y2": 174
+        },
+        "label": "M6",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-0",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 48,
+          "y": 25,
+          "x2": 66,
+          "y2": 37
+        },
+        "label": "ALPHA",
+        "series": "ALPHA",
+        "color": "#2563eb",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-1",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 125,
+          "y": 25,
+          "x2": 143,
+          "y2": 37
+        },
+        "label": "BETA",
+        "series": "BETA",
+        "color": "#16a34a",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-point-0",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 63,
+          "y": 123,
+          "x2": 76,
+          "y2": 136
+        },
+        "color": "#16a34a",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-1",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 105,
+          "y": 117,
+          "x2": 118,
+          "y2": 130
+        },
+        "color": "#16a34a",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-2",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 147,
+          "y": 111,
+          "x2": 160,
+          "y2": 124
+        },
+        "color": "#16a34a",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-3",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 189,
+          "y": 114,
+          "x2": 202,
+          "y2": 127
+        },
+        "color": "#16a34a",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-4",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 231,
+          "y": 105,
+          "x2": 244,
+          "y2": 118
+        },
+        "color": "#16a34a",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-5",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 273,
+          "y": 100,
+          "x2": 286,
+          "y2": 113
+        },
+        "color": "#16a34a",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-6",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 63,
+          "y": 101,
+          "x2": 76,
+          "y2": 114
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-7",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 105,
+          "y": 93,
+          "x2": 118,
+          "y2": 106
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-8",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 147,
+          "y": 96,
+          "x2": 160,
+          "y2": 109
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-9",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 189,
+          "y": 85,
+          "x2": 202,
+          "y2": 98
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-10",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 231,
+          "y": 89,
+          "x2": 244,
+          "y2": 102
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-point-11",
+        "version_id": "cv-monthly-trend-low-v1",
+        "kind": "line_point",
+        "rect": {
+          "x": 273,
+          "y": 76,
+          "x2": 286,
+          "y2": 89
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      }
+    ],
+    "failures": [],
+    "summary": {
+      "readings_total": 12,
+      "readings_ok": 12,
+      "readings_quantized_low_res": 12,
+      "readings_blocked": 0,
+      "confidence_high": 0,
+      "confidence_medium": 0,
+      "confidence_low": 12,
+      "failure_count": 0
+    }
+  },
+  {
+    "id": "rpt-cv-bar-broken-v1",
+    "version_id": "cv-bar-broken-v1",
+    "chart_id": "bar-broken",
+    "chart_kind": "bar",
+    "title": "CROPPED EXPORT",
+    "image_width": 480,
+    "image_height": 320,
+    "analyzed_at": "2026-12-07T05:01:13.311890625+08:00",
+    "extract_ok": false,
+    "read_ok": false,
+    "y_axis": {
+      "axis": "y",
+      "detected": false,
+      "ticks": null,
+      "min": 0,
+      "max": 0,
+      "tick_step": 0,
+      "px_per_tick": 0,
+      "px_per_unit": 0,
+      "value_per_px": 0,
+      "intercept": 0,
+      "linear_residual": 0,
+      "low_resolution_ticks": false,
+      "mapping_source": "",
+      "confidence": {
+        "level": "blocked",
+        "score": 0,
+        "factors": [
+          {
+            "code": "axis_missing",
+            "detail": "y 轴或刻度未能从像素中检出",
+            "impact": -1
+          }
+        ]
+      },
+      "failures": [
+        {
+          "code": "axis_y_not_found",
+          "stage": "extract",
+          "message": "未检测到足够长的纵向 y 轴线，轴坐标读取失败",
+          "detail": "bestColumn=76 longestRun=14 minRequired=96 image=480x320"
+        }
+      ]
+    },
+    "x_axis": {
+      "axis": "x",
+      "detected": false,
+      "ticks": null,
+      "min": 0,
+      "max": 0,
+      "tick_step": 0,
+      "px_per_tick": 0,
+      "px_per_unit": 0,
+      "value_per_px": 0,
+      "intercept": 0,
+      "linear_residual": 0,
+      "low_resolution_ticks": false,
+      "mapping_source": "",
+      "confidence": {
+        "level": "blocked",
+        "score": 0,
+        "factors": null
+      },
+      "failures": [
+        {
+          "code": "axis_x_not_found",
+          "stage": "extract",
+          "message": "未检测到足够长的横向 x 轴线，类目坐标读取失败",
+          "detail": "bestRow=14 longestRun=10 minRequired=144 image=480x320"
+        }
+      ]
+    },
+    "legend": [
+      {
+        "name": "REVENUE",
+        "color_hex": "#2563eb",
+        "swatch_rect": {
+          "x": 40,
+          "y": 56,
+          "x2": 64,
+          "y2": 72
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      },
+      {
+        "name": "COST",
+        "color_hex": "#f97316",
+        "swatch_rect": {
+          "x": 186,
+          "y": 56,
+          "x2": 210,
+          "y2": 72
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      }
+    ],
+    "readings": [
+      {
+        "id": "rd-cv-bar-broken-v1-revenue-q1",
+        "version_id": "cv-bar-broken-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q1",
+        "layer": "visual_estimate",
+        "axis": "y",
+        "confidence": {
+          "level": "blocked",
+          "score": 0,
+          "factors": null
+        },
+        "status": "blocked",
+        "failures": [
+          {
+            "code": "axis_coordinate_unavailable",
+            "stage": "read",
+            "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+            "detail": "series=REVENUE category=Q1 yAxisDetected=false",
+            "reading_id": "rd-cv-bar-broken-v1-revenue-q1"
+          }
+        ]
+      },
+      {
+        "id": "rd-cv-bar-broken-v1-revenue-q2",
+        "version_id": "cv-bar-broken-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q2",
+        "layer": "visual_estimate",
+        "axis": "y",
+        "confidence": {
+          "level": "blocked",
+          "score": 0,
+          "factors": null
+        },
+        "status": "blocked",
+        "failures": [
+          {
+            "code": "axis_coordinate_unavailable",
+            "stage": "read",
+            "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+            "detail": "series=REVENUE category=Q2 yAxisDetected=false",
+            "reading_id": "rd-cv-bar-broken-v1-revenue-q2"
+          }
+        ]
+      },
+      {
+        "id": "rd-cv-bar-broken-v1-revenue-q3",
+        "version_id": "cv-bar-broken-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q3",
+        "layer": "visual_estimate",
+        "axis": "y",
+        "confidence": {
+          "level": "blocked",
+          "score": 0,
+          "factors": null
+        },
+        "status": "blocked",
+        "failures": [
+          {
+            "code": "axis_coordinate_unavailable",
+            "stage": "read",
+            "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+            "detail": "series=REVENUE category=Q3 yAxisDetected=false",
+            "reading_id": "rd-cv-bar-broken-v1-revenue-q3"
+          }
+        ]
+      },
+      {
+        "id": "rd-cv-bar-broken-v1-revenue-q4",
+        "version_id": "cv-bar-broken-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q4",
+        "layer": "visual_estimate",
+        "axis": "y",
+        "confidence": {
+          "level": "blocked",
+          "score": 0,
+          "factors": null
+        },
+        "status": "blocked",
+        "failures": [
+          {
+            "code": "axis_coordinate_unavailable",
+            "stage": "read",
+            "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+            "detail": "series=REVENUE category=Q4 yAxisDetected=false",
+            "reading_id": "rd-cv-bar-broken-v1-revenue-q4"
+          }
+        ]
+      },
+      {
+        "id": "rd-cv-bar-broken-v1-cost-q1",
+        "version_id": "cv-bar-broken-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q1",
+        "layer": "visual_estimate",
+        "axis": "y",
+        "confidence": {
+          "level": "blocked",
+          "score": 0,
+          "factors": null
+        },
+        "status": "blocked",
+        "failures": [
+          {
+            "code": "axis_coordinate_unavailable",
+            "stage": "read",
+            "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+            "detail": "series=COST category=Q1 yAxisDetected=false",
+            "reading_id": "rd-cv-bar-broken-v1-cost-q1"
+          }
+        ]
+      },
+      {
+        "id": "rd-cv-bar-broken-v1-cost-q2",
+        "version_id": "cv-bar-broken-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q2",
+        "layer": "visual_estimate",
+        "axis": "y",
+        "confidence": {
+          "level": "blocked",
+          "score": 0,
+          "factors": null
+        },
+        "status": "blocked",
+        "failures": [
+          {
+            "code": "axis_coordinate_unavailable",
+            "stage": "read",
+            "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+            "detail": "series=COST category=Q2 yAxisDetected=false",
+            "reading_id": "rd-cv-bar-broken-v1-cost-q2"
+          }
+        ]
+      },
+      {
+        "id": "rd-cv-bar-broken-v1-cost-q3",
+        "version_id": "cv-bar-broken-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q3",
+        "layer": "visual_estimate",
+        "axis": "y",
+        "confidence": {
+          "level": "blocked",
+          "score": 0,
+          "factors": null
+        },
+        "status": "blocked",
+        "failures": [
+          {
+            "code": "axis_coordinate_unavailable",
+            "stage": "read",
+            "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+            "detail": "series=COST category=Q3 yAxisDetected=false",
+            "reading_id": "rd-cv-bar-broken-v1-cost-q3"
+          }
+        ]
+      },
+      {
+        "id": "rd-cv-bar-broken-v1-cost-q4",
+        "version_id": "cv-bar-broken-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q4",
+        "layer": "visual_estimate",
+        "axis": "y",
+        "confidence": {
+          "level": "blocked",
+          "score": 0,
+          "factors": null
+        },
+        "status": "blocked",
+        "failures": [
+          {
+            "code": "axis_coordinate_unavailable",
+            "stage": "read",
+            "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+            "detail": "series=COST category=Q4 yAxisDetected=false",
+            "reading_id": "rd-cv-bar-broken-v1-cost-q4"
+          }
+        ]
+      }
+    ],
+    "regions": [
+      {
+        "id": "region-legend-0",
+        "version_id": "cv-bar-broken-v1",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 40,
+          "y": 56,
+          "x2": 64,
+          "y2": 72
+        },
+        "label": "REVENUE",
+        "series": "REVENUE",
+        "color": "#2563eb",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-1",
+        "version_id": "cv-bar-broken-v1",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 186,
+          "y": 56,
+          "x2": 210,
+          "y2": 72
+        },
+        "label": "COST",
+        "series": "COST",
+        "color": "#f97316",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      }
+    ],
+    "failures": [
+      {
+        "code": "axis_y_not_found",
+        "stage": "extract",
+        "message": "未检测到足够长的纵向 y 轴线，轴坐标读取失败",
+        "detail": "bestColumn=76 longestRun=14 minRequired=96 image=480x320"
+      },
+      {
+        "code": "axis_x_not_found",
+        "stage": "extract",
+        "message": "未检测到足够长的横向 x 轴线，类目坐标读取失败",
+        "detail": "bestRow=14 longestRun=10 minRequired=144 image=480x320"
+      },
+      {
+        "code": "axis_coordinate_unavailable",
+        "stage": "read",
+        "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+        "detail": "series=REVENUE category=Q1 yAxisDetected=false",
+        "reading_id": "rd-cv-bar-broken-v1-revenue-q1"
+      },
+      {
+        "code": "axis_coordinate_unavailable",
+        "stage": "read",
+        "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+        "detail": "series=REVENUE category=Q2 yAxisDetected=false",
+        "reading_id": "rd-cv-bar-broken-v1-revenue-q2"
+      },
+      {
+        "code": "axis_coordinate_unavailable",
+        "stage": "read",
+        "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+        "detail": "series=REVENUE category=Q3 yAxisDetected=false",
+        "reading_id": "rd-cv-bar-broken-v1-revenue-q3"
+      },
+      {
+        "code": "axis_coordinate_unavailable",
+        "stage": "read",
+        "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+        "detail": "series=REVENUE category=Q4 yAxisDetected=false",
+        "reading_id": "rd-cv-bar-broken-v1-revenue-q4"
+      },
+      {
+        "code": "axis_coordinate_unavailable",
+        "stage": "read",
+        "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+        "detail": "series=COST category=Q1 yAxisDetected=false",
+        "reading_id": "rd-cv-bar-broken-v1-cost-q1"
+      },
+      {
+        "code": "axis_coordinate_unavailable",
+        "stage": "read",
+        "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+        "detail": "series=COST category=Q2 yAxisDetected=false",
+        "reading_id": "rd-cv-bar-broken-v1-cost-q2"
+      },
+      {
+        "code": "axis_coordinate_unavailable",
+        "stage": "read",
+        "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+        "detail": "series=COST category=Q3 yAxisDetected=false",
+        "reading_id": "rd-cv-bar-broken-v1-cost-q3"
+      },
+      {
+        "code": "axis_coordinate_unavailable",
+        "stage": "read",
+        "message": "轴坐标读取失败，无法把像素位置换算为数值，按规则不输出精确读数",
+        "detail": "series=COST category=Q4 yAxisDetected=false",
+        "reading_id": "rd-cv-bar-broken-v1-cost-q4"
+      }
+    ],
+    "summary": {
+      "readings_total": 8,
+      "readings_ok": 0,
+      "readings_quantized_low_res": 0,
+      "readings_blocked": 8,
+      "confidence_high": 0,
+      "confidence_medium": 0,
+      "confidence_low": 0,
+      "failure_count": 10
+    }
+  },
+  {
+    "id": "rpt-cv-bar-occluded-v1",
+    "version_id": "cv-bar-occluded-v1",
+    "chart_id": "bar-occluded",
+    "chart_kind": "bar",
+    "title": "OCCLUDED CHART",
+    "image_width": 960,
+    "image_height": 600,
+    "analyzed_at": "2026-12-07T05:01:13.386349357+08:00",
+    "extract_ok": true,
+    "read_ok": false,
+    "y_axis": {
+      "axis": "y",
+      "detected": true,
+      "line_rect": {
+        "x": 66,
+        "y": 86,
+        "x2": 68,
+        "y2": 544
+      },
+      "plot_rect": {
+        "x": 66,
+        "y": 86,
+        "x2": 960,
+        "y2": 544
+      },
+      "ticks": [
+        {
+          "pixel": 86,
+          "label": "100",
+          "value": 100,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 177,
+          "label": "80",
+          "value": 80,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 268,
+          "label": "60",
+          "value": 60,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 360,
+          "label": "40",
+          "value": 40,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 451,
+          "label": "20",
+          "value": 20,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 542,
+          "label": "0",
+          "value": 0,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        }
+      ],
+      "min": 0,
+      "max": 100,
+      "tick_step": 20,
+      "px_per_tick": 91,
+      "px_per_unit": 4.55,
+      "value_per_px": -0.21916041114877383,
+      "intercept": 118.816369100715,
+      "linear_residual": 0.08137891284361132,
+      "low_resolution_ticks": false,
+      "mapping_source": "ocr_ticks",
+      "confidence": {
+        "level": "high",
+        "score": 0.88,
+        "factors": [
+          {
+            "code": "tick_count",
+            "detail": "解码刻度 6 个（≥5）",
+            "impact": 0.15
+          },
+          {
+            "code": "tick_ocr",
+            "detail": "刻度标签平均 OCR 置信度 1.00",
+            "impact": 0.2
+          },
+          {
+            "code": "mapping_linearity",
+            "detail": "刻度拟合最大残差 0.08 单位（步长 20）",
+            "impact": -0.002034472821090283
+          },
+          {
+            "code": "pixel_density",
+            "detail": "每单位 4.55 px，像素密度充足",
+            "impact": 0.08
+          }
+        ]
+      }
+    },
+    "x_axis": {
+      "axis": "x",
+      "detected": true,
+      "line_rect": {
+        "x": 40,
+        "y": 543,
+        "x2": 940,
+        "y2": 545
+      },
+      "plot_rect": {
+        "x": 40,
+        "y": 0,
+        "x2": 940,
+        "y2": 544
+      },
+      "ticks": [
+        {
+          "pixel": 175,
+          "label": "Q1",
+          "value": 0,
+          "category": "Q1",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 393,
+          "label": "Q2",
+          "value": 0,
+          "category": "Q2",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 611,
+          "label": "Q3",
+          "value": 0,
+          "category": "Q3",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 829,
+          "label": "Q4",
+          "value": 0,
+          "category": "Q4",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        }
+      ],
+      "min": 0,
+      "max": 0,
+      "tick_step": 0,
+      "px_per_tick": 0,
+      "px_per_unit": 0,
+      "value_per_px": 0,
+      "intercept": 0,
+      "linear_residual": 0,
+      "low_resolution_ticks": false,
+      "mapping_source": "",
+      "confidence": {
+        "level": "high",
+        "score": 0.99,
+        "factors": [
+          {
+            "code": "x_ticks",
+            "detail": "类目刻度 4 个，解码成功 4",
+            "impact": 0.1
+          }
+        ]
+      }
+    },
+    "legend": [
+      {
+        "name": "REVENUE",
+        "color_hex": "#2563eb",
+        "swatch_rect": {
+          "x": 66,
+          "y": 41,
+          "x2": 90,
+          "y2": 57
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      },
+      {
+        "name": "COST",
+        "color_hex": "#f97316",
+        "swatch_rect": {
+          "x": 216,
+          "y": 41,
+          "x2": 240,
+          "y2": 57
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      }
+    ],
+    "readings": [
+      {
+        "id": "rd-cv-bar-occluded-v1-revenue-q1",
+        "version_id": "cv-bar-occluded-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q1",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 142,
+          "y": 259,
+          "x2": 209,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 62.05,
+          "value": 62.1,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 61.7,
+          "interval_high": 62.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 19028，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-occluded-v1-revenue-q2",
+        "version_id": "cv-bar-occluded-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q2",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 360,
+          "y": 186,
+          "x2": 427,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 78.05,
+          "value": 78.1,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 77.7,
+          "interval_high": 78.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 23919，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-occluded-v1-revenue-q3",
+        "version_id": "cv-bar-occluded-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q3",
+        "layer": "visual_estimate",
+        "axis": "y",
+        "confidence": {
+          "level": "blocked",
+          "score": 0,
+          "factors": null
+        },
+        "status": "blocked",
+        "failures": [
+          {
+            "code": "point_coordinate_not_found",
+            "stage": "read",
+            "message": "该点位/柱体坐标未检测到（可能被遮挡或超出裁剪区域），不输出精确数值",
+            "detail": "series=REVENUE category=Q3 kind=bar expectedColor=#2563eb",
+            "reading_id": "rd-cv-bar-occluded-v1-revenue-q3"
+          }
+        ]
+      },
+      {
+        "id": "rd-cv-bar-occluded-v1-revenue-q4",
+        "version_id": "cv-bar-occluded-v1",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q4",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 796,
+          "y": 109,
+          "x2": 863,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 94.93,
+          "value": 94.9,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 94.6,
+          "interval_high": 95.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 29078，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-occluded-v1-cost-q1",
+        "version_id": "cv-bar-occluded-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q1",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 217,
+          "y": 355,
+          "x2": 284,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 41.01,
+          "value": 41,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 40.7,
+          "interval_high": 41.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 12596，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-occluded-v1-cost-q2",
+        "version_id": "cv-bar-occluded-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q2",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 435,
+          "y": 323,
+          "x2": 502,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 48.03,
+          "value": 48,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 47.7,
+          "interval_high": 48.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 14740，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-occluded-v1-cost-q3",
+        "version_id": "cv-bar-occluded-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q3",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 653,
+          "y": 305,
+          "x2": 720,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 51.97,
+          "value": 52,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 51.6,
+          "interval_high": 52.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 15946，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-occluded-v1-cost-q4",
+        "version_id": "cv-bar-occluded-v1",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q4",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 871,
+          "y": 264,
+          "x2": 938,
+          "y2": 543
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 60.96,
+          "value": 61,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 60.6,
+          "interval_high": 61.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.56 px/单位，定位误差约 0.33 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 18693，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      }
+    ],
+    "regions": [
+      {
+        "id": "region-plot-area",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "plot_area",
+        "rect": {
+          "x": 66,
+          "y": 86,
+          "x2": 960,
+          "y2": 544
+        },
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-axis-y",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "axis",
+        "rect": {
+          "x": 66,
+          "y": 86,
+          "x2": 68,
+          "y2": 544
+        },
+        "label": "y-axis",
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-tick-y-0",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 84,
+          "x2": 68,
+          "y2": 88
+        },
+        "label": "100",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-1",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 175,
+          "x2": 68,
+          "y2": 179
+        },
+        "label": "80",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-2",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 266,
+          "x2": 68,
+          "y2": 270
+        },
+        "label": "60",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-3",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 358,
+          "x2": 68,
+          "y2": 362
+        },
+        "label": "40",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-4",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 449,
+          "x2": 68,
+          "y2": 453
+        },
+        "label": "20",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-5",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 540,
+          "x2": 68,
+          "y2": 544
+        },
+        "label": "0",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-axis-x",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "axis",
+        "rect": {
+          "x": 40,
+          "y": 543,
+          "x2": 940,
+          "y2": 545
+        },
+        "label": "x-axis",
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-tick-x-0",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 174,
+          "y": 543,
+          "x2": 178,
+          "y2": 559
+        },
+        "label": "Q1",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-1",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 392,
+          "y": 543,
+          "x2": 396,
+          "y2": 559
+        },
+        "label": "Q2",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-2",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 610,
+          "y": 543,
+          "x2": 614,
+          "y2": 559
+        },
+        "label": "Q3",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-3",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "tick_x",
+        "rect": {
+          "x": 828,
+          "y": 543,
+          "x2": 832,
+          "y2": 559
+        },
+        "label": "Q4",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-0",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 66,
+          "y": 41,
+          "x2": 90,
+          "y2": 57
+        },
+        "label": "REVENUE",
+        "series": "REVENUE",
+        "color": "#2563eb",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-1",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 216,
+          "y": 41,
+          "x2": 240,
+          "y2": 57
+        },
+        "label": "COST",
+        "series": "COST",
+        "color": "#f97316",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-bar-0",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 142,
+          "y": 259,
+          "x2": 209,
+          "y2": 543
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-1",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 360,
+          "y": 186,
+          "x2": 427,
+          "y2": 543
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-2",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 796,
+          "y": 109,
+          "x2": 863,
+          "y2": 543
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-3",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 217,
+          "y": 355,
+          "x2": 284,
+          "y2": 543
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-4",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 435,
+          "y": 323,
+          "x2": 502,
+          "y2": 543
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-5",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 653,
+          "y": 305,
+          "x2": 720,
+          "y2": 543
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-6",
+        "version_id": "cv-bar-occluded-v1",
+        "kind": "bar",
+        "rect": {
+          "x": 871,
+          "y": 264,
+          "x2": 938,
+          "y2": 543
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      }
+    ],
+    "failures": [
+      {
+        "code": "point_coordinate_not_found",
+        "stage": "read",
+        "message": "该点位/柱体坐标未检测到（可能被遮挡或超出裁剪区域），不输出精确数值",
+        "detail": "series=REVENUE category=Q3 kind=bar expectedColor=#2563eb",
+        "reading_id": "rd-cv-bar-occluded-v1-revenue-q3"
+      }
+    ],
+    "summary": {
+      "readings_total": 8,
+      "readings_ok": 7,
+      "readings_quantized_low_res": 0,
+      "readings_blocked": 1,
+      "confidence_high": 7,
+      "confidence_medium": 0,
+      "confidence_low": 0,
+      "failure_count": 1
+    }
+  },
+  {
+    "id": "rpt-cv-bar-quarterly-v2",
+    "version_id": "cv-bar-quarterly-v2",
+    "chart_id": "bar-quarterly",
+    "chart_kind": "bar",
+    "title": "QUARTERLY REVENUE",
+    "image_width": 1000,
+    "image_height": 640,
+    "analyzed_at": "2026-12-07T05:01:13.478358324+08:00",
+    "extract_ok": true,
+    "read_ok": true,
+    "y_axis": {
+      "axis": "y",
+      "detected": true,
+      "line_rect": {
+        "x": 66,
+        "y": 86,
+        "x2": 68,
+        "y2": 584
+      },
+      "plot_rect": {
+        "x": 66,
+        "y": 86,
+        "x2": 1000,
+        "y2": 584
+      },
+      "ticks": [
+        {
+          "pixel": 86,
+          "label": "100",
+          "value": 100,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 185,
+          "label": "80",
+          "value": 80,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 284,
+          "label": "60",
+          "value": 60,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 384,
+          "label": "40",
+          "value": 40,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 483,
+          "label": "20",
+          "value": 20,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 582,
+          "label": "0",
+          "value": 0,
+          "ocr_confidence": 1,
+          "decode_ok": true
+        }
+      ],
+      "min": 0,
+      "max": 100,
+      "tick_step": 20,
+      "px_per_tick": 99,
+      "px_per_unit": 4.95,
+      "value_per_px": -0.20149643292152428,
+      "intercept": 117.29980859578912,
+      "linear_residual": 0.07482164607622366,
+      "low_resolution_ticks": false,
+      "mapping_source": "ocr_ticks",
+      "confidence": {
+        "level": "high",
+        "score": 0.88,
+        "factors": [
+          {
+            "code": "tick_count",
+            "detail": "解码刻度 6 个（≥5）",
+            "impact": 0.15
+          },
+          {
+            "code": "tick_ocr",
+            "detail": "刻度标签平均 OCR 置信度 1.00",
+            "impact": 0.2
+          },
+          {
+            "code": "mapping_linearity",
+            "detail": "刻度拟合最大残差 0.07 单位（步长 20）",
+            "impact": -0.0018705411519055915
+          },
+          {
+            "code": "pixel_density",
+            "detail": "每单位 4.95 px，像素密度充足",
+            "impact": 0.08
+          }
+        ]
+      }
+    },
+    "x_axis": {
+      "axis": "x",
+      "detected": true,
+      "line_rect": {
+        "x": 40,
+        "y": 583,
+        "x2": 980,
+        "y2": 585
+      },
+      "plot_rect": {
+        "x": 40,
+        "y": 0,
+        "x2": 980,
+        "y2": 584
+      },
+      "ticks": [
+        {
+          "pixel": 180,
+          "label": "Q1",
+          "value": 0,
+          "category": "Q1",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 408,
+          "label": "Q2",
+          "value": 0,
+          "category": "Q2",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 636,
+          "label": "Q3",
+          "value": 0,
+          "category": "Q3",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        },
+        {
+          "pixel": 864,
+          "label": "Q4",
+          "value": 0,
+          "category": "Q4",
+          "ocr_confidence": 1,
+          "decode_ok": true
+        }
+      ],
+      "min": 0,
+      "max": 0,
+      "tick_step": 0,
+      "px_per_tick": 0,
+      "px_per_unit": 0,
+      "value_per_px": 0,
+      "intercept": 0,
+      "linear_residual": 0,
+      "low_resolution_ticks": false,
+      "mapping_source": "",
+      "confidence": {
+        "level": "high",
+        "score": 0.99,
+        "factors": [
+          {
+            "code": "x_ticks",
+            "detail": "类目刻度 4 个，解码成功 4",
+            "impact": 0.1
+          }
+        ]
+      }
+    },
+    "legend": [
+      {
+        "name": "REVENUE",
+        "color_hex": "#2563eb",
+        "swatch_rect": {
+          "x": 746,
+          "y": 41,
+          "x2": 770,
+          "y2": 57
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      },
+      {
+        "name": "COST",
+        "color_hex": "#f97316",
+        "swatch_rect": {
+          "x": 896,
+          "y": 41,
+          "x2": 920,
+          "y2": 57
+        },
+        "text_confidence": 1,
+        "name_decoded": true
+      }
+    ],
+    "readings": [
+      {
+        "id": "rd-cv-bar-quarterly-v2-revenue-q1",
+        "version_id": "cv-bar-quarterly-v2",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q1",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 145,
+          "y": 230,
+          "x2": 215,
+          "y2": 583
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 70.96,
+          "value": 71,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 70.7,
+          "interval_high": 71.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.96 px/单位，定位误差约 0.30 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 24710，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v2-revenue-q2",
+        "version_id": "cv-bar-quarterly-v2",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q2",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 373,
+          "y": 165,
+          "x2": 443,
+          "y2": 583
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 84.05,
+          "value": 84.1,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 83.8,
+          "interval_high": 84.4,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.96 px/单位，定位误差约 0.30 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 29260，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v2-revenue-q3",
+        "version_id": "cv-bar-quarterly-v2",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q3",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 601,
+          "y": 200,
+          "x2": 671,
+          "y2": 583
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 77,
+          "value": 77,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 76.7,
+          "interval_high": 77.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.96 px/单位，定位误差约 0.30 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 26810，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v2-revenue-q4",
+        "version_id": "cv-bar-quarterly-v2",
+        "chart_kind": "bar",
+        "series": "REVENUE",
+        "category": "Q4",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 829,
+          "y": 106,
+          "x2": 899,
+          "y2": 583
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 95.94,
+          "value": 95.9,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 95.6,
+          "interval_high": 96.2,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.96 px/单位，定位误差约 0.30 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 33390，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v2-cost-q1",
+        "version_id": "cv-bar-quarterly-v2",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q1",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 223,
+          "y": 364,
+          "x2": 293,
+          "y2": 583
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 43.96,
+          "value": 44,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 43.7,
+          "interval_high": 44.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.96 px/单位，定位误差约 0.30 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 15330，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v2-cost-q2",
+        "version_id": "cv-bar-quarterly-v2",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q2",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 451,
+          "y": 334,
+          "x2": 521,
+          "y2": 583
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 50,
+          "value": 50,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 49.7,
+          "interval_high": 50.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.96 px/单位，定位误差约 0.30 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 17430，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v2-cost-q3",
+        "version_id": "cv-bar-quarterly-v2",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q3",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 679,
+          "y": 309,
+          "x2": 749,
+          "y2": 583
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 55.04,
+          "value": 55,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 54.7,
+          "interval_high": 55.3,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.96 px/单位，定位误差约 0.30 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 19180，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      },
+      {
+        "id": "rd-cv-bar-quarterly-v2-cost-q4",
+        "version_id": "cv-bar-quarterly-v2",
+        "chart_kind": "bar",
+        "series": "COST",
+        "category": "Q4",
+        "layer": "visual_estimate",
+        "coordinate": {
+          "x": 907,
+          "y": 270,
+          "x2": 977,
+          "y2": 583
+        },
+        "axis": "y",
+        "estimate": {
+          "raw_value": 62.9,
+          "value": 62.9,
+          "unit": "",
+          "quantum": 0.1,
+          "decimals": 1,
+          "interval_low": 62.6,
+          "interval_high": 63.2,
+          "quantized": false,
+          "provenance": "pixel"
+        },
+        "confidence": {
+          "level": "high",
+          "score": 0.96,
+          "factors": [
+            {
+              "code": "axis_ticks",
+              "detail": "轴上 6 个可靠刻度",
+              "impact": 0.15
+            },
+            {
+              "code": "label_ocr",
+              "detail": "刻度 OCR 平均置信度 1.00",
+              "impact": 0.18
+            },
+            {
+              "code": "pixel_density",
+              "detail": "像素密度 4.96 px/单位，定位误差约 0.30 单位",
+              "impact": 0.08
+            },
+            {
+              "code": "component_quality",
+              "detail": "彩色像素 21910，几何分量稳定",
+              "impact": 0.05
+            }
+          ]
+        },
+        "status": "ok"
+      }
+    ],
+    "regions": [
+      {
+        "id": "region-plot-area",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "plot_area",
+        "rect": {
+          "x": 66,
+          "y": 86,
+          "x2": 1000,
+          "y2": 584
+        },
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-axis-y",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "axis",
+        "rect": {
+          "x": 66,
+          "y": 86,
+          "x2": 68,
+          "y2": 584
+        },
+        "label": "y-axis",
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-tick-y-0",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 84,
+          "x2": 68,
+          "y2": 88
+        },
+        "label": "100",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-1",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 183,
+          "x2": 68,
+          "y2": 187
+        },
+        "label": "80",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-2",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 282,
+          "x2": 68,
+          "y2": 286
+        },
+        "label": "60",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-3",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 382,
+          "x2": 68,
+          "y2": 386
+        },
+        "label": "40",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-4",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 481,
+          "x2": 68,
+          "y2": 485
+        },
+        "label": "20",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-y-5",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "tick_y",
+        "rect": {
+          "x": 52,
+          "y": 580,
+          "x2": 68,
+          "y2": 584
+        },
+        "label": "0",
+        "color": "#23272f",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-axis-x",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "axis",
+        "rect": {
+          "x": 40,
+          "y": 583,
+          "x2": 980,
+          "y2": 585
+        },
+        "label": "x-axis",
+        "detected_by": "pixel-projection",
+        "confidence": 0.95
+      },
+      {
+        "id": "region-tick-x-0",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "tick_x",
+        "rect": {
+          "x": 179,
+          "y": 583,
+          "x2": 183,
+          "y2": 599
+        },
+        "label": "Q1",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-1",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "tick_x",
+        "rect": {
+          "x": 407,
+          "y": 583,
+          "x2": 411,
+          "y2": 599
+        },
+        "label": "Q2",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-2",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "tick_x",
+        "rect": {
+          "x": 635,
+          "y": 583,
+          "x2": 639,
+          "y2": 599
+        },
+        "label": "Q3",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-tick-x-3",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "tick_x",
+        "rect": {
+          "x": 863,
+          "y": 583,
+          "x2": 867,
+          "y2": 599
+        },
+        "label": "Q4",
+        "detected_by": "pixel-projection+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-0",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 746,
+          "y": 41,
+          "x2": 770,
+          "y2": 57
+        },
+        "label": "REVENUE",
+        "series": "REVENUE",
+        "color": "#2563eb",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-legend-1",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "legend_swatch",
+        "rect": {
+          "x": 896,
+          "y": 41,
+          "x2": 920,
+          "y2": 57
+        },
+        "label": "COST",
+        "series": "COST",
+        "color": "#f97316",
+        "detected_by": "color-component+font-ocr",
+        "confidence": 1
+      },
+      {
+        "id": "region-bar-0",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "bar",
+        "rect": {
+          "x": 145,
+          "y": 230,
+          "x2": 215,
+          "y2": 583
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-1",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "bar",
+        "rect": {
+          "x": 373,
+          "y": 165,
+          "x2": 443,
+          "y2": 583
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-2",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "bar",
+        "rect": {
+          "x": 601,
+          "y": 200,
+          "x2": 671,
+          "y2": 583
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-3",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "bar",
+        "rect": {
+          "x": 829,
+          "y": 106,
+          "x2": 899,
+          "y2": 583
+        },
+        "color": "#2563eb",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-4",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "bar",
+        "rect": {
+          "x": 223,
+          "y": 364,
+          "x2": 293,
+          "y2": 583
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-5",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "bar",
+        "rect": {
+          "x": 451,
+          "y": 334,
+          "x2": 521,
+          "y2": 583
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-6",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "bar",
+        "rect": {
+          "x": 679,
+          "y": 309,
+          "x2": 749,
+          "y2": 583
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      },
+      {
+        "id": "region-bar-7",
+        "version_id": "cv-bar-quarterly-v2",
+        "kind": "bar",
+        "rect": {
+          "x": 907,
+          "y": 270,
+          "x2": 977,
+          "y2": 583
+        },
+        "color": "#f97316",
+        "detected_by": "color-component",
+        "confidence": 0.9
+      }
+    ],
+    "failures": [],
+    "summary": {
+      "readings_total": 8,
+      "readings_ok": 8,
+      "readings_quantized_low_res": 0,
+      "readings_blocked": 0,
+      "confidence_high": 8,
+      "confidence_medium": 0,
+      "confidence_low": 0,
+      "failure_count": 0
+    }
+  }
+]

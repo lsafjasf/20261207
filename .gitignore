@@ -1,0 +1,12 @@
+# Go build artifacts
+/chartread
+/chartread-*
+/bin/
+*.test
+
+# Coverage
+coverage.out
+coverage.html
+
+# Local temp harnesses
+/*_tmp.go

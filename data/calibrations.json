@@ -1,0 +1,71 @@
+[
+  {
+    "id": "cal-cv-bar-quarterly-v1-axis-1",
+    "version_id": "cv-bar-quarterly-v1",
+    "kind": "axis",
+    "axis": "y",
+    "operator": "lin-calibrator",
+    "reason": "人工核对 y 轴 0 与 100 刻度的像素位置",
+    "points": [
+      {
+        "pixel": 542,
+        "value": 0
+      },
+      {
+        "pixel": 86,
+        "value": 100
+      }
+    ],
+    "slope": -0.21929824561403508,
+    "intercept": 118.85964912280701,
+    "status": "stale",
+    "created_at": "2026-12-07T05:01:13.075220055+08:00"
+  },
+  {
+    "id": "cal-cv-bar-quarterly-v1-axis-2",
+    "version_id": "cv-bar-quarterly-v1",
+    "kind": "axis",
+    "axis": "y",
+    "operator": "lin-calibrator",
+    "reason": "故意提交不共线点验证失败详情",
+    "points": [
+      {
+        "pixel": 100,
+        "value": 0
+      },
+      {
+        "pixel": 200,
+        "value": 100
+      },
+      {
+        "pixel": 300,
+        "value": 30
+      }
+    ],
+    "slope": 0.15,
+    "intercept": 13.333333333333334,
+    "residual_max": 56.666666666666664,
+    "status": "rejected",
+    "failures": [
+      {
+        "code": "calibration_points_non_collinear",
+        "stage": "calibrate",
+        "message": "人工校准点拟合残差过大，校准被拒绝，分析仍使用 OCR 刻度映射",
+        "detail": "residualMax=56.67 units threshold=2.0 points=3"
+      }
+    ],
+    "created_at": "2026-12-07T05:01:13.108229204+08:00"
+  },
+  {
+    "id": "corr-rd-cv-bar-quarterly-v1-revenue-q1",
+    "version_id": "cv-bar-quarterly-v1",
+    "kind": "reading_correction",
+    "operator": "analyst-lin",
+    "reason": "对照源数据表人工复核 Q1 REVENUE 为 62",
+    "reading_id": "rd-cv-bar-quarterly-v1-revenue-q1",
+    "original_value": 62.1,
+    "corrected_value": 62,
+    "status": "stale",
+    "created_at": "2026-12-07T05:01:13.140116622+08:00"
+  }
+]
