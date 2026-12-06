@@ -1,0 +1,6 @@
+/data/
+/bin/
+/prefgate
+*.test
+*.out
+/tmp-*
