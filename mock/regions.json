@@ -1,0 +1,39 @@
+{
+  "expressions": [
+    {
+      "region": "zh-CN",
+      "language": "zh-Hans",
+      "salutation": "formal",
+      "dateFormat": "2006年01月02日",
+      "greeting": "您好"
+    },
+    {
+      "region": "zh-TW",
+      "language": "zh-Hant",
+      "salutation": "formal",
+      "dateFormat": "2006/01/02",
+      "greeting": "您好"
+    },
+    {
+      "region": "en-US",
+      "language": "en-US",
+      "salutation": "first-name",
+      "dateFormat": "January 2, 2006",
+      "greeting": "Hello"
+    },
+    {
+      "region": "en-GB",
+      "language": "en-GB",
+      "salutation": "first-name",
+      "dateFormat": "2 January 2006",
+      "greeting": "Hello"
+    },
+    {
+      "region": "ja-JP",
+      "language": "ja",
+      "salutation": "san",
+      "dateFormat": "2006/01/02",
+      "greeting": "こんにちは"
+    }
+  ]
+}
