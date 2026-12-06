@@ -1,0 +1,6 @@
+# Local runtime data and built binaries
+/data/
+/data-mock-demo/
+/handoff-gateway
+/demo
+*.tmp
