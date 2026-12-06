@@ -1,0 +1,41 @@
+[
+  {
+    "deckId": "deck-1",
+    "pageId": "page-1",
+    "boxId": "box-kpi",
+    "evidenceId": "ev-finance-q4",
+    "evidenceVersion": 2,
+    "lang": "zh",
+    "newText": "营收增长 12%",
+    "i18n": {
+      "zh": "营收增长 12%",
+      "en": "Revenue up 12%"
+    }
+  },
+  {
+    "deckId": "deck-1",
+    "pageId": "page-2",
+    "boxId": "box-summary",
+    "evidenceId": "ev-market-share",
+    "evidenceVersion": 1,
+    "lang": "zh",
+    "newText": "本季度市场份额提升至 18.4%。",
+    "i18n": {
+      "zh": "本季度市场份额提升至 18.4%。",
+      "en": "Market share reached 18.4% this quarter."
+    }
+  },
+  {
+    "deckId": "deck-1",
+    "pageId": "page-1",
+    "boxId": "box-title",
+    "evidenceId": "ev-finance-q4",
+    "evidenceVersion": 2,
+    "lang": "en",
+    "newText": "Q4 Business Review",
+    "i18n": {
+      "zh": "第四季度业务回顾",
+      "en": "Q4 Business Review"
+    }
+  }
+]

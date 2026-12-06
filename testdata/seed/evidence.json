@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ev-finance-q4",
+    "version": 2,
+    "status": "active",
+    "title": "Q4 财务口径数据",
+    "updatedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "ev-market-share",
+    "version": 1,
+    "status": "active",
+    "title": "市场份额调研",
+    "updatedAt": "2026-12-02T09:00:00Z"
+  }
+]

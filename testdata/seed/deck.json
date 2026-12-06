@@ -1,0 +1,44 @@
+{
+  "id": "deck-1",
+  "title": "季度业务回顾",
+  "pageVersion": 1,
+  "pages": [
+    {
+      "id": "page-1",
+      "deckId": "deck-1",
+      "version": 3,
+      "status": "active",
+      "boxes": [
+        {
+          "id": "box-title",
+          "manual": true,
+          "layout": { "x": 40, "y": 24, "width": 640, "height": 60 },
+          "style": "title-bold",
+          "content": { "zh": "季度业务回顾", "en": "Quarterly Business Review" }
+        },
+        {
+          "id": "box-kpi",
+          "manual": false,
+          "layout": { "x": 40, "y": 120, "width": 300, "height": 120 },
+          "style": "kpi-card",
+          "content": { "zh": "营收增长 8%", "en": "Revenue up 8%" }
+        }
+      ]
+    },
+    {
+      "id": "page-2",
+      "deckId": "deck-1",
+      "version": 2,
+      "status": "active",
+      "boxes": [
+        {
+          "id": "box-summary",
+          "manual": true,
+          "layout": { "x": 60, "y": 80, "width": 560, "height": 200 },
+          "style": "body-serif",
+          "content": { "zh": "本季度市场份额稳步提升。", "en": "Market share grew steadily this quarter." }
+        }
+      ]
+    }
+  ]
+}
