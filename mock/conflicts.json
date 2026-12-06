@@ -1,0 +1,39 @@
+{
+  "comment": "本地 mock 的升级冲突结果：模拟各仓库升级到 go1.24 后的构建/测试结果",
+  "results": {
+    "gateway": {
+      "status": "ok"
+    },
+    "billing": {
+      "status": "conflict",
+      "failures": [
+        {
+          "module": "github.com/legacy/semverx",
+          "version": "v0.9.4",
+          "stage": "build",
+          "detail": "reflect.StructTag.Get: field layout changed in go1.24"
+        }
+      ]
+    },
+    "notifier": {
+      "status": "conflict",
+      "failures": [
+        {
+          "module": "github.com/old/tlswrap",
+          "version": "v0.3.0",
+          "stage": "build",
+          "detail": "crypto/tls: Config.Renegotiation removed in go1.24"
+        },
+        {
+          "module": "github.com/old/tlswrap",
+          "version": "v0.3.0",
+          "stage": "vet",
+          "detail": "unsafe.Pointer misuse flagged by go1.24 vet"
+        }
+      ]
+    },
+    "scheduler": {
+      "status": "ok"
+    }
+  }
+}

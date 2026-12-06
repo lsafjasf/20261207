@@ -1,0 +1,35 @@
+{
+  "repos": [
+    {
+      "name": "gateway",
+      "go": "go1.22",
+      "requires": {
+        "github.com/acme/httpkit": "v1.4.2",
+        "github.com/acme/authz": "v1.9.0"
+      }
+    },
+    {
+      "name": "billing",
+      "go": "go1.22",
+      "requires": {
+        "github.com/acme/store": "v3.0.1",
+        "github.com/acme/httpkit": "v1.4.2"
+      }
+    },
+    {
+      "name": "notifier",
+      "go": "go1.23",
+      "requires": {
+        "github.com/old/tlswrap": "v0.3.0",
+        "github.com/acme/codec": "v2.1.0"
+      }
+    },
+    {
+      "name": "scheduler",
+      "go": "go1.23",
+      "requires": {
+        "github.com/acme/codec": "v2.1.0"
+      }
+    }
+  ]
+}

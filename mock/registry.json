@@ -1,0 +1,74 @@
+{
+  "target": "go1.24",
+  "modules": {
+    "github.com/acme/httpkit": {
+      "versions": {
+        "v1.4.2": {
+          "go1.24_compatible": true,
+          "permissions": ["net"],
+          "runtime_risks": [],
+          "deps": {
+            "github.com/acme/codec": "v2.1.0"
+          }
+        }
+      }
+    },
+    "github.com/acme/codec": {
+      "versions": {
+        "v2.1.0": {
+          "go1.24_compatible": true,
+          "permissions": [],
+          "runtime_risks": [],
+          "deps": {}
+        }
+      }
+    },
+    "github.com/acme/store": {
+      "versions": {
+        "v3.0.1": {
+          "go1.24_compatible": true,
+          "permissions": ["fs", "net"],
+          "runtime_risks": ["cgo"],
+          "deps": {
+            "github.com/acme/codec": "v2.1.0",
+            "github.com/legacy/semverx": "v0.9.4"
+          }
+        }
+      }
+    },
+    "github.com/legacy/semverx": {
+      "versions": {
+        "v0.9.4": {
+          "go1.24_compatible": false,
+          "blocked_reason": "uses reflect.StructTag layout removed in go1.24",
+          "permissions": [],
+          "runtime_risks": ["unsafe"],
+          "deps": {}
+        }
+      }
+    },
+    "github.com/acme/authz": {
+      "versions": {
+        "v1.9.0": {
+          "go1.24_compatible": true,
+          "permissions": ["net", "env"],
+          "runtime_risks": [],
+          "deps": {
+            "github.com/acme/httpkit": "v1.4.2"
+          }
+        }
+      }
+    },
+    "github.com/old/tlswrap": {
+      "versions": {
+        "v0.3.0": {
+          "go1.24_compatible": false,
+          "blocked_reason": "relies on crypto/tls Config field removed in go1.24",
+          "permissions": ["net", "syscall"],
+          "runtime_risks": ["unsafe", "cgo"],
+          "deps": {}
+        }
+      }
+    }
+  }
+}
