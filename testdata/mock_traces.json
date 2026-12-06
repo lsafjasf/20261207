@@ -1,0 +1,470 @@
+{
+  "meta": {
+    "datasetId": "mock-trace-uid4-0051",
+    "version": "trace-mock/1.0",
+    "format": 1,
+    "generatedAt": "2026-12-07T01:00:00Z",
+    "seed": 20261207,
+    "outOfOrder": true,
+    "proximityWindowMs": 120,
+    "notes": "本地乱序链路 mock：TRACE-ORDER-01 含 DB 重试链、并发扇出、缺失父 Span 与时间邻近无链接片段；Trace-Uncertain-02 含缺失的首次重试尝试、时钟回拨异常片段与坏 JSON 片段；TRACE-CONCURRENT-03 为 scatter-gather 并发区间。所有调用边只来自显式标识链接。"
+  },
+  "records": [
+    {
+      "recordId": "rec-notify-dup",
+      "arrivalSeq": 0,
+      "arrivedAt": "2026-12-07T01:00:03Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "normalized",
+      "traceId": "TRACE-ORDER-01",
+      "spanId": "span-notify",
+      "parentSpanId": "SPAN-ROOT-01",
+      "name": "notify.send",
+      "kind": "producer",
+      "startTime": "2026-12-07T01:00:00.84Z",
+      "endTime": "2026-12-07T01:00:01Z",
+      "status": "ok",
+      "attributes": {
+        "messaging.system": "kafka",
+        "topic": "order.events"
+      }
+    },
+    {
+      "recordId": "rec-call-b",
+      "arrivalSeq": 1,
+      "arrivedAt": "2026-12-07T01:00:03.037Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-CONCURRENT-03",
+      "spanId": "SPAN-CALL-B",
+      "parentSpanId": "SPAN-SCATTER-ROOT",
+      "name": "downstream.b",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.1Z",
+      "endTime": "2026-12-07T01:00:00.75Z",
+      "status": "ok"
+    },
+    {
+      "recordId": "rec-call-e",
+      "arrivalSeq": 2,
+      "arrivedAt": "2026-12-07T01:00:03.074Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-CONCURRENT-03",
+      "spanId": "SPAN-CALL-E",
+      "parentSpanId": "SPAN-SCATTER-ROOT",
+      "name": "downstream.e",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.8Z",
+      "endTime": "2026-12-07T01:00:00.98Z",
+      "status": "error",
+      "failures": [
+        {
+          "code": "UPSTREAM_500",
+          "type": "http",
+          "message": "downstream.e returned HTTP 500",
+          "at": "2026-12-07T01:00:00.98Z",
+          "retryable": false
+        }
+      ]
+    },
+    {
+      "recordId": "rec-db-w1",
+      "arrivalSeq": 3,
+      "arrivedAt": "2026-12-07T01:00:03.111Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-ORDER-01",
+      "spanId": "span-db-w1",
+      "parentSpanId": "SPAN-ROOT-01",
+      "retryChainId": "RC-DB-WRITE",
+      "attempt": 1,
+      "name": "db.insertOrder",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.12Z",
+      "endTime": "2026-12-07T01:00:00.26Z",
+      "status": "error",
+      "failures": [
+        {
+          "code": "ECONNRESET",
+          "type": "network",
+          "message": "connection reset by peer",
+          "at": "2026-12-07T01:00:00.26Z",
+          "attempt": 1,
+          "retryable": true
+        }
+      ]
+    },
+    {
+      "recordId": "rec-audit",
+      "arrivalSeq": 4,
+      "arrivedAt": "2026-12-07T01:00:03.148Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-ORDER-01",
+      "spanId": "span-audit-emit",
+      "name": "audit.emit",
+      "kind": "producer",
+      "startTime": "2026-12-07T01:00:01.16Z",
+      "endTime": "2026-12-07T01:00:01.26Z",
+      "status": "ok"
+    },
+    {
+      "recordId": "rec-db-w2",
+      "arrivalSeq": 6,
+      "arrivedAt": "2026-12-07T01:00:03.222Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-ORDER-01",
+      "spanId": "SPAN-DB-W2",
+      "parentSpanId": "SPAN-ROOT-01",
+      "retryChainId": "RC-DB-WRITE",
+      "retryOf": "span-db-w1",
+      "attempt": 2,
+      "name": "db.insertOrder",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.32Z",
+      "endTime": "2026-12-07T01:00:00.47Z",
+      "status": "error",
+      "failures": [
+        {
+          "code": "ETIMEDOUT",
+          "type": "timeout",
+          "message": "database write timed out after 150ms",
+          "at": "2026-12-07T01:00:00.47Z",
+          "attempt": 2,
+          "retryable": true
+        }
+      ]
+    },
+    {
+      "recordId": "rec-scatter",
+      "arrivalSeq": 7,
+      "arrivedAt": "2026-12-07T01:00:03.259Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-CONCURRENT-03",
+      "spanId": "SPAN-SCATTER-ROOT",
+      "name": "fanout.scatter",
+      "kind": "server",
+      "startTime": "2026-12-07T01:00:00Z",
+      "endTime": "2026-12-07T01:00:01Z",
+      "status": "ok",
+      "attributes": {
+        "fanout.size": "5"
+      }
+    },
+    {
+      "recordId": "rec-notify",
+      "arrivalSeq": 8,
+      "arrivedAt": "2026-12-07T01:00:03.296Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-ORDER-01",
+      "spanId": "span-notify",
+      "parentSpanId": "SPAN-ROOT-01",
+      "name": "notify.send",
+      "kind": "producer",
+      "startTime": "2026-12-07T01:00:00.84Z",
+      "endTime": "2026-12-07T01:00:01Z",
+      "status": "ok",
+      "attributes": {
+        "messaging.system": "kafka",
+        "topic": "order.events"
+      }
+    },
+    {
+      "recordId": "rec-job-a2",
+      "arrivalSeq": 9,
+      "arrivedAt": "2026-12-07T01:00:03.333Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "Trace-Uncertain-02",
+      "spanId": "span-job-a2",
+      "parentSpanId": "span-job-run",
+      "retryChainId": "rc-job-queue",
+      "retryOf": "span-job-a1",
+      "attempt": 2,
+      "name": "job.consume",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.2Z",
+      "endTime": "2026-12-07T01:00:00.5Z",
+      "status": "error",
+      "failures": [
+        {
+          "code": "QUEUE_TIMEOUT",
+          "type": "timeout",
+          "message": "queue claim timed out",
+          "at": "2026-12-07T01:00:00.5Z",
+          "attempt": 2,
+          "retryable": true
+        }
+      ]
+    },
+    {
+      "recordId": "rec-empty-span",
+      "arrivalSeq": 10,
+      "arrivedAt": "2026-12-07T01:00:03.37Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "failed",
+      "processError": "validation failed: spanId is empty",
+      "traceId": "Trace-Uncertain-02",
+      "spanId": "",
+      "name": "unidentified.fragment",
+      "kind": "internal",
+      "startTime": "2026-12-07T01:00:00.1Z",
+      "endTime": "2026-12-07T01:00:00.18Z",
+      "status": "ok"
+    },
+    {
+      "recordId": "rec-inventory",
+      "arrivalSeq": 11,
+      "arrivedAt": "2026-12-07T01:00:03.407Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-ORDER-01",
+      "spanId": "span-inventory",
+      "parentSpanId": "SPAN-ROOT-01",
+      "name": "inventory.reserve",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.2Z",
+      "endTime": "2026-12-07T01:00:00.9Z",
+      "status": "ok",
+      "attributes": {
+        "service.name": "inventory-service",
+        "sku": "SKU-4051"
+      }
+    },
+    {
+      "recordId": "rec-call-a",
+      "arrivalSeq": 12,
+      "arrivedAt": "2026-12-07T01:00:03.444Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-CONCURRENT-03",
+      "spanId": "span-call-a",
+      "parentSpanId": "SPAN-SCATTER-ROOT",
+      "name": "downstream.a",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.05Z",
+      "endTime": "2026-12-07T01:00:00.7Z",
+      "status": "ok"
+    },
+    {
+      "recordId": "rec-root",
+      "arrivalSeq": 13,
+      "arrivedAt": "2026-12-07T01:00:03.481Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-ORDER-01",
+      "spanId": "SPAN-ROOT-01",
+      "name": "order-service.handleOrder",
+      "kind": "server",
+      "startTime": "2026-12-07T01:00:00Z",
+      "endTime": "2026-12-07T01:00:01.05Z",
+      "status": "ok",
+      "attributes": {
+        "http.method": "POST",
+        "http.route": "/orders",
+        "service.name": "order-service"
+      }
+    },
+    {
+      "recordId": "rec-cache-warm",
+      "arrivalSeq": 14,
+      "arrivedAt": "2026-12-07T01:00:03.518Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-ORDER-01",
+      "spanId": "span-cache-warm",
+      "name": "cache.warm",
+      "kind": "internal",
+      "startTime": "2026-12-07T01:00:01.06Z",
+      "endTime": "2026-12-07T01:00:01.15Z",
+      "status": "ok"
+    },
+    {
+      "recordId": "rec-db-w3",
+      "arrivalSeq": 16,
+      "arrivedAt": "2026-12-07T01:00:03.592Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-ORDER-01",
+      "spanId": "span-db-w3",
+      "parentSpanId": "SPAN-ROOT-01",
+      "retryChainId": "RC-DB-WRITE",
+      "retryOf": "SPAN-DB-W2",
+      "attempt": 3,
+      "name": "db.insertOrder",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.52Z",
+      "endTime": "2026-12-07T01:00:00.7Z",
+      "status": "ok",
+      "attributes": {
+        "db.statement": "INSERT INTO orders",
+        "db.system": "postgres"
+      }
+    },
+    {
+      "recordId": "rec-job-a3",
+      "arrivalSeq": 17,
+      "arrivedAt": "2026-12-07T01:00:03.629Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "Trace-Uncertain-02",
+      "spanId": "span-job-a3",
+      "parentSpanId": "span-job-run",
+      "retryChainId": "rc-job-queue",
+      "retryOf": "span-job-a2",
+      "attempt": 3,
+      "name": "job.consume",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.56Z",
+      "endTime": "2026-12-07T01:00:00.88Z",
+      "status": "ok"
+    },
+    {
+      "recordId": "rec-fraud",
+      "arrivalSeq": 18,
+      "arrivedAt": "2026-12-07T01:00:03.666Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-ORDER-01",
+      "spanId": "SPAN-FRAUD-01",
+      "parentSpanId": "SPAN-FRAUD-GATEWAY",
+      "name": "fraud.evaluate",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.7Z",
+      "endTime": "2026-12-07T01:00:00.9Z",
+      "status": "ok",
+      "attributes": {
+        "risk.score": "0.87"
+      }
+    },
+    {
+      "recordId": "rec-call-d",
+      "arrivalSeq": 19,
+      "arrivedAt": "2026-12-07T01:00:03.703Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-CONCURRENT-03",
+      "spanId": "span-call-d",
+      "parentSpanId": "SPAN-SCATTER-ROOT",
+      "name": "downstream.d",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.7Z",
+      "endTime": "2026-12-07T01:00:00.95Z",
+      "status": "ok"
+    },
+    {
+      "recordId": "rec-job-run",
+      "arrivalSeq": 20,
+      "arrivedAt": "2026-12-07T01:00:03.74Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "Trace-Uncertain-02",
+      "spanId": "span-job-run",
+      "name": "job.runBatch",
+      "kind": "server",
+      "startTime": "2026-12-07T01:00:00Z",
+      "endTime": "2026-12-07T01:00:00.9Z",
+      "status": "ok",
+      "attributes": {
+        "job.name": "nightly-reconcile"
+      }
+    },
+    {
+      "recordId": "rec-call-c",
+      "arrivalSeq": 21,
+      "arrivedAt": "2026-12-07T01:00:03.777Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-CONCURRENT-03",
+      "spanId": "span-call-c",
+      "parentSpanId": "SPAN-SCATTER-ROOT",
+      "name": "downstream.c",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.15Z",
+      "endTime": "2026-12-07T01:00:00.65Z",
+      "status": "ok"
+    },
+    {
+      "recordId": "rec-payment",
+      "arrivalSeq": 22,
+      "arrivedAt": "2026-12-07T01:00:03.814Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "processed",
+      "traceId": "TRACE-ORDER-01",
+      "spanId": "SPAN-PAYMENT-01",
+      "parentSpanId": "SPAN-ROOT-01",
+      "name": "payment.reserve",
+      "kind": "client",
+      "startTime": "2026-12-07T01:00:00.26Z",
+      "endTime": "2026-12-07T01:00:00.82Z",
+      "status": "ok",
+      "attributes": {
+        "service.name": "payment-service"
+      }
+    },
+    {
+      "recordId": "rec-clock-skew",
+      "arrivalSeq": 23,
+      "arrivedAt": "2026-12-07T01:00:03.851Z",
+      "schemaVersion": "trace-mock/1.0",
+      "processingStatus": "failed",
+      "processError": "validation failed: endTime precedes startTime (clock skew)",
+      "traceId": "Trace-Uncertain-02",
+      "spanId": "SPAN-CLOCK-SKEW",
+      "parentSpanId": "span-job-run",
+      "name": "metrics.flush",
+      "kind": "internal",
+      "startTime": "2026-12-07T01:00:00.7Z",
+      "endTime": "2026-12-07T01:00:00.64Z",
+      "status": "error",
+      "failures": [
+        {
+          "code": "CLOCK_SKEW",
+          "type": "clock",
+          "message": "endTime 09:00:00.640 before startTime 09:00:00.700",
+          "at": "2026-12-07T01:00:00.64Z",
+          "retryable": false
+        }
+      ]
+    }
+  ],
+  "fragments": [
+    {
+      "fragmentId": "frag-bad-timestamp",
+      "arrivalSeq": 5,
+      "traceId": "Trace-Uncertain-02",
+      "reason": "startTime is not RFC3339; record could not be decoded as RawRecord",
+      "rawJson": {
+        "recordId": "frag-bad-ts",
+        "schemaVersion": "trace-mock/1.0",
+        "processingStatus": "received",
+        "traceId": "Trace-Uncertain-02",
+        "spanId": "span-broken-ts",
+        "name": "broken.timestamp",
+        "startTime": "2026-12-07 09:00:00",
+        "endTime": "2026-12-07T09:00:01.200Z",
+        "status": "error"
+      }
+    },
+    {
+      "fragmentId": "frag-missing-id",
+      "arrivalSeq": 15,
+      "traceId": "TRACE-CONCURRENT-03",
+      "reason": "spanId field absent; identity cannot be indexed",
+      "rawJson": {
+        "recordId": "frag-no-id",
+        "schemaVersion": "trace-mock/1.0",
+        "processingStatus": "received",
+        "traceId": "TRACE-CONCURRENT-03",
+        "name": "nameless.fragment",
+        "startTime": "2026-12-07T01:00:00.400Z",
+        "endTime": "2026-12-07T01:00:00.500Z",
+        "status": "unset"
+      }
+    }
+  ]
+}
