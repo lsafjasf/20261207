@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>reviewdedupe · 评审去重快照</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#f6f7fb; --card:#fff; --ink:#172033; --muted:#667085; --line:#e4e7ef; --brand:#2457d6; --ok:#127a4b; --warn:#b54708; --bad:#b42318; }
+    * { box-sizing: border-box; }
+    body { margin:0; font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+    header { position:sticky; top:0; z-index:2; background:rgba(255,255,255,.94); border-bottom:1px solid var(--line); padding:14px 22px; display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+    header h1 { font-size:18px; margin:0; letter-spacing:.2px; }
+    header .sub { color:var(--muted); font-size:12px; }
+    .spacer { flex:1; }
+    button,select,input { font:inherit; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); padding:7px 11px; }
+    button { cursor:pointer; }
+    button.primary { background:var(--brand); border-color:var(--brand); color:#fff; }
+    button.good { background:var(--ok); border-color:var(--ok); color:#fff; }
+    button.warn { background:var(--warn); border-color:var(--warn); color:#fff; }
+    button:disabled { opacity:.55; cursor:not-allowed; }
+    main { max-width:1280px; margin:0 auto; padding:20px 22px 60px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(132px,1fr)); gap:10px; margin-bottom:18px; }
+    .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+    .stat b { display:block; font-size:24px; line-height:1.2; }
+    .stat span { color:var(--muted); font-size:12px; }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; margin:14px 0; }
+    .panel h2 { font-size:15px; margin:0 0 12px; display:flex; align-items:center; gap:8px; }
+    .comment { border:1px solid var(--line); border-radius:12px; padding:14px; margin:12px 0; background:#fcfcff; }
+    .comment-head { display:flex; gap:10px; align-items:flex-start; flex-wrap:wrap; }
+    .comment-title { font-weight:700; font-size:15px; }
+    .mono { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12px; word-break:break-all; }
+    .badge { display:inline-flex; align-items:center; border-radius:999px; padding:2px 9px; font-size:12px; border:1px solid transparent; white-space:nowrap; }
+    .open { background:#eef4ff; color:#1d4ed8; border-color:#c7d7fe; }
+    .resolved { background:#ecfdf3; color:var(--ok); border-color:#abefc6; }
+    .reopened { background:#fffaeb; color:var(--warn); border-color:#fedf89; }
+    .stale { background:#fef3f2; color:var(--bad); border-color:#fecdca; }
+    .muted { color:var(--muted); }
+    .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    @media (max-width:900px) { .grid2 { grid-template-columns:1fr; } }
+    table { width:100%; border-collapse:collapse; font-size:12px; }
+    th,td { text-align:left; vertical-align:top; border-bottom:1px solid var(--line); padding:7px 8px; }
+    th { color:var(--muted); font-weight:600; }
+    .turn { border-left:3px solid #c7d7fe; padding:6px 10px; margin:8px 0; background:#f8faff; border-radius:0 8px 8px 0; }
+    .turn .meta { color:var(--muted); font-size:11px; margin-bottom:2px; }
+    .actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+    #toast { position:fixed; right:18px; bottom:18px; max-width:420px; background:#101828; color:#fff; padding:11px 14px; border-radius:10px; opacity:0; transform:translateY(8px); transition:.18s; pointer-events:none; }
+    #toast.show { opacity:1; transform:none; }
+    .error-text { color:var(--bad); }
+    details { margin-top:8px; }
+    summary { cursor:pointer; color:var(--brand); }
+    .pillrow { display:flex; gap:6px; flex-wrap:wrap; margin-top:6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>reviewdedupe</h1>
+      <div class="sub">代码行 · 问题类型 · 建议版本去重；版本化对话链与锚点历史</div>
+    </div>
+    <div class="spacer"></div>
+    <select id="statusFilter">
+      <option value="">全部状态</option>
+      <option value="open">open</option>
+      <option value="resolved">resolved</option>
+      <option value="reopened">reopened</option>
+    </select>
+    <button id="refreshBtn" type="button">刷新快照</button>
+    <button id="demoBtn" class="primary" type="button">运行重命名/变基 Mock</button>
+  </header>
+  <main>
+    <section id="stats" class="cards" aria-label="快照统计"></section>
+    <section class="panel">
+      <h2>去重后的 canonical comments <span id="commentCount" class="muted"></span></h2>
+      <div id="comments"></div>
+    </section>
+    <div class="grid2">
+      <section class="panel">
+        <h2>版本化执行结果 / 对话链</h2>
+        <div id="executions"></div>
+      </section>
+      <section class="panel">
+        <h2>资源租约</h2>
+        <div class="actions">
+          <button id="leaseBtn" class="primary" type="button">获取仓库处理租约</button>
+        </div>
+        <div id="leases" style="margin-top:10px"></div>
+      </section>
+    </div>
+    <section class="panel">
+      <h2>修订与锚点映射样本</h2>
+      <div id="revisions"></div>
+    </section>
+  </main>
+  <div id="toast" role="status"></div>
+  <script>
+    const $ = (selector) => document.querySelector(selector);
+    const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (ch) => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[ch]));
+    const shortSHA = (value) => value ? String(value).slice(0, 10) : "-";
+    const timeText = (value) => value ? new Date(value).toLocaleString("zh-CN", { hour12:false }) : "-";
+    function toast(message, isError = false) {
+      const node = $("#toast");
+      node.textContent = message;
+      node.className = "show" + (isError ? " error-text" : "");
+      clearTimeout(toast.timer);
+      toast.timer = setTimeout(() => { node.className = ""; }, 4200);
+    }
+    async function api(path, options = {}) {
+      const response = await fetch(path, { headers: { "Content-Type": "application/json" }, ...options });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || `${response.status} ${response.statusText}`);
+      return data;
+    }
+    function statusBadge(status) {
+      const cls = ["resolved","reopened"].includes(status) ? status : "open";
+      return `<span class="badge ${cls}">${esc(status || "open")}</span>`;
+    }
+    function anchorText(anchor) {
+      if (!anchor) return `<span class="badge stale">无当前行锚点</span>`;
+      return `<span class="mono">${esc(anchor.path)}:${anchor.line}</span> <span class="muted">@${shortSHA(anchor.commit_sha)} / ${esc(anchor.revision_id)}</span>`;
+    }
+    function renderStats(snapshot) {
+      const stats = snapshot.stats || {};
+      const items = [
+        ["Canonical", stats.comments ?? snapshot.comments.length],
+        ["Open", stats.open ?? 0],
+        ["Resolved", stats.resolved ?? 0],
+        ["Reopened", stats.reopened ?? 0],
+        ["合并重复次数", stats.merged_occurrences ?? 0],
+        ["锚点历史", stats.anchor_history_records ?? 0],
+        ["执行结果", stats.executions ?? snapshot.executions.length],
+        ["活跃租约", stats.active_leases ?? 0]
+      ];
+      $("#stats").innerHTML = items.map(([label, value]) => `<div class="stat"><b>${value}</b><span>${label}</span></div>`).join("");
+    }
+    function renderComments(snapshot) {
+      const filter = $("#statusFilter").value;
+      const comments = snapshot.comments.filter((c) => !filter || c.status === filter);
+      $("#commentCount").textContent = `(${comments.length}/${snapshot.comments.length})`;
+      if (!comments.length) { $("#comments").innerHTML = `<p class="muted">暂无评论。运行 Mock 场景或 POST /api/submissions。</p>`; return; }
+      $("#comments").innerHTML = comments.map((c) => `
+        <article class="comment" data-id="${esc(c.id)}">
+          <div class="comment-head">
+            <div>
+              <div class="comment-title">${esc(c.title || c.issue_type)}</div>
+              <div class="muted">${esc(c.issue_type)} · 建议版本 ${esc(c.suggested_version)} · ${esc(c.repo)}</div>
+              <div class="pillrow">${statusBadge(c.status)}<span class="badge open">重复 ${c.occurrences} 次</span>${c.assignee ? `<span class="badge resolved">责任人 ${esc(c.assignee)}</span>` : ""}</div>
+            </div>
+            <div class="spacer"></div>
+            <div>${anchorText(c.anchor)}</div>
+          </div>
+          <p>${esc(c.body)}</p>
+          <div class="mono muted">dedupe_key=${esc(c.dedupe_key)}</div>
+          <div class="actions">
+            <button class="good" data-action="resolve" type="button">解决</button>
+            <button class="warn" data-action="reopen" type="button">重开</button>
+            <button data-action="assign" type="button">指派责任人</button>
+          </div>
+          <details open><summary>对话链 (${c.conversation.length})</summary>${renderTurns(c.conversation)}</details>
+          <details><summary>旧行号历史 / 来源 / 处理状态 / 租约 (${c.anchor_history.length})</summary>${renderHistory(c.anchor_history)}</details>
+          <details><summary>状态与责任人动作 (${c.actions.length})</summary>${renderActions(c.actions)}</details>
+        </article>`).join("");
+    }
+    function renderTurns(turns) {
+      if (!turns.length) return `<p class="muted">无对话记录</p>`;
+      return turns.map((t) => `<div class="turn"><div class="meta">${esc(t.role)} · ${esc(t.author || "-")} · ${timeText(t.at)} · ${esc(t.version || t.execution_id || "")}${t.kind ? " · " + esc(t.kind) : ""}</div><div>${esc(t.content)}</div></div>`).join("");
+    }
+    function renderHistory(history) {
+      if (!history.length) return `<p class="muted">尚无锚点迁移历史</p>`;
+      return `<table><thead><tr><th>旧坐标</th><th>原因/修订</th><th>来源</th><th>处理状态</th><th>资源租约</th><th>时间</th></tr></thead><tbody>` +
+        history.map((h) => `<tr>
+          <td class="mono">${esc(h.path)}:${h.line}<br>${h.valid ? "有效" : "仅历史"}</td>
+          <td>${esc(h.reason)}<br><span class="muted mono">${esc(h.revision_id)} @ ${shortSHA(h.commit_sha)}</span>${h.mapping ? `<br><span class="muted">${esc(h.mapping.old_line)}→${esc(h.mapping.new_line)} · ${Math.round((h.mapping.confidence || 0) * 100)}%</span>` : ""}</td>
+          <td>${esc(h.source?.kind || "-")}<br><span class="muted">${esc(h.source?.submission_id || "")}</span></td>
+          <td>${statusBadge(h.processing_status)}</td>
+          <td class="mono">${h.lease ? `${esc(h.lease.id)}<br>${esc(h.lease.owner)} / fence ${h.lease.fence}` : "-"}</td>
+          <td>${timeText(h.archived_at)}</td>
+        </tr>`).join("") + `</tbody></table>`;
+    }
+    function renderActions(actions) {
+      if (!actions.length) return `<p class="muted">无动作记录</p>`;
+      return `<table><thead><tr><th>动作</th><th>操作人</th><th>责任人</th><th>时间</th><th>重复合并</th></tr></thead><tbody>` +
+        actions.map((a) => `<tr><td>${esc(a.type)} <span class="muted mono">${esc(a.id)}</span></td><td>${esc(a.actor)}</td><td>${esc(a.assignee || "-")}</td><td>${timeText(a.at)}</td><td>${a.duplicate_occurrences || 0}</td></tr>`).join("") + `</tbody></table>`;
+    }
+    function renderExecutions(snapshot) {
+      $("#executions").innerHTML = (snapshot.executions || []).slice().reverse().map((e) => `
+        <div class="turn">
+          <div class="meta"><b>${esc(e.id)}</b> · ${esc(e.version)} · ${esc(e.status)} · ${timeText(e.finished_at)}<br>
+            submission ${esc(e.submission_id)} · rev ${esc(e.revision_id)} @ ${shortSHA(e.commit_sha)}<br>
+            接收 ${e.received_count} / 新建 ${e.created_count} / 合并 ${e.merged_count} / 迁移 ${e.migrated_count} / 旧行失效 ${e.stale_count}
+          </div>
+          ${renderTurns(e.turns || [])}
+        </div>`).join("") || `<p class="muted">暂无执行结果</p>`;
+    }
+    function renderLeases(snapshot) {
+      $("#leases").innerHTML = `<table><thead><tr><th>租约</th><th>资源</th><th>Owner</th><th>Fence</th><th>状态</th><th>到期</th><th></th></tr></thead><tbody>` +
+        (snapshot.leases || []).map((l) => `<tr><td class="mono">${esc(l.id)}</td><td class="mono">${esc(l.resource)}</td><td>${esc(l.owner)}</td><td>${l.fence}</td><td>${esc(l.status)}</td><td>${timeText(l.expires_at)}</td><td>${l.status === "active" ? `<button data-lease-release="${esc(l.id)}" type="button">释放</button>` : ""}</td></tr>`).join("") + `</tbody></table>`;
+    }
+    function renderRevisions(snapshot) {
+      $("#revisions").innerHTML = `<table><thead><tr><th>顺序</th><th>修订</th><th>SHA</th><th>类型</th><th>映射样本</th><th>时间</th></tr></thead><tbody>` +
+        (snapshot.revisions || []).map((r) => `<tr><td>${r.order}</td><td class="mono">${esc(r.id)}${r.force_push ? ' <span class="badge stale">force-push</span>' : ""}</td><td class="mono">${shortSHA(r.commit_sha)}</td><td>${esc(r.kind)}</td><td>${(r.mappings || []).map((m) => `<div class="mono">${esc(m.old_path)}:${m.old_line} → ${esc(m.new_path)}:${m.new_line} (${esc(m.reason)})</div>`).join("") || "-"}</td><td>${timeText(r.created_at)}</td></tr>`).join("") + `</tbody></table>`;
+    }
+    async function load() {
+      const snapshot = await api("/api/snapshot");
+      renderStats(snapshot); renderComments(snapshot); renderExecutions(snapshot); renderLeases(snapshot); renderRevisions(snapshot);
+    }
+    $("#refreshBtn").addEventListener("click", () => load().catch((e) => toast(e.message, true)));
+    $("#statusFilter").addEventListener("change", () => load().catch((e) => toast(e.message, true)));
+    $("#demoBtn").addEventListener("click", async () => {
+      const button = $("#demoBtn"); button.disabled = true;
+      try {
+        const result = await api("/api/demo/run", { method:"POST", body:"{}" });
+        const stats = result.stats || {};
+        toast(`Mock 完成：canonical ${stats.comments ?? "-"}，执行 ${stats.executions ?? "-"}，锚点历史 ${stats.anchor_history_records ?? "-"}`);
+        await load();
+      }
+      catch (e) { toast(e.message, true); } finally { button.disabled = false; }
+    });
+    $("#leaseBtn").addEventListener("click", async () => {
+      try { await api("/api/leases", { method:"POST", body: JSON.stringify({ resource:"repo:local/review-dedupe", owner:"web-console", ttl_seconds:3600 }) }); toast("租约已获取"); await load(); }
+      catch (e) { toast(e.message, true); }
+    });
+    document.addEventListener("click", async (event) => {
+      const actionButton = event.target.closest("button[data-action]");
+      if (actionButton) {
+        const card = actionButton.closest(".comment"); const id = card.dataset.id; const type = actionButton.dataset.action;
+        let assignee = "";
+        if (type === "assign") { assignee = prompt("输入责任人（如 owner-chen）", "owner-chen"); if (!assignee) return; }
+        try {
+          await api(`/api/comments/${encodeURIComponent(id)}/actions`, { method:"POST", body: JSON.stringify({ type, actor:"web-console", assignee, note: type === "reopen" ? "控制台重开" : "" }) });
+          toast("动作已保存并去重"); await load();
+        } catch (e) { toast(e.message, true); }
+      }
+      const releaseButton = event.target.closest("button[data-lease-release]");
+      if (releaseButton) {
+        try { await api(`/api/leases/${encodeURIComponent(releaseButton.dataset.leaseRelease)}/release`, { method:"POST" }); toast("租约已释放"); await load(); }
+        catch (e) { toast(e.message, true); }
+      }
+    });
+    load().catch((e) => toast(e.message, true));
+  </script>
+</body>
+</html>

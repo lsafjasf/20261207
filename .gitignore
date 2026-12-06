@@ -1,0 +1,6 @@
+.tmp/
+data/
+*.test
+/reviewd
+/reviewd-mock
+*.log
