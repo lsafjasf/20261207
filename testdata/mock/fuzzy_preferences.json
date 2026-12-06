@@ -1,0 +1,28 @@
+[
+  {
+    "user_id": "fixture-user",
+    "memory_key": "focus_schedule",
+    "content": "可能更喜欢在晚上处理需要专注的工作，但白天开会时除外。",
+    "source": {
+      "kind": "chat",
+      "ref": "fixture-message-1",
+      "excerpt": "晚上安静的时候我效率更高，不过有会的时候另说。"
+    },
+    "purpose": "为日程建议保留工作节奏偏好",
+    "sensitivity": "medium",
+    "ambiguity_reason": "preference is conditional and not consistently expressed"
+  },
+  {
+    "user_id": "fixture-user",
+    "memory_key": "health_allergy",
+    "content": "可能对花生过敏，严重程度与是否接触加工食品尚不确定。",
+    "source": {
+      "kind": "chat",
+      "ref": "fixture-message-2",
+      "excerpt": "上次吃了含花生的东西不太舒服，但不确定是不是过敏。"
+    },
+    "purpose": "在饮食建议中避免潜在过敏风险",
+    "sensitivity": "high",
+    "ambiguity_reason": "health-related fuzzy preference requires cautious review"
+  }
+]
