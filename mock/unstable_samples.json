@@ -1,0 +1,68 @@
+{
+  "version": "local-mock-1.0",
+  "description": "Deterministic local mock that supplies unstable inputs, timing and lock holds; no external service is contacted.",
+  "scenarios": [
+    {
+      "name": "flaky-three-axes",
+      "runs": 12,
+      "note": "Near-threshold margins expose all three fluctuation axes while keeping a realistic mixed pass/fail campaign.",
+      "profile": {
+        "seed": 20261207,
+        "random_failure_rate": 0.25,
+        "delay_min_ms": 1,
+        "delay_max_ms": 11,
+        "deadline_ms": 8,
+        "lock_hold_min_ms": 0,
+        "lock_hold_max_ms": 10,
+        "lock_budget_ms": 10,
+        "sleep_enabled": true
+      }
+    },
+    {
+      "name": "stable-pass",
+      "runs": 6,
+      "note": "Wide margins should produce a stable pass bound to the same code fingerprint.",
+      "profile": {
+        "seed": 1001,
+        "random_failure_rate": 0,
+        "delay_min_ms": 1,
+        "delay_max_ms": 3,
+        "deadline_ms": 500,
+        "lock_hold_min_ms": 0,
+        "lock_hold_max_ms": 2,
+        "lock_budget_ms": 500,
+        "sleep_enabled": true
+      }
+    },
+    {
+      "name": "stable-random-fail",
+      "runs": 6,
+      "note": "Every random draw fails, proving a stable failure is distinct from intermittent flakiness.",
+      "profile": {
+        "seed": 2002,
+        "random_failure_rate": 1,
+        "delay_min_ms": 1,
+        "delay_max_ms": 3,
+        "deadline_ms": 500,
+        "lock_hold_min_ms": 0,
+        "lock_hold_max_ms": 1,
+        "lock_budget_ms": 500,
+        "sleep_enabled": true
+      }
+    }
+  ],
+  "regression_samples": [
+    {"seed": 7397598540591863569, "random_value": 0.16956896945951283, "random_fail": true, "delay_ms": 3, "lock_hold_ms": 8},
+    {"seed": 3947010813297857131, "random_value": 0.22033273168604137, "random_fail": true, "delay_ms": 7, "lock_hold_ms": 3},
+    {"seed": -6559852463703448680, "random_value": 0.1316106067391099, "random_fail": true, "delay_ms": 9, "lock_hold_ms": 8},
+    {"seed": -1315880869741164410, "random_value": 0.8459629931947904, "random_fail": false, "delay_ms": 9, "lock_hold_ms": 10},
+    {"seed": -4756205265739506399, "random_value": 0.4186675209078507, "random_fail": false, "delay_ms": 3, "lock_hold_ms": 1},
+    {"seed": 1820053272856643935, "random_value": 0.8422137868984789, "random_fail": false, "delay_ms": 2, "lock_hold_ms": 3},
+    {"seed": 7074672794433475159, "random_value": 0.6609103154644002, "random_fail": false, "delay_ms": 6, "lock_hold_ms": 2},
+    {"seed": -7891030954873307450, "random_value": 0.8607828885914478, "random_fail": false, "delay_ms": 5, "lock_hold_ms": 9},
+    {"seed": -8188903105225613446, "random_value": 0.29655791976697166, "random_fail": false, "delay_ms": 5, "lock_hold_ms": 4},
+    {"seed": 1578538058516519311, "random_value": 0.6668887763106145, "random_fail": false, "delay_ms": 2, "lock_hold_ms": 10},
+    {"seed": -3443722856768105462, "random_value": 0.23481938206417122, "random_fail": true, "delay_ms": 8, "lock_hold_ms": 9},
+    {"seed": 3352800980783510533, "random_value": 0.42415378438447027, "random_fail": false, "delay_ms": 4, "lock_hold_ms": 8}
+  ]
+}
