@@ -1,0 +1,212 @@
+[
+  {
+    "id": "rpt-0007",
+    "seq": 1,
+    "correction_id": "corr-0006",
+    "at": "2026-12-07T11:00:00+08:00",
+    "user_id": "u-1001",
+    "preference_key": "feed.topic",
+    "root_preference_id": "pref:u-1001:feed.topic",
+    "old_value": "golang",
+    "new_value": "rust",
+    "total_affected": 9,
+    "counts": {
+      "pending_recompute": 1,
+      "retained_history": 2,
+      "skipped_locked": 1,
+      "unchanged": 2,
+      "updated": 3
+    },
+    "entries": [
+      {
+        "object_id": "pref:u-1001:feed.topic",
+        "kind": "preference",
+        "label": "用户偏好 feed.topic=rust（v2，已纠正）",
+        "depth": 0,
+        "graph_path": [
+          "pref:u-1001:feed.topic"
+        ],
+        "old_content": "feed.topic=golang · 偏好版本 v1",
+        "new_content": "feed.topic=rust · 偏好版本 v2",
+        "old_version": 1,
+        "new_version": 2,
+        "decision": "updated",
+        "reason": "纠正版本已写入偏好根节点"
+      },
+      {
+        "object_id": "rec:u-1001:articles",
+        "kind": "recommendation",
+        "label": "文章推荐",
+        "depth": 1,
+        "graph_path": [
+          "pref:u-1001:feed.topic",
+          "rec:u-1001:articles"
+        ],
+        "old_content": "【文章推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 1.24 新特性速览：range over int 与标准库增强\n2. 用 net/http 构建可测试的服务\n3. sync 与 atomic 的正确用法\n",
+        "new_content": "【文章推荐】feed.topic=rust（Rust 语言）· 偏好版本 v2\n1. Rust 所有权模型图解：move 与 borrow\n2. 用 Trait 抽象替代继承\n3. tokio 与标准库 async 运行时对比\n",
+        "old_version": 1,
+        "new_version": 2,
+        "decision": "updated",
+        "reason": "未锁定对象已按纠正后偏好更新"
+      },
+      {
+        "object_id": "rec:u-1001:videos",
+        "kind": "recommendation",
+        "label": "视频推荐",
+        "depth": 1,
+        "graph_path": [
+          "pref:u-1001:feed.topic",
+          "rec:u-1001:videos"
+        ],
+        "old_content": "【视频推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 并发模式实战：channel 与 worker pool\n2. 标准库 html/template 渲染入门\n",
+        "old_version": 1,
+        "decision": "pending_recompute",
+        "reason": "异常项已保留到待重算列表 pq-0008（第 1 次执行失败）",
+        "error": "模拟异常：视频目录上游对 rust 主题返回 503"
+      },
+      {
+        "object_id": "summary:u-1001:weekly",
+        "kind": "summary",
+        "label": "每周偏好摘要（缓存源）",
+        "depth": 1,
+        "graph_path": [
+          "pref:u-1001:feed.topic",
+          "summary:u-1001:weekly"
+        ],
+        "old_content": "【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏好版本 v1\n本周要点：\n  1. 泛型与类型参数实践\n  2. net/http 路由与中间件\n  3. context 取消与超时传播\n摘要正文：本周围绕 Go 语言 方向整理 12 条资料，优先展示与「golang」相关的更新。",
+        "new_content": "【每周偏好摘要】用户 u-1001 · 主题：feed.topic=rust（Rust 语言）· 偏好版本 v2\n本周要点：\n  1. 所有权与借用检查\n  2. Trait 与泛型设计\n  3. async 运行时与 Pin\n摘要正文：本周围绕 Rust 语言 方向整理 12 条资料，优先展示与「rust」相关的更新。",
+        "candidate_note": "候选新值（未应用，因租约有效）",
+        "old_version": 1,
+        "new_version": 2,
+        "decision": "skipped_locked",
+        "reason": "有效资源租约（owner=review-bot，到期=2026-12-07T13:00:00+08:00），锁定结果保留旧值；差异范围仅作候选核对",
+        "lock": {
+          "lock_id": "lock-summary-weekly",
+          "object_id": "summary:u-1001:weekly",
+          "owner": "review-bot",
+          "status": "active",
+          "acquired_at": "2026-12-07T09:00:00+08:00",
+          "expires_at": "2026-12-07T13:00:00+08:00",
+          "active": true
+        }
+      },
+      {
+        "object_id": "cache:u-1001:rec-articles",
+        "kind": "cache",
+        "label": "文章推荐缓存条目",
+        "depth": 2,
+        "graph_path": [
+          "pref:u-1001:feed.topic",
+          "rec:u-1001:articles",
+          "cache:u-1001:rec-articles"
+        ],
+        "old_content": "【文章推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 1.24 新特性速览：range over int 与标准库增强\n2. 用 net/http 构建可测试的服务\n3. sync 与 atomic 的正确用法\n",
+        "new_content": "【文章推荐】feed.topic=rust（Rust 语言）· 偏好版本 v2\n1. Rust 所有权模型图解：move 与 borrow\n2. 用 Trait 抽象替代继承\n3. tokio 与标准库 async 运行时对比\n",
+        "old_version": 1,
+        "new_version": 2,
+        "decision": "updated",
+        "reason": "未锁定对象已按纠正后偏好更新",
+        "lock": {
+          "lock_id": "lock-cache-articles",
+          "object_id": "cache:u-1001:rec-articles",
+          "owner": "ops-migration",
+          "status": "expired",
+          "acquired_at": "2026-12-07T09:00:00+08:00",
+          "expires_at": "2026-12-07T09:30:00+08:00",
+          "active": false
+        }
+      },
+      {
+        "object_id": "cache:u-1001:rec-videos",
+        "kind": "cache",
+        "label": "视频推荐缓存条目",
+        "depth": 2,
+        "graph_path": [
+          "pref:u-1001:feed.topic",
+          "rec:u-1001:videos",
+          "cache:u-1001:rec-videos"
+        ],
+        "old_content": "【视频推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 并发模式实战：channel 与 worker pool\n2. 标准库 html/template 渲染入门\n",
+        "new_content": "【视频推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 并发模式实战：channel 与 worker pool\n2. 标准库 html/template 渲染入门\n",
+        "old_version": 1,
+        "new_version": 1,
+        "decision": "unchanged",
+        "reason": "重算结果与当前内容一致"
+      },
+      {
+        "object_id": "cache:u-1001:summary-weekly",
+        "kind": "cache",
+        "label": "摘要缓存条目",
+        "depth": 2,
+        "graph_path": [
+          "pref:u-1001:feed.topic",
+          "summary:u-1001:weekly",
+          "cache:u-1001:summary-weekly"
+        ],
+        "old_content": "【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏好版本 v1\n本周要点：\n  1. 泛型与类型参数实践\n  2. net/http 路由与中间件\n  3. context 取消与超时传播\n摘要正文：本周围绕 Go 语言 方向整理 12 条资料，优先展示与「golang」相关的更新。",
+        "new_content": "【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏好版本 v1\n本周要点：\n  1. 泛型与类型参数实践\n  2. net/http 路由与中间件\n  3. context 取消与超时传播\n摘要正文：本周围绕 Go 语言 方向整理 12 条资料，优先展示与「golang」相关的更新。",
+        "old_version": 1,
+        "new_version": 1,
+        "decision": "unchanged",
+        "reason": "重算结果与当前内容一致"
+      },
+      {
+        "object_id": "digest:u-1001:w48",
+        "kind": "digest",
+        "label": "2026-W48 个性化摘要包（已发送）",
+        "depth": 3,
+        "graph_path": [
+          "pref:u-1001:feed.topic",
+          "rec:u-1001:articles",
+          "cache:u-1001:rec-articles",
+          "digest:u-1001:w48"
+        ],
+        "old_content": "【第 2026-W48 周个性化摘要包 · 已发送固化】\n偏好：feed.topic=golang（偏好版本 v1）\n\n===== 摘要缓存 =====\n【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏好版本 v1\n本周要点：\n  1. 泛型与类型参数实践\n  2. net/http 路由与中间件\n  3. context 取消与超时传播\n摘要正文：本周围绕 Go 语言 方向整理 12 条资料，优先展示与「golang」相关的更新。\n===== 文章推荐缓存 =====\n【文章推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 1.24 新特性速览：range over int 与标准库增强\n2. 用 net/http 构建可测试的服务\n3. sync 与 atomic 的正确用法\n\n===== 视频推荐缓存 =====\n【视频推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 并发模式实战：channel 与 worker pool\n2. 标准库 html/template 渲染入门\n",
+        "new_content": "【第 2026-W48 周个性化摘要包 · 已发送固化】\n偏好：feed.topic=golang（偏好版本 v1）\n\n===== 摘要缓存 =====\n【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏好版本 v1\n本周要点：\n  1. 泛型与类型参数实践\n  2. net/http 路由与中间件\n  3. context 取消与超时传播\n摘要正文：本周围绕 Go 语言 方向整理 12 条资料，优先展示与「golang」相关的更新。\n===== 文章推荐缓存 =====\n【文章推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 1.24 新特性速览：range over int 与标准库增强\n2. 用 net/http 构建可测试的服务\n3. sync 与 atomic 的正确用法\n\n===== 视频推荐缓存 =====\n【视频推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 并发模式实战：channel 与 worker pool\n2. 标准库 html/template 渲染入门\n",
+        "old_version": 1,
+        "new_version": 1,
+        "decision": "retained_history",
+        "reason": "已发送/已固化结果保留历史，不随偏好纠正自动改写"
+      },
+      {
+        "object_id": "delivery:u-1001:w48",
+        "kind": "delivery",
+        "label": "2026-W48 投递回执",
+        "depth": 4,
+        "graph_path": [
+          "pref:u-1001:feed.topic",
+          "rec:u-1001:articles",
+          "cache:u-1001:rec-articles",
+          "digest:u-1001:w48",
+          "delivery:u-1001:w48"
+        ],
+        "old_content": "【投递回执】delivery:u-1001:w48 已于 2026-12-07T09:00:00+08:00 向用户 u-1001 投递第 2026-W48 周摘要包 digest:u-1001:w48；包内引用 3 个缓存对象，发送结果已写入历史，后续偏好纠正不再改写本记录。",
+        "new_content": "【投递回执】delivery:u-1001:w48 已于 2026-12-07T09:00:00+08:00 向用户 u-1001 投递第 2026-W48 周摘要包 digest:u-1001:w48；包内引用 3 个缓存对象，发送结果已写入历史，后续偏好纠正不再改写本记录。",
+        "old_version": 1,
+        "new_version": 1,
+        "decision": "retained_history",
+        "reason": "已发送/已固化结果保留历史，不随偏好纠正自动改写"
+      }
+    ],
+    "lease_checks": [
+      {
+        "lock_id": "lock-summary-weekly",
+        "object_id": "summary:u-1001:weekly",
+        "owner": "review-bot",
+        "status": "active",
+        "acquired_at": "2026-12-07T09:00:00+08:00",
+        "expires_at": "2026-12-07T13:00:00+08:00",
+        "active": true
+      },
+      {
+        "lock_id": "lock-cache-articles",
+        "object_id": "cache:u-1001:rec-articles",
+        "owner": "ops-migration",
+        "status": "expired",
+        "acquired_at": "2026-12-07T09:00:00+08:00",
+        "expires_at": "2026-12-07T09:30:00+08:00",
+        "active": false
+      }
+    ]
+  }
+]

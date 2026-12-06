@@ -1,0 +1,59 @@
+[
+  {
+    "id": "rb-0005",
+    "correction_id": "corr-0006",
+    "seq": 1,
+    "created_at": "2026-12-07T11:00:00+08:00",
+    "executed_at": "2026-12-07T11:00:00+08:00",
+    "preference_key": "feed.topic",
+    "preference_version": 1,
+    "preference_value": "golang",
+    "object_snapshots": {
+      "cache:u-1001:rec-articles": {
+        "content": "【文章推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 1.24 新特性速览：range over int 与标准库增强\n2. 用 net/http 构建可测试的服务\n3. sync 与 atomic 的正确用法\n",
+        "content_version": 1,
+        "status": "locked"
+      },
+      "cache:u-1001:rec-videos": {
+        "content": "【视频推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 并发模式实战：channel 与 worker pool\n2. 标准库 html/template 渲染入门\n",
+        "content_version": 1,
+        "status": "active"
+      },
+      "cache:u-1001:summary-weekly": {
+        "content": "【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏好版本 v1\n本周要点：\n  1. 泛型与类型参数实践\n  2. net/http 路由与中间件\n  3. context 取消与超时传播\n摘要正文：本周围绕 Go 语言 方向整理 12 条资料，优先展示与「golang」相关的更新。",
+        "content_version": 1,
+        "status": "active"
+      },
+      "delivery:u-1001:w48": {
+        "content": "【投递回执】delivery:u-1001:w48 已于 2026-12-07T09:00:00+08:00 向用户 u-1001 投递第 2026-W48 周摘要包 digest:u-1001:w48；包内引用 3 个缓存对象，发送结果已写入历史，后续偏好纠正不再改写本记录。",
+        "content_version": 1,
+        "status": "sent"
+      },
+      "digest:u-1001:w48": {
+        "content": "【第 2026-W48 周个性化摘要包 · 已发送固化】\n偏好：feed.topic=golang（偏好版本 v1）\n\n===== 摘要缓存 =====\n【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏好版本 v1\n本周要点：\n  1. 泛型与类型参数实践\n  2. net/http 路由与中间件\n  3. context 取消与超时传播\n摘要正文：本周围绕 Go 语言 方向整理 12 条资料，优先展示与「golang」相关的更新。\n===== 文章推荐缓存 =====\n【文章推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 1.24 新特性速览：range over int 与标准库增强\n2. 用 net/http 构建可测试的服务\n3. sync 与 atomic 的正确用法\n\n===== 视频推荐缓存 =====\n【视频推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 并发模式实战：channel 与 worker pool\n2. 标准库 html/template 渲染入门\n",
+        "content_version": 1,
+        "status": "sent"
+      },
+      "pref:u-1001:feed.topic": {
+        "content": "feed.topic=golang · 偏好版本 v1",
+        "content_version": 1,
+        "status": "active"
+      },
+      "rec:u-1001:articles": {
+        "content": "【文章推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 1.24 新特性速览：range over int 与标准库增强\n2. 用 net/http 构建可测试的服务\n3. sync 与 atomic 的正确用法\n",
+        "content_version": 1,
+        "status": "active"
+      },
+      "rec:u-1001:videos": {
+        "content": "【视频推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 并发模式实战：channel 与 worker pool\n2. 标准库 html/template 渲染入门\n",
+        "content_version": 1,
+        "status": "active"
+      },
+      "summary:u-1001:weekly": {
+        "content": "【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏好版本 v1\n本周要点：\n  1. 泛型与类型参数实践\n  2. net/http 路由与中间件\n  3. context 取消与超时传播\n摘要正文：本周围绕 Go 语言 方向整理 12 条资料，优先展示与「golang」相关的更新。",
+        "content_version": 1,
+        "status": "locked"
+      }
+    }
+  }
+]

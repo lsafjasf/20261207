@@ -1,0 +1,31 @@
+[
+  {
+    "id": "pq-0008",
+    "object_id": "rec:u-1001:videos",
+    "preference_key": "feed.topic",
+    "graph_path": [
+      "pref:u-1001:feed.topic",
+      "rec:u-1001:videos"
+    ],
+    "reason": "偏好纠正后重算失败",
+    "attempts": 2,
+    "status": "resolved",
+    "created_at": "2026-12-07T11:00:00+08:00",
+    "updated_at": "2026-12-07T11:00:00+08:00",
+    "executions": [
+      {
+        "attempt": 1,
+        "at": "2026-12-07T11:00:00+08:00",
+        "ok": false,
+        "error": "模拟异常：视频目录上游对 rust 主题返回 503"
+      },
+      {
+        "attempt": 2,
+        "at": "2026-12-07T11:00:00+08:00",
+        "ok": true,
+        "output_version": 2,
+        "content_preview": "【视频推荐】feed.topic=rust（Rust 语言）· 偏好版本 v2\n1. Rust 借用检查器实战排错\n2. 从零写一个 Rust CLI 工具\n"
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+# Go build artifacts
+/pref-server
+/demo
+/bin/
+*.test
+
+# Go coverage
+coverage.out
+coverage.html

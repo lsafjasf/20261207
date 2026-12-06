@@ -1,0 +1,257 @@
+{
+  "generated_at": "2026-12-07T03:20:16.819621822+08:00",
+  "data_dir": "data",
+  "base_time": "2026-12-07T09:00:00+08:00",
+  "checks": [
+    {
+      "name": "场景包含 9 个引用图节点",
+      "ok": true,
+      "detail": "nodes=9"
+    },
+    {
+      "name": "场景包含 11 条引用边",
+      "ok": true,
+      "detail": "edges=11"
+    },
+    {
+      "name": "纠正版本记录 v1→v2 且旧值 golang 保留",
+      "ok": true,
+      "detail": "corr-0006 golang(1)-\u003erust(2)"
+    },
+    {
+      "name": "回退点记录旧偏好值与 9 个对象快照",
+      "ok": true,
+      "detail": "rb-0005 snapshots=9"
+    },
+    {
+      "name": "锁定摘要决策=skipped_locked（不自动改写）",
+      "ok": true,
+      "detail": "有效资源租约（owner=review-bot，到期=2026-12-07T13:00:00+08:00），锁定结果保留旧值；差异范围仅作候选核对"
+    },
+    {
+      "name": "锁定摘要租约有效且归属 review-bot",
+      "ok": true,
+      "detail": "lock=lock-summary-weekly owner=review-bot active=true status=active"
+    },
+    {
+      "name": "锁定摘要内容仍为旧偏好 golang/v1",
+      "ok": true,
+      "detail": "【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏好版本 v1\n本周要…"
+    },
+    {
+      "name": "locks.json 锁定结果快照保留旧值",
+      "ok": true,
+      "detail": "lock-summary-weekly"
+    },
+    {
+      "name": "30 分钟短租约已过期（active=false, status=expired）",
+      "ok": true,
+      "detail": "lock=lock-cache-articles owner=ops-migration active=false status=expired"
+    },
+    {
+      "name": "过期租约不阻断：文章缓存更新为 rust/v2",
+      "ok": true,
+      "detail": "【文章推荐】feed.topic=rust（Rust 语言）· 偏好版本 v2\n1. Rust 所有权模型图解：move…"
+    },
+    {
+      "name": "未锁定文章推荐决策=updated 且内容切换到 rust",
+      "ok": true,
+      "detail": "未锁定对象已按纠正后偏好更新"
+    },
+    {
+      "name": "视频推荐重算异常 → 决策=pending_recompute",
+      "ok": true,
+      "detail": "模拟异常：视频目录上游对 rust 主题返回 503"
+    },
+    {
+      "name": "待重算列表保留异常项与 1 次失败执行",
+      "ok": true,
+      "detail": "pq-0008 attempts=1"
+    },
+    {
+      "name": "异常对象保留最后一次旧内容（golang）",
+      "ok": true,
+      "detail": "【视频推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 并发模式…"
+    },
+    {
+      "name": "锁定摘要的缓存镜像核对为 unchanged（跟随旧锁定值）",
+      "ok": true,
+      "detail": "重算结果与当前内容一致"
+    },
+    {
+      "name": "已发送摘要包与投递记录=retained_history",
+      "ok": true
+    },
+    {
+      "name": "已发送结果内容冻结在旧偏好 golang",
+      "ok": true,
+      "detail": "【第 2026-W48 周个性化摘要包 · 已发送固化】\n偏好：feed.topic=golang（…"
+    },
+    {
+      "name": "history 中 sent_result 快照保留旧偏好",
+      "ok": true,
+      "detail": "evt-0001"
+    },
+    {
+      "name": "报告差异范围包含 2 条资源租约核对",
+      "ok": true,
+      "detail": "lease_checks=2"
+    },
+    {
+      "name": "重试执行成功",
+      "ok": true
+    },
+    {
+      "name": "待重算项保留两次执行（首次失败、二次成功）",
+      "ok": true,
+      "detail": "attempts=2 status=resolved"
+    },
+    {
+      "name": "重试级联刷新视频缓存",
+      "ok": true,
+      "detail": "[rec:u-1001:videos cache:u-1001:rec-videos]"
+    },
+    {
+      "name": "视频推荐最终更新为 rust/v2",
+      "ok": true,
+      "detail": "【视频推荐】feed.topic=rust（Rust 语言）· 偏好版本 v2\n1. Rust 借用检查器实战排错\n2.…"
+    },
+    {
+      "name": "视频缓存级联更新为 rust",
+      "ok": true,
+      "detail": "【视频推荐】feed.topic=rust（Rust 语言）· 偏好版本 v2\n1. Rust 借用检查器实战排错\n2.…"
+    },
+    {
+      "name": "JSON 记录文件存在: graph.json",
+      "ok": true
+    },
+    {
+      "name": "JSON 记录文件存在: objects.json",
+      "ok": true
+    },
+    {
+      "name": "JSON 记录文件存在: preferences.json",
+      "ok": true
+    },
+    {
+      "name": "JSON 记录文件存在: corrections.json",
+      "ok": true
+    },
+    {
+      "name": "JSON 记录文件存在: locks.json",
+      "ok": true
+    },
+    {
+      "name": "JSON 记录文件存在: rollback_points.json",
+      "ok": true
+    },
+    {
+      "name": "JSON 记录文件存在: history.json",
+      "ok": true
+    },
+    {
+      "name": "JSON 记录文件存在: pending_recompute.json",
+      "ok": true
+    },
+    {
+      "name": "JSON 记录文件存在: reconcile_reports.json",
+      "ok": true
+    },
+    {
+      "name": "重新打开 JSON 存储后全部记录与执行历史完整",
+      "ok": true,
+      "detail": "corrections/locks/rollbacks/pending/history/reports"
+    },
+    {
+      "name": "回退结果恢复旧偏好 golang/v1",
+      "ok": true,
+      "detail": "restored=9"
+    },
+    {
+      "name": "回退后未锁定文章推荐恢复 golang",
+      "ok": true,
+      "detail": "【文章推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 1.24…"
+    },
+    {
+      "name": "回退后偏好根恢复 golang/v1",
+      "ok": true,
+      "detail": "feed.topic=golang · 偏好版本 v1"
+    },
+    {
+      "name": "锁定摘要在纠正与回退全程保持旧值",
+      "ok": true,
+      "detail": "【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏…"
+    },
+    {
+      "name": "rollback_points.json 持久保留旧值与执行时间",
+      "ok": true,
+      "detail": "rollback_points.json"
+    }
+  ],
+  "failed": 0,
+  "reconcile_counts": {
+    "pending_recompute": 1,
+    "retained_history": 2,
+    "skipped_locked": 1,
+    "unchanged": 2,
+    "updated": 3
+  },
+  "json_files": [
+    "corrections.json",
+    "graph.json",
+    "history.json",
+    "locks.json",
+    "objects.json",
+    "pending_recompute.json",
+    "preferences.json",
+    "reconcile_reports.json",
+    "rollback_points.json"
+  ],
+  "final_objects": {
+    "cache:u-1001:rec-articles": {
+      "content_version": 1,
+      "preview": "【文章推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 1.24 新特性速览：range over in…",
+      "status": "locked"
+    },
+    "cache:u-1001:rec-videos": {
+      "content_version": 1,
+      "preview": "【视频推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 并发模式实战：channel 与 worker …",
+      "status": "active"
+    },
+    "cache:u-1001:summary-weekly": {
+      "content_version": 1,
+      "preview": "【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏好版本 v1\n本周要点：\n  1. 泛型…",
+      "status": "active"
+    },
+    "delivery:u-1001:w48": {
+      "content_version": 1,
+      "preview": "【投递回执】delivery:u-1001:w48 已于 2026-12-07T09:00:00+08:00 向用户 u-1001 投递第 …",
+      "status": "sent"
+    },
+    "digest:u-1001:w48": {
+      "content_version": 1,
+      "preview": "【第 2026-W48 周个性化摘要包 · 已发送固化】\n偏好：feed.topic=golang（偏好版本 v1）\n\n===== 摘要缓存…",
+      "status": "sent"
+    },
+    "pref:u-1001:feed.topic": {
+      "content_version": 1,
+      "preview": "feed.topic=golang · 偏好版本 v1",
+      "status": "active"
+    },
+    "rec:u-1001:articles": {
+      "content_version": 1,
+      "preview": "【文章推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 1.24 新特性速览：range over in…",
+      "status": "active"
+    },
+    "rec:u-1001:videos": {
+      "content_version": 1,
+      "preview": "【视频推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 并发模式实战：channel 与 worker …",
+      "status": "active"
+    },
+    "summary:u-1001:weekly": {
+      "content_version": 1,
+      "preview": "【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏好版本 v1\n本周要点：\n  1. 泛型…",
+      "status": "locked"
+    }
+  }
+}

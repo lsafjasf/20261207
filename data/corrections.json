@@ -1,0 +1,17 @@
+[
+  {
+    "id": "corr-0006",
+    "seq": 1,
+    "user_id": "u-1001",
+    "preference_key": "feed.topic",
+    "from_version": 1,
+    "to_version": 2,
+    "old_value": "golang",
+    "new_value": "rust",
+    "reason": "用户反馈：不再关注 Go，希望改为关注 Rust 系统编程",
+    "operator": "u-1001",
+    "created_at": "2026-12-07T11:00:00+08:00",
+    "rollback_point_id": "rb-0005",
+    "report_id": "rpt-0007"
+  }
+]

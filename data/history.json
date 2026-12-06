@@ -1,0 +1,130 @@
+[
+  {
+    "id": "evt-0001",
+    "seq": 1,
+    "at": "2026-12-07T09:00:00+08:00",
+    "type": "sent_result",
+    "object_id": "delivery:u-1001:w48",
+    "summary": "第 2026-W48 周摘要包已发送（基于旧偏好 golang v1）",
+    "payload": {
+      "bundled": {
+        "cache:u-1001:rec-articles": {
+          "content_version": 1,
+          "fingerprint": "e0c10a7571d4",
+          "preview": "【文章推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 1.24 新特性速览：range over int 与标准库增强\n2…"
+        },
+        "cache:u-1001:rec-videos": {
+          "content_version": 1,
+          "fingerprint": "b62bc38d7821",
+          "preview": "【视频推荐】feed.topic=golang（Go 语言）· 偏好版本 v1\n1. Go 并发模式实战：channel 与 worker pool\n2. 标准…"
+        },
+        "cache:u-1001:summary-weekly": {
+          "content_version": 1,
+          "fingerprint": "e1ece0c6cc5c",
+          "preview": "【每周偏好摘要】用户 u-1001 · 主题：feed.topic=golang（Go 语言）· 偏好版本 v1\n本周要点：\n  1. 泛型与类型参数实践\n  …"
+        }
+      },
+      "delivery_id": "delivery:u-1001:w48",
+      "digest_id": "digest:u-1001:w48",
+      "preference_key": "feed.topic",
+      "preference_value": "golang",
+      "preference_version": 1,
+      "user_id": "u-1001",
+      "week": "2026-W48"
+    }
+  },
+  {
+    "id": "evt-0002",
+    "seq": 2,
+    "at": "2026-12-07T09:00:00+08:00",
+    "type": "lock_acquired",
+    "object_id": "summary:u-1001:weekly",
+    "summary": "资源租约 lock-summary-weekly 由 review-bot 获取，锁定旧摘要值",
+    "payload": {
+      "expires_at": "2026-12-07T13:00:00+08:00",
+      "lock_id": "lock-summary-weekly"
+    }
+  },
+  {
+    "id": "evt-0003",
+    "seq": 3,
+    "at": "2026-12-07T09:00:00+08:00",
+    "type": "lock_acquired",
+    "object_id": "cache:u-1001:rec-articles",
+    "summary": "资源租约 lock-cache-articles 由 ops-migration 获取",
+    "payload": {
+      "expires_at": "2026-12-07T09:30:00+08:00",
+      "lock_id": "lock-cache-articles"
+    }
+  },
+  {
+    "id": "evt-0004",
+    "seq": 4,
+    "at": "2026-12-07T09:00:00+08:00",
+    "type": "scenario_seeded",
+    "object_id": "pref:u-1001:feed.topic",
+    "summary": "本地 mock 场景已就绪：旧偏好 golang v1，9 个图节点、11 条引用边"
+  },
+  {
+    "id": "evt-0009",
+    "seq": 5,
+    "at": "2026-12-07T11:00:00+08:00",
+    "type": "preference_corrected",
+    "object_id": "pref:u-1001:feed.topic",
+    "summary": "偏好 feed.topic 由 \"golang\"(v1) 纠正为 \"rust\"(v2)；影响对象 9 个",
+    "payload": {
+      "correction_id": "corr-0006",
+      "counts": {
+        "pending_recompute": 1,
+        "retained_history": 2,
+        "skipped_locked": 1,
+        "unchanged": 2,
+        "updated": 3
+      },
+      "from_version": 1,
+      "new_value": "rust",
+      "old_value": "golang",
+      "report_id": "rpt-0007",
+      "rollback_point_id": "rb-0005",
+      "to_version": 2
+    }
+  },
+  {
+    "id": "evt-0010",
+    "seq": 6,
+    "at": "2026-12-07T11:00:00+08:00",
+    "type": "recompute_retry_succeeded",
+    "object_id": "rec:u-1001:videos",
+    "summary": "待重算项 pq-0008 第 2 次执行成功，更新对象 [rec:u-1001:videos cache:u-1001:rec-videos]",
+    "payload": {
+      "attempts": 2,
+      "pending_id": "pq-0008",
+      "updated_objects": [
+        "rec:u-1001:videos",
+        "cache:u-1001:rec-videos"
+      ]
+    }
+  },
+  {
+    "id": "evt-0011",
+    "seq": 7,
+    "at": "2026-12-07T11:00:00+08:00",
+    "type": "rollback_executed",
+    "object_id": "rb-0005",
+    "summary": "回退点 rb-0005 已恢复偏好 \"golang\"(v1) 与 9 个对象旧值",
+    "payload": {
+      "restored_objects": [
+        "cache:u-1001:rec-articles",
+        "cache:u-1001:rec-videos",
+        "cache:u-1001:summary-weekly",
+        "delivery:u-1001:w48",
+        "digest:u-1001:w48",
+        "pref:u-1001:feed.topic",
+        "rec:u-1001:articles",
+        "rec:u-1001:videos",
+        "summary:u-1001:weekly"
+      ],
+      "rollback_point_id": "rb-0005"
+    }
+  }
+]

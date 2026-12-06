@@ -1,0 +1,113 @@
+{
+  "nodes": {
+    "cache:u-1001:rec-articles": {
+      "id": "cache:u-1001:rec-articles",
+      "kind": "cache",
+      "label": "文章推荐缓存条目",
+      "builder": "cache.mirror"
+    },
+    "cache:u-1001:rec-videos": {
+      "id": "cache:u-1001:rec-videos",
+      "kind": "cache",
+      "label": "视频推荐缓存条目",
+      "builder": "cache.mirror"
+    },
+    "cache:u-1001:summary-weekly": {
+      "id": "cache:u-1001:summary-weekly",
+      "kind": "cache",
+      "label": "摘要缓存条目",
+      "builder": "cache.mirror"
+    },
+    "delivery:u-1001:w48": {
+      "id": "delivery:u-1001:w48",
+      "kind": "delivery",
+      "label": "2026-W48 投递回执"
+    },
+    "digest:u-1001:w48": {
+      "id": "digest:u-1001:w48",
+      "kind": "digest",
+      "label": "2026-W48 个性化摘要包（已发送）"
+    },
+    "pref:u-1001:feed.topic": {
+      "id": "pref:u-1001:feed.topic",
+      "kind": "preference",
+      "label": "用户偏好 feed.topic=rust（v2，已纠正）",
+      "builder": "pref"
+    },
+    "rec:u-1001:articles": {
+      "id": "rec:u-1001:articles",
+      "kind": "recommendation",
+      "label": "文章推荐",
+      "builder": "rec.articles"
+    },
+    "rec:u-1001:videos": {
+      "id": "rec:u-1001:videos",
+      "kind": "recommendation",
+      "label": "视频推荐",
+      "builder": "rec.videos"
+    },
+    "summary:u-1001:weekly": {
+      "id": "summary:u-1001:weekly",
+      "kind": "summary",
+      "label": "每周偏好摘要（缓存源）",
+      "builder": "summary.weekly"
+    }
+  },
+  "edges": [
+    {
+      "from": "summary:u-1001:weekly",
+      "to": "pref:u-1001:feed.topic",
+      "type": "derives_from"
+    },
+    {
+      "from": "rec:u-1001:articles",
+      "to": "summary:u-1001:weekly",
+      "type": "references"
+    },
+    {
+      "from": "rec:u-1001:articles",
+      "to": "pref:u-1001:feed.topic",
+      "type": "derives_from"
+    },
+    {
+      "from": "rec:u-1001:videos",
+      "to": "pref:u-1001:feed.topic",
+      "type": "derives_from"
+    },
+    {
+      "from": "cache:u-1001:summary-weekly",
+      "to": "summary:u-1001:weekly",
+      "type": "caches"
+    },
+    {
+      "from": "cache:u-1001:rec-articles",
+      "to": "rec:u-1001:articles",
+      "type": "caches"
+    },
+    {
+      "from": "cache:u-1001:rec-videos",
+      "to": "rec:u-1001:videos",
+      "type": "caches"
+    },
+    {
+      "from": "digest:u-1001:w48",
+      "to": "cache:u-1001:summary-weekly",
+      "type": "references"
+    },
+    {
+      "from": "digest:u-1001:w48",
+      "to": "cache:u-1001:rec-articles",
+      "type": "references"
+    },
+    {
+      "from": "digest:u-1001:w48",
+      "to": "cache:u-1001:rec-videos",
+      "type": "references"
+    },
+    {
+      "from": "delivery:u-1001:w48",
+      "to": "digest:u-1001:w48",
+      "type": "delivers"
+    }
+  ]
+}
