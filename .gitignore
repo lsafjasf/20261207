@@ -1,0 +1,8 @@
+/data/
+/data-demo/
+/redaction-gateway
+/redaction-demo
+/sensitive.png
+*.test
+*.out
+.DS_Store
