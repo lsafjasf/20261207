@@ -1,0 +1,67 @@
+[
+  {
+    "id": "C-1900",
+    "hash": "22aa33bb",
+    "release_version": "v1.9.0",
+    "type": "feat",
+    "message": "feat(pay): 回调接入新签名校验",
+    "author": "沈括",
+    "committed_at": "2026-11-18T15:30:00+08:00",
+    "linked_incident_id": "INC-1001",
+    "linked_rollback_id": "RB-1001"
+  },
+  {
+    "id": "C-1901",
+    "hash": "9f8e7d6c",
+    "release_version": "v1.9.0",
+    "type": "fix",
+    "dedup_key": "fix-pay-callback-idempotent",
+    "message": "fix(pay): 回调按支付单号幂等去重，修复重复入账",
+    "author": "沈括",
+    "committed_at": "2026-11-19T02:10:00+08:00",
+    "linked_incident_id": "INC-1001"
+  },
+  {
+    "id": "C-2400",
+    "hash": "11aa22bb",
+    "release_version": "v2.4.0",
+    "type": "refactor",
+    "message": "refactor(notify): 短信重试队列改为批量调度",
+    "author": "林澈",
+    "committed_at": "2026-12-02T14:20:00+08:00",
+    "linked_incident_id": "INC-2041",
+    "linked_rollback_id": "RB-2041"
+  },
+  {
+    "id": "C-2401",
+    "hash": "33cc44dd",
+    "release_version": "v2.4.0",
+    "type": "fix",
+    "dedup_key": "fix-notify-retry-loss",
+    "message": "fix(notify): 重试任务按消息幂等键去重，修复通道重试丢失",
+    "author": "林澈",
+    "committed_at": "2026-12-04T11:05:00+08:00",
+    "linked_incident_id": "INC-2041"
+  },
+  {
+    "id": "C-2402",
+    "hash": "55ee66ff",
+    "release_version": "v2.4.0",
+    "type": "feat",
+    "dedup_key": "feat-export-csv-stream",
+    "message": "feat(report): 导出接口支持 CSV 流式写入",
+    "author": "周岚",
+    "committed_at": "2026-12-03T16:40:00+08:00",
+    "linked_incident_id": "INC-2042"
+  },
+  {
+    "id": "C-2403",
+    "hash": "77gg88hh",
+    "release_version": "v2.4.0",
+    "type": "fix",
+    "dedup_key": "fix-auth-token-singleflight",
+    "message": "fix(auth): 令牌刷新并发请求改为单飞",
+    "author": "陈墨",
+    "committed_at": "2026-12-05T10:12:00+08:00"
+  }
+]

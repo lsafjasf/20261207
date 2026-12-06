@@ -1,0 +1,35 @@
+[
+  {
+    "id": "RB-1001",
+    "release_version": "v1.9.0",
+    "incident_id": "INC-1001",
+    "rolled_back_commit_id": "C-1900",
+    "reason": "新签名校验改造引发支付回调重复入账，先回滚恢复旧链路。",
+    "status": "revoked",
+    "created_at": "2026-11-18T22:05:00+08:00",
+    "applied_at": "2026-11-18T22:20:00+08:00",
+    "revoked_at": "2026-11-19T03:00:00+08:00",
+    "revoke_reason": "C-1901 幂等修复验证通过，撤销回滚并重新上线新签名链路。",
+    "timeline": [
+      {"at": "2026-11-18T22:05:00+08:00", "action": "created", "actor": "林澈", "detail": "创建回滚记录"},
+      {"at": "2026-11-18T22:20:00+08:00", "action": "applied", "actor": "发布平台", "detail": "C-1900 已从 v1.9.0 构建移除"},
+      {"at": "2026-11-19T03:00:00+08:00", "action": "revoked", "actor": "沈括", "detail": "修复验证通过，回滚撤销"}
+    ]
+  },
+  {
+    "id": "RB-2041",
+    "release_version": "v2.4.0",
+    "incident_id": "INC-2041",
+    "rolled_back_commit_id": "C-2400",
+    "reason": "批量调度改造引发短信延迟与重试丢失，先回滚队列改造。",
+    "status": "active",
+    "created_at": "2026-12-02T20:00:00+08:00",
+    "applied_at": "2026-12-02T20:15:00+08:00",
+    "revoked_at": "",
+    "revoke_reason": "",
+    "timeline": [
+      {"at": "2026-12-02T20:00:00+08:00", "action": "created", "actor": "林澈", "detail": "创建回滚记录 RB-2041"},
+      {"at": "2026-12-02T20:15:00+08:00", "action": "applied", "actor": "发布平台", "detail": "C-2400 已从 v2.4.0 候选构建回退"}
+    ]
+  }
+]

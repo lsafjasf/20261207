@@ -1,0 +1,57 @@
+[
+  {
+    "id": "INC-1001",
+    "release_version": "v1.9.0",
+    "title": "支付回调重复入账",
+    "summary": "第三方支付通道重试导致同一笔回调被入账两次。",
+    "severity": "critical",
+    "status": "resolved",
+    "opened_at": "2026-11-18T21:10:00+08:00",
+    "resolved_at": "2026-11-19T02:30:00+08:00",
+    "announced_release": "v1.9.0",
+    "related_commit_ids": ["C-1900", "C-1901"],
+    "rollback_id": "RB-1001",
+    "timeline": [
+      {"at": "2026-11-18T21:10:00+08:00", "action": "opened", "actor": "monitor", "detail": "对账发现 17 笔重复入账"},
+      {"at": "2026-11-18T22:05:00+08:00", "action": "rollback", "actor": "沈括", "detail": "回滚签名校验改造 C-1900"},
+      {"at": "2026-11-19T02:10:00+08:00", "action": "fix", "actor": "沈括", "detail": "C-1901 增加支付单号幂等"},
+      {"at": "2026-11-19T02:30:00+08:00", "action": "resolved", "actor": "沈括", "detail": "重复入账已冲正，监控恢复"}
+    ]
+  },
+  {
+    "id": "INC-2041",
+    "release_version": "v2.4.0",
+    "title": "短信通知批量延迟与重试丢失",
+    "summary": "重试队列改为批量调度后消费延迟，且幂等键缺失导致部分重试消息被丢弃。",
+    "severity": "major",
+    "status": "resolved",
+    "opened_at": "2026-12-02T18:02:00+08:00",
+    "resolved_at": "2026-12-04T15:00:00+08:00",
+    "announced_release": "",
+    "related_commit_ids": ["C-2400", "C-2401"],
+    "rollback_id": "RB-2041",
+    "timeline": [
+      {"at": "2026-12-02T18:02:00+08:00", "action": "opened", "actor": "monitor", "detail": "短信送达延迟告警，积压 1.2 万条"},
+      {"at": "2026-12-02T20:00:00+08:00", "action": "rollback", "actor": "林澈", "detail": "RB-2041 回滚批量调度改造 C-2400"},
+      {"at": "2026-12-04T11:05:00+08:00", "action": "fix", "actor": "林澈", "detail": "C-2401 按消息幂等键去重"},
+      {"at": "2026-12-04T15:00:00+08:00", "action": "resolved", "actor": "林澈", "detail": "积压清空，重试丢失率归零"}
+    ]
+  },
+  {
+    "id": "INC-2042",
+    "release_version": "v2.4.0",
+    "title": "报表导出 50 万行时内存峰值",
+    "summary": "整表加载到内存拼装 CSV，大导出触发内存峰值与 GC 抖动。",
+    "severity": "minor",
+    "status": "resolved",
+    "opened_at": "2026-12-03T19:20:00+08:00",
+    "resolved_at": "2026-12-05T09:00:00+08:00",
+    "announced_release": "",
+    "related_commit_ids": ["C-2402"],
+    "rollback_id": "",
+    "timeline": [
+      {"at": "2026-12-03T19:20:00+08:00", "action": "opened", "actor": "值班", "detail": "50 万行导出内存峰值 2.8GB"},
+      {"at": "2026-12-05T09:00:00+08:00", "action": "resolved", "actor": "周岚", "detail": "C-2402 改为流式写入，峰值降至 0.8GB"}
+    ]
+  }
+]

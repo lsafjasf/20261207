@@ -1,0 +1,46 @@
+{
+  "source": "local-mock/conflicts/v1",
+  "description": "本地 mock 提供的冲突摘要原始用例；服务结合当前记录计算处理状态。",
+  "cases": [
+    {
+      "id": "CF-2401-01",
+      "release_version": "v2.4.0",
+      "type": "duplicate_fact",
+      "severity": "info",
+      "title": "人工摘要与已发布快照重复描述短信重试修复",
+      "subjects": ["manual:HS-2401", "snapshot:PS-2401#SP-2401-1", "commit:C-2401"],
+      "dedup_key": "fix-notify-retry-loss",
+      "expected_action": "dedupe_merge"
+    },
+    {
+      "id": "CF-2401-02",
+      "release_version": "v2.4.0",
+      "type": "status_mismatch",
+      "severity": "warning",
+      "title": "mock feed 中 INC-2041 仍为 open，与故障记录 resolved 不一致",
+      "subjects": ["incident:INC-2041"],
+      "mock_status": "open",
+      "record_status": "resolved",
+      "expected_action": "trust_store_record_and_flag"
+    },
+    {
+      "id": "CF-2401-03",
+      "release_version": "v2.4.0",
+      "type": "old_incident_leak",
+      "severity": "critical",
+      "title": "新公告草稿候选引用了 v1.9.0 旧故障 INC-1001",
+      "subjects": ["incident:INC-1001", "release:v1.9.0", "snapshot:PS-1900#SP-1900-1"],
+      "old_release": "v1.9.0",
+      "expected_action": "exclude_from_new_announcement"
+    },
+    {
+      "id": "CF-2401-04",
+      "release_version": "v2.4.0",
+      "type": "order_conflict",
+      "severity": "info",
+      "title": "两名操作人对同一批段落给出不同顺序",
+      "subjects": ["operator:linche", "operator:chenmo"],
+      "expected_action": "last_reorder_wins_with_audit"
+    }
+  ]
+}

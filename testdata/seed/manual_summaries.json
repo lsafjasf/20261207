@@ -1,0 +1,40 @@
+[
+  {
+    "id": "HS-2401",
+    "release_version": "v2.4.0",
+    "author": "林澈",
+    "created_at": "2026-12-06T10:00:00+08:00",
+    "dedup_key": "fix-notify-retry-loss",
+    "section": "fixes",
+    "text": "短信通道重试已按消息幂等键去重，批量延迟与重试丢失问题修复。",
+    "source_refs": [
+      {"kind": "incident", "id": "INC-2041"},
+      {"kind": "commit", "id": "C-2401"}
+    ]
+  },
+  {
+    "id": "HS-2402",
+    "release_version": "v2.4.0",
+    "author": "周岚",
+    "created_at": "2026-12-06T10:20:00+08:00",
+    "dedup_key": "feat-export-csv-stream",
+    "section": "features",
+    "text": "报表导出支持 CSV 流式写入，50 万行导出内存峰值显著下降。",
+    "source_refs": [
+      {"kind": "incident", "id": "INC-2042"},
+      {"kind": "commit", "id": "C-2402"}
+    ]
+  },
+  {
+    "id": "HS-2403",
+    "release_version": "v2.4.0",
+    "author": "陈墨",
+    "created_at": "2026-12-06T10:40:00+08:00",
+    "dedup_key": "fix-auth-token-singleflight",
+    "section": "fixes",
+    "text": "登录态令牌刷新改为单飞，并发刷新不再产生竞态。",
+    "source_refs": [
+      {"kind": "commit", "id": "C-2403"}
+    ]
+  }
+]

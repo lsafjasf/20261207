@@ -1,0 +1,50 @@
+[
+  {
+    "id": "PS-2401",
+    "release_version": "v2.4.0",
+    "kind": "rc_announcement",
+    "published_at": "2026-12-06T16:00:00+08:00",
+    "source": "发布平台已发布快照",
+    "note": "v2.4.0-rc.1 公告快照，与人工摘要存在重复事实。",
+    "paragraphs": [
+      {
+        "id": "SP-2401-1",
+        "dedup_key": "fix-notify-retry-loss",
+        "section": "fixes",
+        "text": "修复短信通知重试丢失问题。",
+        "source_refs": [{"kind": "commit", "id": "C-2401"}]
+      },
+      {
+        "id": "SP-2401-2",
+        "dedup_key": "ops-db-maintenance-1210",
+        "section": "notes",
+        "text": "12 月 10 日 02:00-04:00 数据库维护，期间报表导出暂不可用。",
+        "source_refs": []
+      },
+      {
+        "id": "SP-2401-3",
+        "dedup_key": "fix-auth-token-singleflight",
+        "section": "fixes",
+        "text": "令牌刷新并发竞态修复。",
+        "source_refs": [{"kind": "commit", "id": "C-2403"}]
+      }
+    ]
+  },
+  {
+    "id": "PS-1900",
+    "release_version": "v1.9.0",
+    "kind": "release_announcement",
+    "published_at": "2026-11-20T10:00:00+08:00",
+    "source": "发布平台已发布快照",
+    "note": "v1.9.0 正式公告快照，含旧故障 INC-1001，不得并入 v2.4.0。",
+    "paragraphs": [
+      {
+        "id": "SP-1900-1",
+        "dedup_key": "fix-pay-callback-idempotent",
+        "section": "incidents",
+        "text": "支付回调重复入账故障已修复（INC-1001）。",
+        "source_refs": [{"kind": "incident", "id": "INC-1001"}]
+      }
+    ]
+  }
+]

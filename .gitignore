@@ -1,0 +1,5 @@
+/data/
+/tmp/
+*.tmp
+/changenotes-server
+/demo
