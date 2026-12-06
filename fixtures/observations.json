@@ -1,0 +1,247 @@
+{
+  "run_id": "mock-run-20261207-01",
+  "target_contract": "event.request.v2",
+  "force_requested": true,
+  "minimum_samples": 3,
+  "observations": [
+    {
+      "request_id": "REQ-LEG-005",
+      "client_id": "client-pos-old",
+      "client_version": "1.2.0",
+      "contract_version": "event.request.v1",
+      "captured_at": "2026-12-06T18:05:00+08:00",
+      "payload": {
+        "event_id": "evt_pos_001",
+        "event_type": "purchase",
+        "event_time_ms": 1796551500000,
+        "client_id": "client-pos-old",
+        "region": "US",
+        "platform": "android",
+        "payload": {
+          "user_id": "u_pos_001",
+          "amount_cents": 450,
+          "currency": "USD",
+          "order_id": "pos-2217"
+        }
+      }
+    },
+    {
+      "request_id": "REQ-ENUM-003",
+      "client_id": "client-legacy-enum",
+      "client_version": "1.7.0",
+      "contract_version": "event.request.v1",
+      "captured_at": "2026-12-06T09:40:00+08:00",
+      "payload": {
+        "event_id": "evt_enum_003",
+        "event_type": "refund",
+        "event_time_ms": 1796521200000,
+        "client_id": "client-legacy-enum",
+        "region": "APAC",
+        "platform": "harmony",
+        "payload": {
+          "user_id": "u_enum_003",
+          "amount_cents": 800,
+          "currency": "EUR"
+        }
+      }
+    },
+    {
+      "request_id": "REQ-CRM-001",
+      "client_id": "client-crm-legacy",
+      "client_version": "1.9.4",
+      "contract_version": "event.request.v1",
+      "captured_at": "2026-12-01T10:05:00+08:00",
+      "payload": {
+        "event_id": "evt_crm_001",
+        "event_type": "page_view",
+        "event_time_ms": 1796090700000,
+        "client_id": "client-crm-legacy",
+        "region": "CN",
+        "platform": "web",
+        "payload": {
+          "user_id": "u_crm_001",
+          "amount_cents": 0,
+          "currency": "CNY",
+          "page_path": "/crm/accounts"
+        }
+      }
+    },
+    {
+      "request_id": "REQ-CRM-002",
+      "client_id": "client-crm-legacy",
+      "client_version": "1.9.4",
+      "contract_version": "event.request.v1",
+      "captured_at": "2026-12-02T15:15:00+08:00",
+      "payload": {
+        "event_id": "evt_crm_002",
+        "event_type": "click",
+        "event_time_ms": 1796182200000,
+        "client_id": "client-crm-legacy",
+        "region": "US",
+        "platform": "ios",
+        "payload": {
+          "user_id": "u_crm_002",
+          "amount_cents": 0,
+          "currency": "USD",
+          "button_id": "crm-save"
+        }
+      }
+    },
+    {
+      "request_id": "REQ-CRM-003",
+      "client_id": "client-crm-legacy",
+      "client_version": "1.9.4",
+      "contract_version": "event.request.v1",
+      "captured_at": "2026-12-04T11:20:00+08:00",
+      "payload": {
+        "event_id": "evt_crm_003",
+        "event_type": "purchase",
+        "event_time_ms": 1796433600000,
+        "client_id": "client-crm-legacy",
+        "region": "EU",
+        "platform": "android",
+        "payload": {
+          "user_id": "u_crm_003",
+          "amount_cents": 2999,
+          "currency": "EUR",
+          "order_id": "ord-crm-003"
+        }
+      }
+    },
+    {
+      "request_id": "REQ-CRM-004",
+      "client_id": "client-crm-legacy",
+      "client_version": "1.9.4",
+      "contract_version": "event.request.v1",
+      "captured_at": "2026-12-05T17:45:00+08:00",
+      "payload": {
+        "event_id": "evt_crm_004",
+        "event_type": "page_view",
+        "event_time_ms": 1796543100000,
+        "client_id": "client-crm-legacy",
+        "region": "CN",
+        "platform": "web",
+        "payload": {
+          "user_id": "u_crm_004",
+          "amount_cents": 0,
+          "currency": "CNY",
+          "page_path": "/crm/reports"
+        }
+      }
+    },
+    {
+      "request_id": "REQ-NEW-ENUM-001",
+      "client_id": "client-enum-probe",
+      "client_version": "2.0.0",
+      "contract_version": "event.request.v2",
+      "captured_at": "2026-12-03T14:10:00+08:00",
+      "payload": {
+        "eventId": "evt_probe_001",
+        "eventType": "refund",
+        "occurredAt": "2026-12-03T14:05:00+08:00",
+        "clientId": "client-enum-probe",
+        "clientVersion": "2.0.0",
+        "regionCode": "APAC",
+        "source": "harmony",
+        "traceId": "trace-probe-001",
+        "context": {
+          "userId": "u_probe_001",
+          "amountMinor": 1250,
+          "currency": "BTC"
+        }
+      }
+    },
+    {
+      "request_id": "REQ-NEW-PROBE-002",
+      "client_id": "client-enum-probe",
+      "client_version": "2.0.0",
+      "contract_version": "event.request.v2",
+      "captured_at": "2026-12-03T16:30:00+08:00",
+      "payload": {
+        "eventId": "evt_probe_002",
+        "eventType": "click",
+        "occurredAt": "2026-12-03T16:25:00+08:00",
+        "clientId": "client-enum-probe",
+        "clientVersion": "2.0.0",
+        "regionCode": "EU_CENTRAL",
+        "source": "ios",
+        "traceId": "trace-probe-002",
+        "context": {
+          "userId": "u_probe_002",
+          "amountMinor": 0,
+          "currency": "EUR",
+          "buttonId": "schema-check"
+        }
+      }
+    },
+    {
+      "request_id": "REQ-NEW-001",
+      "client_id": "client-web-new",
+      "client_version": "2.1.0",
+      "contract_version": "event.request.v2",
+      "captured_at": "2026-12-01T10:05:00+08:00",
+      "payload": {
+        "eventId": "evt_new_001",
+        "eventType": "page_view",
+        "occurredAt": "2026-12-01T10:00:00+08:00",
+        "clientId": "client-web-new",
+        "clientVersion": "2.1.0",
+        "regionCode": "CN_EAST",
+        "source": "web",
+        "traceId": "trace-new-001",
+        "context": {
+          "userId": "u_3001",
+          "amountMinor": 0,
+          "currency": "CNY",
+          "pagePath": "/docs/schema"
+        }
+      }
+    },
+    {
+      "request_id": "REQ-NEW-002",
+      "client_id": "client-web-new",
+      "client_version": "2.1.0",
+      "contract_version": "event.request.v2",
+      "captured_at": "2026-12-02T11:35:00+08:00",
+      "payload": {
+        "eventId": "evt_new_002",
+        "eventType": "support_ticket",
+        "occurredAt": "2026-12-02T11:30:00+08:00",
+        "clientId": "client-web-new",
+        "clientVersion": "2.1.0",
+        "regionCode": "CN_EAST",
+        "source": "web",
+        "traceId": "trace-new-002",
+        "context": {
+          "userId": "u_3002",
+          "amountMinor": 0,
+          "currency": "CNY",
+          "ticketId": "ticket-778"
+        }
+      }
+    },
+    {
+      "request_id": "REQ-NEW-003",
+      "client_id": "client-web-new",
+      "client_version": "2.1.0",
+      "contract_version": "event.request.v2",
+      "captured_at": "2026-12-05T09:25:00+08:00",
+      "payload": {
+        "eventId": "evt_new_003",
+        "eventType": "purchase",
+        "occurredAt": "2026-12-05T09:20:00+08:00",
+        "clientId": "client-web-new",
+        "clientVersion": "2.1.0",
+        "regionCode": "US_WEST",
+        "source": "ios",
+        "traceId": "trace-new-003",
+        "context": {
+          "userId": "u_3003",
+          "amountMinor": 1999,
+          "currency": "USD",
+          "orderId": "ord-5512"
+        }
+      }
+    }
+  ]
+}

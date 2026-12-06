@@ -1,0 +1,42 @@
+{
+  "source": {
+    "name": "event.request.v1",
+    "fields": [
+      {"path": "event_id", "type": "string", "required": true, "target_path": "eventId", "transform": "path_rename_or_nest"},
+      {"path": "event_type", "type": "string", "required": true, "target_path": "eventType", "transform": "path_rename_or_nest", "enum": ["page_view", "click", "purchase"]},
+      {"path": "event_time_ms", "type": "integer", "required": true, "target_path": "occurredAt", "transform": "epoch_millis_to_rfc3339"},
+      {"path": "client_id", "type": "string", "required": true, "target_path": "clientId", "transform": "path_rename_or_nest"},
+      {"path": "region", "type": "string", "required": true, "target_path": "regionCode", "transform": "enum_remap", "enum": ["CN", "US", "EU"]},
+      {"path": "platform", "type": "string", "required": true, "target_path": "source", "transform": "path_rename_or_nest", "enum": ["web", "ios", "android"]},
+      {"path": "payload.user_id", "type": "string", "required": true, "target_path": "context.userId", "transform": "path_rename_or_nest"},
+      {"path": "payload.amount_cents", "type": "integer", "target_path": "context.amountMinor", "transform": "path_rename_or_nest"},
+      {"path": "payload.currency", "type": "string", "target_path": "context.currency", "transform": "path_rename_or_nest", "enum": ["CNY", "USD", "EUR"]},
+      {"path": "payload.page_path", "type": "string", "target_path": "context.pagePath", "transform": "path_rename_or_nest"},
+      {"path": "payload.button_id", "type": "string", "target_path": "context.buttonId", "transform": "path_rename_or_nest"},
+      {"path": "payload.order_id", "type": "string", "target_path": "context.orderId", "transform": "path_rename_or_nest"}
+    ],
+    "enum_maps": {
+      "region": {"CN": "CN_EAST", "US": "US_WEST", "EU": "EU_CENTRAL"}
+    }
+  },
+  "target": {
+    "name": "event.request.v2",
+    "fields": [
+      {"path": "eventId", "type": "string", "required": true},
+      {"path": "eventType", "type": "string", "required": true, "enum": ["page_view", "click", "purchase", "support_ticket"]},
+      {"path": "occurredAt", "type": "string", "required": true},
+      {"path": "clientId", "type": "string", "required": true},
+      {"path": "regionCode", "type": "string", "required": true, "enum": ["CN_EAST", "US_WEST", "EU_CENTRAL"]},
+      {"path": "source", "type": "string", "required": true, "enum": ["web", "ios", "android"]},
+      {"path": "context.userId", "type": "string", "required": true},
+      {"path": "context.amountMinor", "type": "integer"},
+      {"path": "context.currency", "type": "string", "enum": ["CNY", "USD", "EUR"]},
+      {"path": "context.pagePath", "type": "string"},
+      {"path": "context.buttonId", "type": "string"},
+      {"path": "context.orderId", "type": "string"},
+      {"path": "context.ticketId", "type": "string"},
+      {"path": "clientVersion", "type": "string"},
+      {"path": "traceId", "type": "string"}
+    ]
+  }
+}
