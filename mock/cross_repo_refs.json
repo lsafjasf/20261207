@@ -1,0 +1,42 @@
+[
+  {
+    "id": "xref-01",
+    "source_repo": "repo-checkout-go",
+    "source_symbol": "ChargePayment",
+    "target_repo": "repo-payments-go",
+    "target_symbol": "Client.Charge",
+    "relation": "calls",
+    "signature_ok": true,
+    "note": "checkout calls the payments gateway through the generated client"
+  },
+  {
+    "id": "xref-02",
+    "source_repo": "repo-checkout-go",
+    "source_symbol": "CreateOrder",
+    "target_repo": "repo-inventory-py",
+    "target_symbol": "reserve_stock",
+    "relation": "depends_on",
+    "signature_ok": true,
+    "note": "order creation reserves stock through the inventory RPC"
+  },
+  {
+    "id": "xref-03",
+    "source_repo": "repo-checkout-go",
+    "source_symbol": "CreateOrder",
+    "target_repo": "repo-notify-rs",
+    "target_symbol": "dispatch_order_event",
+    "relation": "emits_event_to",
+    "signature_ok": false,
+    "note": "event payload field renamed to order_id; rust side still reads orderId"
+  },
+  {
+    "id": "xref-04",
+    "source_repo": "repo-web-ts",
+    "source_symbol": "useCheckout",
+    "target_repo": "repo-checkout-go",
+    "target_symbol": "CreateOrder",
+    "relation": "http_post",
+    "signature_ok": true,
+    "note": "frontend posts /v1/checkout/orders handled by CreateOrder"
+  }
+]

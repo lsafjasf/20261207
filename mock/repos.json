@@ -1,0 +1,116 @@
+[
+  {
+    "id": "repo-checkout-go",
+    "name": "checkout-service",
+    "language": "go",
+    "service": "checkout",
+    "path": "github.com/demo/checkout-service",
+    "permission": "granted",
+    "seed_fragments": [
+      {
+        "id": "frag-go-checkout-01",
+        "path": "internal/checkout/order.go",
+        "symbol": "CreateOrder",
+        "kind": "func",
+        "lines": [18, 42],
+        "content": "package checkout\n\n// CreateOrder validates the cart and persists a pending order.\nfunc CreateOrder(ctx context.Context, cart *Cart) (*Order, error) {\n\tif err := cart.Validate(); err != nil {\n\t\treturn nil, fmt.Errorf(\"invalid cart: %w\", err)\n\t}\n\torder := &Order{ID: ids.New(), Status: OrderPending, Items: cart.Items}\n\tif err := repo.Orders().Insert(ctx, order); err != nil {\n\t\treturn nil, err\n\t}\n\treturn order, nil\n}\n",
+        "keywords": ["order", "cart", "checkout", "create"]
+      },
+      {
+        "id": "frag-go-checkout-02",
+        "path": "internal/checkout/payment.go",
+        "symbol": "ChargePayment",
+        "kind": "func",
+        "lines": [27, 55],
+        "content": "package checkout\n\n// ChargePayment calls the payment gateway and records the charge.\nfunc ChargePayment(ctx context.Context, order *Order, method PaymentMethod) (Charge, error) {\n\tcharge, err := payments.Client().Charge(ctx, method, order.Total())\n\tif err != nil {\n\t\treturn Charge{}, fmt.Errorf(\"payment gateway: %w\", err)\n\t}\n\torder.ChargeID = charge.ID\n\treturn charge, repo.Orders().Update(ctx, order)\n}\n",
+        "keywords": ["payment", "charge", "gateway", "billing"]
+      }
+    ]
+  },
+  {
+    "id": "repo-inventory-py",
+    "name": "inventory-service",
+    "language": "python",
+    "service": "inventory",
+    "path": "github.com/demo/inventory-service",
+    "permission": "granted",
+    "seed_fragments": [
+      {
+        "id": "frag-py-inventory-01",
+        "path": "inventory/reserve.py",
+        "symbol": "reserve_stock",
+        "kind": "function",
+        "lines": [12, 39],
+        "content": "def reserve_stock(order_id: str, items: list[LineItem]) -> Reservation:\n    \"\"\"Reserve stock for an order; raises InsufficientStock when empty.\"\"\"\n    reservation = Reservation(order_id=order_id)\n    for item in items:\n        available = stock.lock(item.sku, item.qty)\n        if not available:\n            reservation.rollback()\n            raise InsufficientStock(item.sku)\n        reservation.add(item.sku, item.qty)\n    reservation_store.save(reservation)\n    return reservation\n",
+        "keywords": ["stock", "reserve", "inventory", "lock", "sku"]
+      },
+      {
+        "id": "frag-py-inventory-02",
+        "path": "inventory/replenish.py",
+        "symbol": "reorder_level",
+        "kind": "function",
+        "lines": [8, 20],
+        "content": "def reorder_level(sku: str) -> int:\n    \"\"\"Return the reorder threshold for a SKU from supplier policy.\"\"\"\n    policy = supplier_policy.get(sku)\n    if policy is None:\n        return DEFAULT_REORDER_LEVEL\n    return policy.lead_time_days * policy.avg_daily_demand\n",
+        "keywords": ["reorder", "supplier", "threshold", "policy"]
+      }
+    ]
+  },
+  {
+    "id": "repo-payments-go",
+    "name": "payments-service",
+    "language": "go",
+    "service": "payments",
+    "path": "github.com/demo/payments-service",
+    "permission": "expired",
+    "permission_note": "lease on the repository credential expired before seeding",
+    "seed_fragments": [
+      {
+        "id": "frag-go-payments-01",
+        "path": "internal/payments/charge.go",
+        "symbol": "Charge",
+        "kind": "method",
+        "lines": [33, 61],
+        "content": "package payments\n\n// Charge settles an amount through the configured gateway.\nfunc (c *Client) Charge(ctx context.Context, m PaymentMethod, amount Money) (Charge, error) {\n\treq := c.newChargeRequest(m, amount)\n\tresp, err := c.gateway.Post(ctx, req)\n\tif err != nil {\n\t\treturn Charge{}, fmt.Errorf(\"gateway post: %w\", err)\n\t}\n\treturn resp.toCharge(), nil\n}\n",
+        "keywords": ["charge", "payment", "gateway", "settle"]
+      }
+    ]
+  },
+  {
+    "id": "repo-notify-rs",
+    "name": "notify-service",
+    "language": "rust",
+    "service": "notify",
+    "path": "github.com/demo/notify-service",
+    "permission": "granted",
+    "seed_fragments": [
+      {
+        "id": "frag-rs-notify-01",
+        "path": "src/dispatch.rs",
+        "symbol": "dispatch_order_event",
+        "kind": "fn",
+        "lines": [15, 40],
+        "content": "pub fn dispatch_order_event(event: OrderEvent) -> Result<DeliveryId, NotifyError> {\n    let channel = channel_for(&event.kind);\n    let message = render_template(&event)?;\n    let delivery = channel.send(message).await?;\n    audit::record(event.order_id, delivery.id);\n    Ok(delivery.id)\n}\n",
+        "keywords": ["notify", "event", "dispatch", "message", "template"]
+      }
+    ]
+  },
+  {
+    "id": "repo-web-ts",
+    "name": "web-frontend",
+    "language": "typescript",
+    "service": "web",
+    "path": "github.com/demo/web-frontend",
+    "permission": "granted",
+    "seed_fragments": [
+      {
+        "id": "frag-ts-web-01",
+        "path": "src/checkout/useCheckout.ts",
+        "symbol": "useCheckout",
+        "kind": "hook",
+        "lines": [9, 34],
+        "content": "export function useCheckout(cart: Cart) {\n  const [state, setState] = useState<CheckoutState>('idle');\n  const submit = async () => {\n    setState('submitting');\n    const order = await api.post('/v1/checkout/orders', cart);\n    setState(order.ok ? 'confirmed' : 'failed');\n  };\n  return { state, submit };\n}\n",
+        "keywords": ["checkout", "ui", "hook", "cart", "submit"]
+      }
+    ]
+  }
+]

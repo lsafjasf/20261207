@@ -1,0 +1,34 @@
+[
+  {
+    "id": "q-01",
+    "title": "结账下单链路是如何实现的？",
+    "service_hint": "checkout",
+    "keywords": ["order", "checkout", "cart"]
+  },
+  {
+    "id": "q-02",
+    "title": "库存预留与重订阈值在哪里？",
+    "service_hint": "inventory",
+    "language": "python",
+    "keywords": ["stock", "reserve", "reorder"]
+  },
+  {
+    "id": "q-03",
+    "title": "支付扣款 ChargePayment 调用了哪些跨仓实现？",
+    "service_hint": "checkout",
+    "symbol": "ChargePayment",
+    "keywords": ["payment", "charge"]
+  },
+  {
+    "id": "q-04",
+    "title": "退款流程 RefundPayment 是怎么实现的？",
+    "service_hint": "payments",
+    "symbol": "RefundPayment",
+    "keywords": ["refund"]
+  },
+  {
+    "id": "q-05",
+    "title": "checkout 服务在各语言仓库里的实现覆盖情况？",
+    "keywords": ["checkout"]
+  }
+]
