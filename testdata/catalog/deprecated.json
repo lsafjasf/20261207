@@ -1,0 +1,156 @@
+[
+  {
+    "symbol": "crypto/x509.Certificate.CheckSignatureFrom",
+    "package": "crypto/x509",
+    "kind": "method",
+    "deprecatedIn": "go1.12",
+    "removedHint": "no current removal date",
+    "severity": "low",
+    "minGoVersion": "1.0",
+    "replacement": "Certificate.CheckSignature",
+    "notes": "legacy signature verification path; use CheckSignature with the parent's public key"
+  },
+  {
+    "symbol": "crypto/x509.CertPool.AddCert (duplicate detection)",
+    "package": "crypto/x509",
+    "kind": "behavior",
+    "deprecatedIn": "go1.19",
+    "removedHint": "no current removal date",
+    "severity": "low",
+    "minGoVersion": "1.0",
+    "replacement": "deduplicate certificates before AddCert",
+    "notes": "duplicate certificates are now silently ignored"
+  },
+  {
+    "symbol": "crypto/tls.Config.MinVersion (zero default)",
+    "package": "crypto/tls",
+    "kind": "field",
+    "deprecatedIn": "go1.22",
+    "removedHint": "no current removal date",
+    "severity": "high",
+    "minGoVersion": "1.0",
+    "replacement": "tls.Config.MinVersion = tls.VersionTLS12",
+    "notes": "SSLv3/TLS1.0/TLS1.1 are deprecated and off by default"
+  },
+  {
+    "symbol": "crypto/tls.VersionSSL30",
+    "package": "crypto/tls",
+    "kind": "const",
+    "deprecatedIn": "go1.22",
+    "removedHint": "no current removal date",
+    "severity": "high",
+    "minGoVersion": "1.0",
+    "replacement": "tls.VersionTLS12",
+    "notes": "SSL 3.0 is cryptographically broken"
+  },
+  {
+    "symbol": "crypto/rsa.GenerateMultiPrimeKey",
+    "package": "crypto/rsa",
+    "kind": "function",
+    "deprecatedIn": "go1.11",
+    "removedHint": "no current removal date",
+    "severity": "medium",
+    "minGoVersion": "1.0",
+    "replacement": "rsa.GenerateKey",
+    "notes": "multi-prime keys have interoperability and security limits"
+  },
+  {
+    "symbol": "crypto/ecdh (replaces elliptic)",
+    "package": "crypto/elliptic",
+    "kind": "package",
+    "deprecatedIn": "go1.21",
+    "removedHint": "no current removal date",
+    "severity": "medium",
+    "minGoVersion": "1.21",
+    "replacement": "crypto/ecdh",
+    "notes": "elliptic curve interfaces are superseded by crypto/ecdh"
+  },
+  {
+    "symbol": "io/ioutil",
+    "package": "io/ioutil",
+    "kind": "package",
+    "deprecatedIn": "go1.16",
+    "removedHint": "no current removal date",
+    "severity": "low",
+    "minGoVersion": "1.16",
+    "replacement": "io / os functions",
+    "notes": "ReadFile, WriteFile, ReadAll, TempDir/TempFile moved to io and os"
+  },
+  {
+    "symbol": "bytes.Title",
+    "package": "bytes",
+    "kind": "function",
+    "deprecatedIn": "go1.18",
+    "removedHint": "no current removal date",
+    "severity": "low",
+    "minGoVersion": "1.0",
+    "replacement": "golang.org/x/text/cases",
+    "notes": "Title does not handle Unicode word boundaries correctly"
+  },
+  {
+    "symbol": "strings.Title",
+    "package": "strings",
+    "kind": "function",
+    "deprecatedIn": "go1.18",
+    "removedHint": "no current removal date",
+    "severity": "low",
+    "minGoVersion": "1.0",
+    "replacement": "golang.org/x/text/cases",
+    "notes": "Title does not handle Unicode word boundaries correctly"
+  },
+  {
+    "symbol": "math/rand.Rand.Seed",
+    "package": "math/rand",
+    "kind": "method",
+    "deprecatedIn": "go1.20",
+    "removedHint": "no current removal date",
+    "severity": "medium",
+    "minGoVersion": "1.20",
+    "replacement": "math/rand/v2 or auto-seeded top-level functions",
+    "notes": "the global random source has been auto-seeded since Go 1.20"
+  },
+  {
+    "symbol": "os.SEEK_SET",
+    "package": "os",
+    "kind": "const",
+    "deprecatedIn": "go1.7",
+    "removedHint": "no current removal date",
+    "severity": "low",
+    "minGoVersion": "1.0",
+    "replacement": "io.SeekStart",
+    "notes": "seek constants moved to the io package"
+  },
+  {
+    "symbol": "net/http.ResponseWriter.CloseNotify",
+    "package": "net/http",
+    "kind": "method",
+    "deprecatedIn": "go1.8",
+    "removedHint": "no current removal date",
+    "severity": "medium",
+    "minGoVersion": "1.0",
+    "replacement": "Request.Context",
+    "notes": "request context cancellation supersedes CloseNotifier"
+  },
+  {
+    "symbol": "syscall.StringBytePtr",
+    "package": "syscall",
+    "kind": "function",
+    "deprecatedIn": "go1.18",
+    "removedHint": "no current removal date",
+    "severity": "medium",
+    "minGoVersion": "1.0",
+    "replacement": "unsafe.StringData",
+    "notes": "unsafe pointer helpers replace the syscall shims"
+  },
+  {
+    "symbol": "runtime.SetFinalizer (overuse)",
+    "package": "runtime",
+    "kind": "function",
+    "deprecatedIn": "go1.24",
+    "removedHint": "review before weak-pointers GA",
+    "severity": "medium",
+    "minGoVersion": "1.24",
+    "replacement": "weak.Pointer + runtime.AddCleanup",
+    "notes": "Go 1.24 introduces runtime.AddCleanup and weak pointers; finalizers are discouraged"
+  }
+]

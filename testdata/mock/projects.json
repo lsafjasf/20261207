@@ -1,0 +1,42 @@
+[
+  {
+    "id": "svc-payment",
+    "name": "payment-gateway",
+    "owner": "alice@example.com",
+    "team": "payments",
+    "goVersion": "1.21",
+    "rootPath": "testdata/services/payment-gateway"
+  },
+  {
+    "id": "svc-search",
+    "name": "search-indexer",
+    "owner": "bob@example.com",
+    "team": "search",
+    "goVersion": "1.19",
+    "rootPath": "testdata/services/search-indexer"
+  },
+  {
+    "id": "svc-notify",
+    "name": "notify-worker",
+    "owner": "carol@example.com",
+    "team": "messaging",
+    "goVersion": "1.22",
+    "rootPath": "testdata/services/notify-worker"
+  },
+  {
+    "id": "svc-report",
+    "name": "report-builder",
+    "owner": "alice@example.com",
+    "team": "payments",
+    "goVersion": "1.24",
+    "rootPath": "testdata/services/report-builder"
+  },
+  {
+    "id": "svc-gateway",
+    "name": "edge-gateway",
+    "owner": "dave@example.com",
+    "team": "edge",
+    "goVersion": "1.20",
+    "rootPath": "testdata/services/edge-gateway"
+  }
+]
