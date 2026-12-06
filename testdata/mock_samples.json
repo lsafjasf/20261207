@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "img-coast-01",
+      "modality": "image",
+      "name": "coast.jpg",
+      "evidence": [
+        {
+          "id": "ev-img-001",
+          "term": "lighthouse",
+          "coordinate": {
+            "kind": "spatial",
+            "x": 120,
+            "y": 80,
+            "width": 200,
+            "height": 320,
+            "unit": "px"
+          }
+        },
+        {
+          "id": "ev-img-002",
+          "term": "puffin",
+          "coordinate": {
+            "kind": "spatial",
+            "x": 40,
+            "y": 400,
+            "width": 96,
+            "height": 88,
+            "unit": "px"
+          }
+        }
+      ]
+    },
+    {
+      "id": "img-harbor-02",
+      "modality": "image",
+      "name": "harbor.png",
+      "evidence": [
+        {
+          "id": "ev-img-003",
+          "term": "ferry",
+          "coordinate": {
+            "kind": "spatial",
+            "x": 0.1,
+            "y": 0.2,
+            "width": 0.35,
+            "height": 0.45,
+            "unit": "norm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aud-guide-01",
+      "modality": "audio",
+      "name": "guide.mp3",
+      "evidence": [
+        {
+          "id": "ev-aud-001",
+          "term": "lighthouse",
+          "coordinate": {
+            "kind": "temporal",
+            "start_ms": 12000,
+            "end_ms": 15000
+          }
+        },
+        {
+          "id": "ev-aud-002",
+          "term": "puffin",
+          "coordinate": {
+            "kind": "temporal",
+            "start_ms": 18000,
+            "end_ms": 20200
+          }
+        }
+      ]
+    },
+    {
+      "id": "amb-wave-02",
+      "modality": "audio",
+      "name": "ambience.wav",
+      "evidence": [
+        {
+          "id": "ev-aud-003",
+          "term": "ocean",
+          "coordinate": {
+            "kind": "temporal",
+            "start_ms": 3000,
+            "end_ms": 7000
+          }
+        }
+      ]
+    },
+    {
+      "id": "doc-notes-01",
+      "modality": "document",
+      "name": "travel-notes.md",
+      "evidence": [
+        {
+          "id": "ev-doc-001",
+          "term": "lighthouse",
+          "coordinate": {
+            "kind": "document",
+            "page": 1,
+            "start_offset": 42,
+            "end_offset": 52
+          }
+        },
+        {
+          "id": "ev-doc-002",
+          "term": "lighthouses",
+          "coordinate": {
+            "kind": "document",
+            "page": 2,
+            "start_offset": 18,
+            "end_offset": 29
+          }
+        },
+        {
+          "id": "ev-doc-003",
+          "term": "puffin",
+          "coordinate": {
+            "kind": "document",
+            "page": 1,
+            "start_offset": 90,
+            "end_offset": 96
+          }
+        }
+      ]
+    },
+    {
+      "id": "doc-report-02",
+      "modality": "document",
+      "name": "harbor-report.pdf",
+      "evidence": [
+        {
+          "id": "ev-doc-004",
+          "term": "ferry",
+          "coordinate": {
+            "kind": "document",
+            "page": 3,
+            "start_offset": 12,
+            "end_offset": 17
+          }
+        },
+        {
+          "id": "ev-doc-005",
+          "term": "oceans",
+          "coordinate": {
+            "kind": "document",
+            "page": 5,
+            "start_offset": 8,
+            "end_offset": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "amb-buoy-03",
+      "modality": "audio",
+      "name": "buoy-bell.wav",
+      "evidence": [
+        {
+          "id": "ev-aud-004",
+          "term": "ocean",
+          "coordinate": {
+            "kind": "temporal",
+            "start_ms": 24000,
+            "end_ms": 27500
+          }
+        }
+      ]
+    }
+  ],
+  "associations": [
+    {
+      "id": "asn-lighthouse",
+      "term": "lighthouse",
+      "basis": "content",
+      "confidence": 0.96,
+      "evidence_ids": ["ev-img-001", "ev-aud-001", "ev-doc-001"]
+    },
+    {
+      "id": "asn-puffin",
+      "term": "puffin",
+      "basis": "content",
+      "confidence": 0.88,
+      "evidence_ids": ["ev-img-002", "ev-aud-002", "ev-doc-003"]
+    },
+    {
+      "id": "asn-ferry",
+      "term": "ferry",
+      "basis": "content",
+      "confidence": 0.74,
+      "evidence_ids": ["ev-img-003", "ev-doc-004"]
+    }
+  ]
+}
