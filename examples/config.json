@@ -1,0 +1,11 @@
+{
+  "module": "example.com/hello-svc",
+  "go_version": "1.24",
+  "target_dir": "generated/hello-svc",
+  "templates": ["go.mod", "main.go", "config.yaml", "openapi.yaml"],
+  "service_name": "hello-svc",
+  "mock_base_url": "http://127.0.0.1:18099",
+  "max_file_mode": 420,
+  "max_dir_mode": 493,
+  "build_verify": true
+}

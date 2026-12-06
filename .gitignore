@@ -1,0 +1,12 @@
+# Local build artifacts
+/bin/
+*.test
+
+# Generated skeleton output and local run evidence
+/generated/
+/artifacts/run-snapshot.json
+/artifacts/plan-snapshot.json
+/artifacts/mock-state.txt
+
+# Editor/OS noise
+.DS_Store
